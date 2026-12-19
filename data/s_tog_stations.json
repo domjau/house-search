@@ -1,0 +1,430 @@
+{
+ "source": "OpenStreetMap (via Bolig-watch-public, 2026-09) + geoplotlib s-tog.csv",
+ "stations": [
+  {
+   "name": "Albertslund",
+   "lat": 55.658119,
+   "lon": 12.353774
+  },
+  {
+   "name": "Allerød",
+   "lat": 55.871088,
+   "lon": 12.356953
+  },
+  {
+   "name": "Avedøre",
+   "lat": 55.625662,
+   "lon": 12.455584
+  },
+  {
+   "name": "Bagsværd",
+   "lat": 55.761586,
+   "lon": 12.454557
+  },
+  {
+   "name": "Ballerup",
+   "lat": 55.729717,
+   "lon": 12.358287
+  },
+  {
+   "name": "Bernstorffsvej",
+   "lat": 55.742809,
+   "lon": 12.557809
+  },
+  {
+   "name": "Birkerød",
+   "lat": 55.840384,
+   "lon": 12.423503
+  },
+  {
+   "name": "Bispebjerg",
+   "lat": 55.70621,
+   "lon": 12.541402
+  },
+  {
+   "name": "Brøndby Strand",
+   "lat": 55.620988,
+   "lon": 12.421862
+  },
+  {
+   "name": "Brøndbyøster",
+   "lat": 55.66505,
+   "lon": 12.44102
+  },
+  {
+   "name": "Buddinge",
+   "lat": 55.747158,
+   "lon": 12.494176
+  },
+  {
+   "name": "Carlsberg",
+   "lat": 55.663451,
+   "lon": 12.536155
+  },
+  {
+   "name": "Charlottenlund",
+   "lat": 55.751851,
+   "lon": 12.572144
+  },
+  {
+   "name": "Danshøj",
+   "lat": 55.664389,
+   "lon": 12.493755
+  },
+  {
+   "name": "Dybbølsbro",
+   "lat": 55.665098,
+   "lon": 12.55959
+  },
+  {
+   "name": "Dyssegård",
+   "lat": 55.732376,
+   "lon": 12.536033
+  },
+  {
+   "name": "Egedal",
+   "lat": 55.779786,
+   "lon": 12.1855
+  },
+  {
+   "name": "Emdrup",
+   "lat": 55.720729,
+   "lon": 12.541055
+  },
+  {
+   "name": "Farum",
+   "lat": 55.812105,
+   "lon": 12.373708
+  },
+  {
+   "name": "Flintholm",
+   "lat": 55.685543,
+   "lon": 12.498866
+  },
+  {
+   "name": "Frederikssund",
+   "lat": 55.834984,
+   "lon": 12.066185
+  },
+  {
+   "name": "Friheden",
+   "lat": 55.629423,
+   "lon": 12.483656
+  },
+  {
+   "name": "Fuglebakken",
+   "lat": 55.695307,
+   "lon": 12.52668
+  },
+  {
+   "name": "Gentofte",
+   "lat": 55.753595,
+   "lon": 12.541436
+  },
+  {
+   "name": "Glostrup",
+   "lat": 55.663094,
+   "lon": 12.398761
+  },
+  {
+   "name": "Greve",
+   "lat": 55.581217,
+   "lon": 12.295599
+  },
+  {
+   "name": "Grøndal",
+   "lat": 55.690533,
+   "lon": 12.515305
+  },
+  {
+   "name": "Hareskov",
+   "lat": 55.76522,
+   "lon": 12.407969
+  },
+  {
+   "name": "Hellerup",
+   "lat": 55.730591,
+   "lon": 12.566911
+  },
+  {
+   "name": "Herlev",
+   "lat": 55.718838,
+   "lon": 12.443548
+  },
+  {
+   "name": "Hillerød",
+   "lat": 55.927029,
+   "lon": 12.311414
+  },
+  {
+   "name": "Holte",
+   "lat": 55.807687,
+   "lon": 12.468534
+  },
+  {
+   "name": "Hundige",
+   "lat": 55.597449,
+   "lon": 12.333387
+  },
+  {
+   "name": "Husum",
+   "lat": 55.710287,
+   "lon": 12.463152
+  },
+  {
+   "name": "Hvidovre",
+   "lat": 55.664491,
+   "lon": 12.475015
+  },
+  {
+   "name": "Høje Taastrup",
+   "lat": 55.648967,
+   "lon": 12.268557
+  },
+  {
+   "name": "Ishøj",
+   "lat": 55.613385,
+   "lon": 12.357934
+  },
+  {
+   "name": "Islev",
+   "lat": 55.698877,
+   "lon": 12.469386
+  },
+  {
+   "name": "Jersie",
+   "lat": 55.520686,
+   "lon": 12.208474
+  },
+  {
+   "name": "Jyllingevej",
+   "lat": 55.690365,
+   "lon": 12.477924
+  },
+  {
+   "name": "Jægersborg",
+   "lat": 55.761885,
+   "lon": 12.521509
+  },
+  {
+   "name": "KB Hallen",
+   "lat": 55.677814,
+   "lon": 12.492339
+  },
+  {
+   "name": "Karlslunde",
+   "lat": 55.56629,
+   "lon": 12.268851
+  },
+  {
+   "name": "Kildebakke",
+   "lat": 55.744663,
+   "lon": 12.507964
+  },
+  {
+   "name": "Kildedal",
+   "lat": 55.751961,
+   "lon": 12.28646
+  },
+  {
+   "name": "Klampenborg",
+   "lat": 55.776794,
+   "lon": 12.588087
+  },
+  {
+   "name": "København Syd",
+   "lat": 55.652631,
+   "lon": 12.516191
+  },
+  {
+   "name": "Københavns Hovedbanegård",
+   "lat": 55.672453,
+   "lon": 12.565374
+  },
+  {
+   "name": "Køge",
+   "lat": 55.457979,
+   "lon": 12.186467
+  },
+  {
+   "name": "Køge Nord",
+   "lat": 55.49957,
+   "lon": 12.172604
+  },
+  {
+   "name": "Langgade",
+   "lat": 55.667395,
+   "lon": 12.504087
+  },
+  {
+   "name": "Lyngby",
+   "lat": 55.768059,
+   "lon": 12.503115
+  },
+  {
+   "name": "Malmparken",
+   "lat": 55.724663,
+   "lon": 12.385704
+  },
+  {
+   "name": "Måløv",
+   "lat": 55.747386,
+   "lon": 12.318128
+  },
+  {
+   "name": "Nordhavn",
+   "lat": 55.704972,
+   "lon": 12.591012
+  },
+  {
+   "name": "Nørrebro",
+   "lat": 55.700681,
+   "lon": 12.537804
+  },
+  {
+   "name": "Nørreport",
+   "lat": 55.683433,
+   "lon": 12.571769
+  },
+  {
+   "name": "Ordrup",
+   "lat": 55.76307,
+   "lon": 12.583649
+  },
+  {
+   "name": "Peter Bangs Vej",
+   "lat": 55.678033,
+   "lon": 12.503641
+  },
+  {
+   "name": "Ryparken",
+   "lat": 55.715484,
+   "lon": 12.559691
+  },
+  {
+   "name": "Rødovre",
+   "lat": 55.664801,
+   "lon": 12.459185
+  },
+  {
+   "name": "Sjælør",
+   "lat": 55.651521,
+   "lon": 12.526712
+  },
+  {
+   "name": "Skovbrynet",
+   "lat": 55.765163,
+   "lon": 12.43373
+  },
+  {
+   "name": "Skovlunde",
+   "lat": 55.723064,
+   "lon": 12.402713
+  },
+  {
+   "name": "Solrød Strand",
+   "lat": 55.533318,
+   "lon": 12.218064
+  },
+  {
+   "name": "Sorgenfri",
+   "lat": 55.781213,
+   "lon": 12.483589
+  },
+  {
+   "name": "Stengården",
+   "lat": 55.756718,
+   "lon": 12.473101
+  },
+  {
+   "name": "Stenløse",
+   "lat": 55.76685,
+   "lon": 12.190078
+  },
+  {
+   "name": "Svanemøllen",
+   "lat": 55.715534,
+   "lon": 12.578825
+  },
+  {
+   "name": "Sydhavn",
+   "lat": 55.654884,
+   "lon": 12.537608
+  },
+  {
+   "name": "Taastrup",
+   "lat": 55.652485,
+   "lon": 12.302094
+  },
+  {
+   "name": "Valby",
+   "lat": 55.663775,
+   "lon": 12.513592
+  },
+  {
+   "name": "Vallensbæk",
+   "lat": 55.623362,
+   "lon": 12.386781
+  },
+  {
+   "name": "Vangede",
+   "lat": 55.739285,
+   "lon": 12.524214
+  },
+  {
+   "name": "Vanløse",
+   "lat": 55.687172,
+   "lon": 12.491504
+  },
+  {
+   "name": "Veksø",
+   "lat": 55.749917,
+   "lon": 12.240591
+  },
+  {
+   "name": "Vesterport",
+   "lat": 55.675817,
+   "lon": 12.56241
+  },
+  {
+   "name": "Vigerslev Allé",
+   "lat": 55.659769,
+   "lon": 12.49905
+  },
+  {
+   "name": "Virum",
+   "lat": 55.796155,
+   "lon": 12.472976
+  },
+  {
+   "name": "Værløse",
+   "lat": 55.782451,
+   "lon": 12.371915
+  },
+  {
+   "name": "Ålholm",
+   "lat": 55.672066,
+   "lon": 12.493171
+  },
+  {
+   "name": "Åmarken",
+   "lat": 55.639768,
+   "lon": 12.499866
+  },
+  {
+   "name": "Ølby",
+   "lat": 55.47984,
+   "lon": 12.17566
+  },
+  {
+   "name": "Ølstykke",
+   "lat": 55.795767,
+   "lon": 12.159317
+  },
+  {
+   "name": "Østerport",
+   "lat": 55.693346,
+   "lon": 12.588361
+  }
+ ]
+}

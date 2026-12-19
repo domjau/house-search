@@ -1,0 +1,13 @@
+"""Search criteria. Change these to change what the scanner keeps."""
+
+MUNICIPALITIES = [
+    "gentofte", "lyngby-taarbaek", "gladsaxe",          # inner north
+    "rudersdal", "furesoe", "hoersholm", "alleroed",    # middle north
+]
+ADDRESS_TYPES = ["villa", "terraced house"]
+PRICE_MAX = 8_000_000
+MIN_LIVING_AREA = 100      # m²
+MIN_ROOMS = 4              # Boligsiden counts the living room, so 4 rooms ≈ 3 bedrooms
+MAX_STATION_M = 1500       # straight-line distance to nearest S-train station
+NOISE_LIMIT_DB = 58        # shown as a default filter on the website
+SOLD_LOOKBACK_DAYS = 180   # keep checking the land registry for a sold price this long

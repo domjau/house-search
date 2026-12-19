@@ -1,0 +1,27 @@
+name: Daily scan
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # 06:00 Danish winter time, 07:00 summer time
+  workflow_dispatch:
+
+concurrency: scan
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m scanner.run
+        env:
+          SUPABASE_URL: https://vpalojcrzurxrmtadrfi.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SITE_URL: https://domjau.github.io/house-search/
