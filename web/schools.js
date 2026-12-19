@@ -2,8 +2,9 @@
 // Data comes from data/schools.json + data/school_districts.geojson (built monthly by scripts/build_schools.py).
 
 const SEARCH_MUNIS = ["Gentofte", "Lyngby-Taarbæk", "Gladsaxe", "Rudersdal", "Furesø", "Hørsholm", "Allerød"];
-const TILES = "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png";
-const TILE_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>';
+const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
+const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
 
 const S = { schools: null, districts: null, byId: {}, err: null, selected: null, scope: "ours", map: null, mapEl: null, layers: null, fitted: null };
 
@@ -84,7 +85,8 @@ function drawMap(rows, listings, onPick) {
     S.mapEl = document.createElement("div");
     S.mapEl.className = "map";
     S.map = L.map(S.mapEl, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, tap: true }).setView([55.75, 12.5], 11);
-    L.tileLayer(TILES, { attribution: TILE_CREDIT, maxZoom: 19, subdomains: "abcd" }).addTo(S.map);
+    L.tileLayer(TILES, { attribution: TILE_CREDIT, maxZoom: 16 }).addTo(S.map);
+    L.tileLayer(LABELS, { maxZoom: 16, pane: "shadowPane" }).addTo(S.map);
   }
   document.getElementById("mapslot")?.replaceWith(S.mapEl);
   S.map.invalidateSize();
@@ -106,15 +108,15 @@ function drawMap(rows, listings, onPick) {
   for (const s of S.schools) {
     const isSel = s.osm === S.selected;
     const m = L.circleMarker([s.lat, s.lon], {
-      radius: isSel ? 9 : s.public ? 6 : 4, weight: s.public ? 2 : 1.5, color: s.public ? "#1c1917" : "#78716c",
-      fillColor: s.public ? (isSel ? "#4ade80" : "#fff") : "#f5f5f4", fillOpacity: 1,
+      radius: isSel ? 10 : s.public ? 6 : 3.5, weight: isSel ? 3 : s.public ? 1.5 : 1, color: s.public ? (isSel ? "#1c1917" : "#fff") : "#78716c",
+      fillColor: s.public ? gradeColor(s.grades?.avg) : "#f5f5f4", fillOpacity: 1,
     }).addTo(g);
     m.bindTooltip(`${s.name}${s.public ? "" : " (private)"}${s.grades?.avg ? " · " + s.grades.avg.toFixed(1) : ""}`, { direction: "top", offset: [0, -6] });
     m.on("click", () => onPick(s.osm));
   }
   for (const h of listings) {
     if (!h.lat) continue;
-    L.circleMarker([h.lat, h.lon], { radius: 4, weight: 1, color: "#fff", fillColor: "#16a34a", fillOpacity: 0.95 })
+    L.circleMarker([h.lat, h.lon], { radius: 4, weight: 1.5, color: "#1c1917", fillColor: "#4ade80", fillOpacity: 1 })
       .bindTooltip(`${h.address} · ${(h.price / 1e6).toFixed(1).replace(".", ",")} M`, { direction: "top" })
       .on("click", () => window.open(h.url, "_blank", "noopener"))
       .addTo(g);
@@ -206,7 +208,7 @@ export function renderSchools(target, listings, h, rerender) {
       <button class="chip" data-scope="all" aria-pressed="${S.scope === "all"}">All of greater Copenhagen</button>
     </div>
     <div id="mapslot" class="map"></div>
-    <div class="legend"><span><i class="dot pub"></i>Public school</span><span><i class="dot priv"></i>Private</span><span><i class="dot house"></i>House that fits</span>${hasGrades ? '<span><i class="sq" style="background:#166534"></i>8+ <i class="sq" style="background:#4d7c0f"></i>7+ <i class="sq" style="background:#a16207"></i>6+ avg</span>' : ""}</div>
+    <div class="legend"><span>Public school, exam average:</span><span><i class="dot" style="background:#166534"></i>8+</span><span><i class="dot" style="background:#4d7c0f"></i>7–8</span><span><i class="dot" style="background:#a16207"></i>6–7</span><span><i class="dot" style="background:#b91c1c"></i>under 6</span><span><i class="dot priv"></i>Private</span><span><i class="dot house"></i>House that fits</span></div>
     ${hasGrades ? "" : '<p class="note">Exam grades, national rank and pupil numbers appear here once the uddannelsesstatistik.dk key is added. Until then schools are sorted by how many fitting houses are in their district.</p>'}
     ${sel && !sel.public ? privateCard(sel, h) : ""}
     <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
