@@ -10,8 +10,8 @@ const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contr
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const S = { schools: null, districts: null, stations: [], byId: {}, err: null, selected: null, scope: "ours", map: null, mapEl: null, layers: null, fitted: null,
   f: loadF(), showF: false };
-const DEFAULT_F = { area: "", station: "", top: 0, wellbeing: 0, sfo: false, pool: false, sort: "overall" };
-function loadF() { try { return { sort: "overall", area: "", station: "", top: 0, wellbeing: 0, sfo: false, pool: false, ...JSON.parse(localStorage.getItem("hf-school-filters") || "{}") }; } catch { return { sort: "overall" }; } }
+const DEFAULT_F = { area: "", station: "", bike: false, top: 0, wellbeing: 0, sfo: false, pool: false, sort: "overall" };
+function loadF() { try { return { sort: "overall", area: "", station: "", bike: false, top: 0, wellbeing: 0, sfo: false, pool: false, ...JSON.parse(localStorage.getItem("hf-school-filters") || "{}") }; } catch { return { sort: "overall" }; } }
 function saveF() { localStorage.setItem("hf-school-filters", JSON.stringify(S.f)); }
 
 // ---------- data ----------
@@ -68,10 +68,12 @@ const metres = (a, b, c, d) => {
 
 const overallRank = (s) => s.grades?.score_rank ?? s.grades?.rank ?? null;
 const gwb = (s) => s.wellbeing?.["Generel trivsel"] ?? null;
+const schoolBike = (s) => (S.help?.bikeTimes && s.lat != null ? S.help.bikeTimes({ lat: s.lat, lon: s.lon }) : null);
 function passF(s) {
   const f = S.f;
   if (f.area && s.areaName !== f.area) return false;
   if (f.station && !(s.station && s.station.name === f.station && s.station.m <= 1500)) return false;
+  if (f.bike && !(schoolBike(s) && Math.max(...schoolBike(s)) <= (S.help?.BIKEABLE || 25))) return false;
   if (f.top && !(overallRank(s) && overallRank(s) <= f.top)) return false;
   if (f.wellbeing && !(gwb(s) >= f.wellbeing)) return false;
   if (f.sfo && !s.web?.sfo) return false;
@@ -282,6 +284,7 @@ function schoolCard(r, rank, h, open) {
     <div class="tiles">
       <div class="tile"><span>Pupils</span><b>${s.pupils ? s.pupils.toLocaleString("da-DK") : "–"}</b>${N.pupils ? `<small>DK avg ${N.pupils.avg.toLocaleString("da-DK")}</small>` : ""}</div>
       <div class="tile"><span>SFO</span><b>${s.web?.sfo ? "Yes" : "?"}</b><small>${s.web?.sfo ? "after-school care" : "not on website"}</small></div>
+      ${schoolBike(s) ? `<div class="tile"><span>Bike to work</span><b>${schoolBike(s).map((m) => m + " min").join(" · ")}</b><small>${S.help.WORK.map((w) => esc(w.place)).join(" · ")} from the school</small></div>` : ""}
       ${s.station ? `<div class="tile"><span>S-train</span><b>${esc(s.station.name)}</b><small>${Math.max(1, Math.round((s.station.m * 1.3) / 80))} min walk</small></div>` : ""}
     </div>`;
   const pills = [...(s.web?.highlights || []).map((x) => `<span class="pill hi">${esc(x)}</span>`),
@@ -322,7 +325,7 @@ function schoolFilters() {
   const areas = [...new Set(pub.map((s) => s.areaName).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
   const stations = [...new Set(pub.filter((s) => s.station && s.station.m <= 1500).map((s) => s.station.name))].sort((a, b) => a.localeCompare(b, "da"));
   const f = S.f;
-  const n = ["area", "station", "top", "wellbeing", "sfo", "pool"].filter((k) => f[k]).length;
+  const n = ["area", "station", "bike", "top", "wellbeing", "sfo", "pool"].filter((k) => f[k]).length;
   const opt = (v, t, cur) => `<option value="${v}"${String(cur) === String(v) ? " selected" : ""}>${t}</option>`;
   return `<div class="filters">
       <button class="chip" data-sfopen aria-expanded="${S.showF}" aria-pressed="${n > 0}">School filters${n ? " · " + n : ""}</button>
@@ -333,6 +336,7 @@ function schoolFilters() {
       <label class="fl"><span>Near S-train station (≤ 1,5 km)</span><select data-sf="station">${opt("", "Any station", f.station)}${stations.map((a) => opt(esc(a), esc(a) + " St.", f.station)).join("")}</select></label>
       <label class="fl"><span>Overall rank</span><select data-sf="top">${[[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]].map(([v, t]) => opt(v, t, f.top)).join("")}</select></label>
       <label class="fl"><span>Well-being</span><select data-sf="wellbeing">${[[0, "Any"], [3.9, "3,9+ (very high)"], [3.8, "3,8+"], [3.7, "3,7+"]].map(([v, t]) => opt(v, t, f.wellbeing)).join("")}</select></label>
+      <label class="fl check"><input type="checkbox" data-sf="bike" ${f.bike ? "checked" : ""}> Both of you can bike to work in ${S.help?.BIKEABLE || 25} min</label>
       <label class="fl check"><input type="checkbox" data-sf="sfo" ${f.sfo ? "checked" : ""}> Has SFO</label>
       <label class="fl check"><input type="checkbox" data-sf="pool" ${f.pool ? "checked" : ""}> Pool or sports hall nearby</label>
       <div class="fl wide fbtns"><button class="link-btn" data-sfreset style="color:var(--mute)">Clear school filters</button><button class="btn" data-sfopen>Done</button></div>
@@ -341,6 +345,7 @@ function schoolFilters() {
 
 // ---------- view ----------
 export function renderSchools(target, listings, h, rerender) {
+  S.help = h;
   if (S.err) { target.innerHTML = `<p class="err center pad">${h.esc(S.err)}</p>`; return; }
   if (!S.schools || !window.L) {
     target.innerHTML = '<p class="muted center pad">Loading schools…</p>';

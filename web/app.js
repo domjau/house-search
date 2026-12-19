@@ -5,8 +5,8 @@ import { renderSchools, selectSchool, loadSchools, getSchool } from "./schools.j
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById("app");
 
-const SORTS = [["new", "Newest"], ["score", "Best school + S-train"], ["school", "School rank"], ["station", "Closest S-train"], ["price", "Price, low to high"], ["sqm", "Price per m²"]];
-const DEFAULT_FILTERS = { priceMax: 8000000, minArea: 100, minRooms: 4, stationMax: 1500, noiseMax: NOISE_LIMIT_DB, schoolTop: 0, walk: false, plan: false, areas: [] };
+const SORTS = [["new", "Newest"], ["score", "Best overall: school, S-train, bike"], ["bike", "Shortest bike to work"], ["school", "School rank"], ["station", "Closest S-train"], ["price", "Price, low to high"], ["sqm", "Price per m²"]];
+const DEFAULT_FILTERS = { priceMax: 8000000, minArea: 100, minRooms: 4, stationMax: 1500, noiseMax: NOISE_LIMIT_DB, schoolTop: 0, bikeMax: 0, walk: false, plan: false, areas: [] };
 
 const state = {
   user: null, me: null, members: [], listings: [], votes: [], comments: [], lastRun: null,
@@ -22,6 +22,17 @@ function saveFilters() { localStorage.setItem("hf-filters", JSON.stringify(state
 const areaOf = (h) => ({ 2500: "Valby", 2720: "Vanløse" }[h.zip] || h.municipality || h.city);
 const schoolOf = (h) => (h.school_id ? getSchool(h.school_id) : null);
 const rankOf = (h) => schoolOf(h)?.grades?.score_rank ?? schoolOf(h)?.grades?.rank ?? null;
+// Workplaces (approximate building positions). Bike time = straight line x 1.3 for real streets, at 16 km/h.
+const WORK = [
+  { who: "Cristina", place: "NNE", addr: "Bredevej 2, Virum", lat: 55.7930, lon: 12.4960 },
+  { who: "Dominykas", place: "Novonesis", addr: "Biologiens Vej 2, Lyngby", lat: 55.7905, lon: 12.5190 },
+];
+const BIKE_KMH = 16, BIKEABLE = 25;
+function crowM(a, b, c, d) { const R = 6371e3, r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r; return Math.hypot(x, y) * R; }
+const bikeTimes = (h) => (h.lat == null ? null : WORK.map((w) => Math.max(1, Math.round((crowM(h.lat, h.lon, w.lat, w.lon) * 1.3) / 1000 / BIKE_KMH * 60))));
+const bikeWorst = (h) => { const t = bikeTimes(h); return t ? Math.max(...t) : null; };
+const PERFECT = { bikeMax: BIKEABLE, schoolTop: 25, stationMax: 1500 };
+const isPerfect = (f) => Object.entries(PERFECT).every(([k, v]) => f[k] === v);
 function passes(h) {
   const f = state.f;
   if ((h.price || 0) > f.priceMax) return false;
@@ -30,6 +41,7 @@ function passes(h) {
   if (f.stationMax && (h.station_m ?? 1e9) > f.stationMax) return false;
   if (f.noiseMax && h.noise_db != null && h.noise_db >= f.noiseMax) return false;
   if (f.schoolTop && !(rankOf(h) && rankOf(h) <= f.schoolTop)) return false;
+  if (f.bikeMax && !((bikeWorst(h) ?? 1e9) <= f.bikeMax)) return false;
   if (f.walk && !(h.school_walk_m && h.school_walk_m <= 1500)) return false;
   if (f.plan && !(h.floor_plans || []).length) return false;
   if (f.areas.length && !f.areas.includes(areaOf(h))) return false;
@@ -66,19 +78,23 @@ function noes(id) { return state.votes.filter((v) => v.listing_id === id && v.vo
 // Everyone on the invite list said yes (for a couple: you both like it).
 function allLike(h) { const n = Math.max(2, state.members.length); return likers(h.id).length >= n && !noes(h.id).length; }
 const walkMin = (m) => Math.max(1, Math.round(m / 80)); // ~4.8 km/h
-// 0-100: 60% how good the district school is nationally, 40% how close the S-train is.
+// 0-100: 45% how good the district school is nationally, 30% how close the S-train is, 25% the longer of the two bike commutes.
 function score(h) {
   const g = schoolOf(h)?.grades;
-  const sch = g?.rank ? 100 * (1 - (g.rank - 1) / g.of) : 40;
+  const r = g?.score_rank ?? g?.rank;
+  const sch = r ? 100 * (1 - (r - 1) / g.of) : 40;
   const walk = (h.station_m || 3000) * 1.3;
   const st = Math.max(0, 100 - Math.max(0, walk - 400) / 16); // 100 within ~5 min walk, 0 at ~25 min
-  return Math.round(0.6 * sch + 0.4 * st);
+  const b = bikeWorst(h);
+  const bike = b == null ? 50 : Math.max(0, Math.min(100, 100 - (b - 10) * 4)); // 100 at 10 min, 40 at 25, 0 at 35
+  return Math.round(0.45 * sch + 0.3 * st + 0.25 * bike);
 }
 function sortList(list) {
   const by = {
     score: (a, b) => score(b) - score(a),
     school: (a, b) => (rankOf(a) ?? 9999) - (rankOf(b) ?? 9999),
     station: (a, b) => (a.station_m ?? 1e9) - (b.station_m ?? 1e9),
+    bike: (a, b) => (bikeWorst(a) ?? 1e9) - (bikeWorst(b) ?? 1e9),
     price: (a, b) => (a.price || 0) - (b.price || 0),
     sqm: (a, b) => a.price / (a.living_area || 1) - b.price / (b.living_area || 1),
   }[state.sort];
@@ -253,7 +269,7 @@ function post(h) {
         : `<div class="price"><b>${kr(h.price)}</b><small>${h.days_on_market ?? Math.round(days(h.first_seen))} days on market</small>${drop ? `<span class="drop">−${kr(drop)}</span>` : ""}</div>`}
       <div class="facts">${esc(h.living_area)} m² · ${esc(h.rooms)} rooms${h.lot_area ? ` · ${esc(h.lot_area)} m² lot` : ""}${h.year_built ? ` · built ${esc(h.year_built)}` : ""}${h.energy_label ? ` · energy ${esc(h.energy_label)}` : ""}${h.monthly_expense ? ` · ejerudgift ${kr(h.monthly_expense)}/md` : ""}</div>
       ${allLike(h) ? `<div class="both">♥ ${state.members.length > 2 ? "Everyone likes this" : "You both like this"}</div>` : ""}
-      <div class="kv">S-train: ${esc(h.station_name)} St. ${km(h.station_m || 0)} · <span class="${(h.station_m || 1e9) * 1.3 <= 1000 ? "ok" : ""}">${walkMin((h.station_m || 0) * 1.3)} min walk</span><br>Road noise: <span class="${noiseCls}">${noise}</span><br>School: ${school}</div>
+      <div class="kv">S-train: ${esc(h.station_name)} St. ${km(h.station_m || 0)} · <span class="${(h.station_m || 1e9) * 1.3 <= 1000 ? "ok" : ""}">${walkMin((h.station_m || 0) * 1.3)} min walk</span>${bikeLine(h)}<br>Road noise: <span class="${noiseCls}">${noise}</span><br>School: ${school}</div>
       ${thread(h, talk)}
     </div></article>`;
 }
@@ -292,6 +308,10 @@ function renderFeed() {
     ${state.toast ? '<div class="toast" role="status"><span>House hidden</span><button data-undo>Undo</button></div>' : ""}`;
 }
 
+function bikeLine(h) {
+  const t = bikeTimes(h); if (!t) return "";
+  return `<br>Bike to work: ${WORK.map((w, i) => `<span class="${t[i] <= BIKEABLE ? "ok" : "warn"}">${esc(w.who)} ${t[i]} min</span>`).join(" · ")}`;
+}
 function sel(key, label, opts) {
   return `<label class="fl"><span>${label}</span><select data-fsel="${key}">${opts.map(([v, t]) => `<option value="${v}"${String(state.f[key]) === String(v) ? " selected" : ""}>${t}</option>`).join("")}</select></label>`;
 }
@@ -299,10 +319,12 @@ function filterBar() {
   const f = state.f, n = changedFilters();
   const areas = [...new Set(state.listings.map(areaOf).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
   const summary = [`≤ ${(f.priceMax / 1e6).toLocaleString("da-DK")} M`, `${f.minArea} m²+`, `${f.minRooms - 1}+ bedrooms`,
-    f.stationMax ? `S-train ≤ ${km(f.stationMax)}` : "", f.noiseMax ? `noise < ${f.noiseMax} dB` : "", f.schoolTop ? `school top ${f.schoolTop}` : "",
+    f.stationMax ? `S-train ≤ ${km(f.stationMax)}` : "", f.noiseMax ? `noise < ${f.noiseMax} dB` : "", f.schoolTop ? `school top ${f.schoolTop}` : "", f.bikeMax ? `both bike ≤ ${f.bikeMax} min` : "",
     f.walk ? "school walkable" : "", f.plan ? "has floor plan" : "", f.areas.length ? f.areas.join(", ") : ""].filter(Boolean).join(" · ");
   return `<div class="filters">
       <button class="chip" data-fopen aria-expanded="${state.showFilters}" aria-pressed="${n > 0}">Filters${n ? " · " + n : ""}</button>
+      <button class="chip star" data-fperfect aria-pressed="${isPerfect(f)}" title="Top 25 school, S-train within 1,5 km, both of you bike to work in ${BIKEABLE} min or less">★ Perfect match</button>
+      <button class="chip" data-ftoggle="bikeMax" aria-pressed="${f.bikeMax === BIKEABLE}">Both bike ≤ ${BIKEABLE} min</button>
       <button class="chip" data-ftoggle="schoolTop" aria-pressed="${f.schoolTop === 25}">Top 25 school</button>
       <button class="chip" data-ftoggle="walk" aria-pressed="${f.walk}">Kids can walk</button>
       <button class="chip" data-ftoggle="plan" aria-pressed="${f.plan}">Has floor plan</button>
@@ -314,6 +336,7 @@ function filterBar() {
       ${sel("stationMax", "S-train within", [[500, "0,5 km"], [1000, "1 km"], [1500, "1,5 km"], [2000, "2 km"], [3000, "3 km"], [0, "Any distance"]])}
       ${sel("noiseMax", "Road noise", [[55, "Under 55 dB (quiet)"], [58, "Under 58 dB"], [65, "Under 65 dB"], [0, "Any"]])}
       ${sel("schoolTop", "District school rank", [[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]])}
+      ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "15 min or less"], [20, "20 min or less"], [25, "25 min or less"], [30, "30 min or less"]])}
       <div class="fl wide"><span>Areas</span><div class="area-chips">${areas.map((a) => `<button class="chip sm" data-farea="${esc(a)}" aria-pressed="${f.areas.includes(a)}">${esc(a)}</button>`).join("")}</div></div>
       <div class="fl wide fbtns"><button class="link-btn" data-freset style="color:var(--mute)">Reset to our criteria</button><button class="btn" data-fopen>Show houses</button></div>
     </div>` : `<p class="fsum">${esc(summary)}</p>`}`;
@@ -322,7 +345,7 @@ function filterBar() {
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
   const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);
-  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings }, () => state.mode === "schools" && render());
+  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings, bikeTimes, WORK, BIKEABLE }, () => state.mode === "schools" && render());
 }
 
 function renderAccess() {
@@ -367,8 +390,9 @@ app.addEventListener("click", async (e) => {
   else if ("school" in t.dataset) { if (t.dataset.school) selectSchool(t.dataset.school); state.mode = "schools"; render(); window.scrollTo(0, 0); }
   else if (t.dataset.tab) { state.tab = t.dataset.tab; state.toast = null; render(); window.scrollTo(0, 0); }
   else if ("fopen" in t.dataset) { state.showFilters = !state.showFilters; render(); }
-  else if (t.dataset.ftoggle) { const k = t.dataset.ftoggle; state.f[k] = k === "schoolTop" ? (state.f.schoolTop === 25 ? 0 : 25) : !state.f[k]; saveFilters(); render(); }
+  else if (t.dataset.ftoggle) { const k = t.dataset.ftoggle; state.f[k] = k === "schoolTop" ? (state.f.schoolTop === 25 ? 0 : 25) : k === "bikeMax" ? (state.f.bikeMax === BIKEABLE ? 0 : BIKEABLE) : !state.f[k]; saveFilters(); render(); }
   else if (t.dataset.farea) { const a = t.dataset.farea, s = new Set(state.f.areas); s.has(a) ? s.delete(a) : s.add(a); state.f.areas = [...s]; saveFilters(); render(); }
+  else if ("fperfect" in t.dataset) { const on = isPerfect(state.f); for (const [k, v] of Object.entries(PERFECT)) state.f[k] = on ? DEFAULT_FILTERS[k] : v; if (!on) state.sort = "score"; saveFilters(); localStorage.setItem("hf-sort", state.sort); render(); }
   else if ("freset" in t.dataset) { state.f = { ...DEFAULT_FILTERS }; saveFilters(); render(); }
   else if (t.dataset.vote) vote(t.closest(".post").dataset.id, Number(t.dataset.vote));
   else if ("undo" in t.dataset) vote(state.toast, -1);

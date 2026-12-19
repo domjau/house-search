@@ -5,10 +5,13 @@ system fonts with Inter first, and no external CSS or scripts.
 """
 import datetime as dt
 import html
+import math
 import os
 import smtplib
 from email.message import EmailMessage
 from email.utils import formataddr, make_msgid
+
+from . import config
 
 INK, INK2, MUTE, FAINT, LINE, BG, OK = "#1c1917", "#44403c", "#57534e", "#78716c", "#e7e5e4", "#fafaf9", "#166534"
 FONT = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -84,6 +87,8 @@ def _card(h, kind, extra=None):
         pills += _pill(nt, color=OK if h.get("noise_db") == 0 else INK2)
     if h.get("school_walk_m") and h["school_walk_m"] <= 1500:
         pills += _pill(f"School {km(h['school_walk_m'])} walk", color=OK)
+    for who, mins in bike_times(h):
+        pills += _pill(f"{who} bikes {mins} min", color=OK if mins <= config.BIKEABLE_MIN else INK2)
     if plan and not sold:
         pills += f'<a href="{e(plan)}" style="text-decoration:none">{_pill("Floor plan ↗")}</a>'
 
@@ -114,6 +119,19 @@ def top_label(rank):
         if rank and rank <= n:
             return f"Top {n} in Denmark"
     return None
+
+
+def bike_times(h):
+    """Estimated bike minutes to each workplace: straight line x 1.3, at config.BIKE_KMH."""
+    if h.get("lat") is None or h.get("lon") is None:
+        return []
+    out = []
+    for who, _place, lat, lon in config.WORKPLACES:
+        x = math.radians(lon - h["lon"]) * math.cos(math.radians((lat + h["lat"]) / 2))
+        y = math.radians(lat - h["lat"])
+        metres = math.hypot(x, y) * 6371e3 * 1.3
+        out.append((who, max(1, round(metres / 1000 / config.BIKE_KMH * 60))))
+    return out
 
 
 def school_block(h):

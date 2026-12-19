@@ -177,7 +177,7 @@ span.cmp-x{background:none}
 .t-med{stroke:#a8a29e;stroke-width:1;stroke-dasharray:3 3}
 .t-medl,.t-x{font-size:9px;fill:var(--faint)}.t-x{text-anchor:middle}
 .t-lab{font-size:12px;font-weight:600;fill:var(--ink)}
-.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
 .tile{background:var(--bg);border-radius:10px;padding:8px 10px;display:flex;flex-direction:column;min-width:0}
 .tile span{font-size:11px;color:var(--mute)}.tile b{font-size:15px;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tile small{font-size:11px;color:var(--faint)}
 .cmp{display:flex;flex-direction:column;gap:4px;padding:10px 0;border-bottom:1px solid #f5f5f4}
@@ -219,3 +219,6 @@ html{overscroll-behavior-x:none;-webkit-text-size-adjust:100%;text-size-adjust:1
 .chip{position:relative}
 /* iPhone zooms in (and the page slides sideways) when a field's text is under 16px */
 @media (max-width:700px){input,select,textarea{font-size:16px}}
+.chip.star{font-weight:600}
+.chip.star[aria-pressed=true]{background:var(--ok);border-color:var(--ok);color:#fff}
+@media (min-width:600px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}

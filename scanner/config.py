@@ -17,3 +17,11 @@ MAX_STATION_M = 1500       # straight-line distance to nearest S-train station
 NOISE_LIMIT_DB = 58        # shown as a default filter on the website
 SOLD_LOOKBACK_DAYS = 180   # keep checking the land registry for a sold price this long
 EMAIL_SCHOOL_TOP = 100     # morning email: only houses whose district school is in Denmark's top 100 (overall rank)
+
+# Workplaces for the bike-to-work estimate (approximate building positions; keep in sync with WORK in web/app.js).
+WORKPLACES = [
+    ("Cristina", "NNE", 55.7930, 12.4960),
+    ("Dominykas", "Novonesis", 55.7905, 12.5190),
+]
+BIKE_KMH = 16             # straight line x 1.3 for real streets
+BIKEABLE_MIN = 25
