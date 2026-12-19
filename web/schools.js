@@ -38,6 +38,8 @@ export async function loadSchools() {
 }
 
 export const schoolsReady = () => !!S.schools;
+export const allSchools = () => S.schools || [];
+export const allStations = () => S.stations || [];
 export function getSchool(id) { return S.byId[id] || null; }
 
 export function unfocusSchool() { S.focus = false; }

@@ -419,6 +419,7 @@ function renderInsightsPage() {
   renderInsights(document.getElementById("insights"), state.listings, {
     isSold, getSchool, bikeTimes, schoolsReady, loadSchools,
     rerender: () => state.mode === "insights" && render(),
+    openSchool: (id) => { state.backY = null; selectSchool(id, true); state.mode = "schools"; render(); window.scrollTo(0, 0); },
     goHouse: (id) => { state.mode = "houses"; state.tab = "all"; render(); requestAnimationFrame(() => { const el = document.querySelector(`.post[data-id="${CSS.escape(id)}"]`); if (el) el.scrollIntoView({ block: "start" }); else alertBar("That house is hidden by your filters."); }); },
   });
 }

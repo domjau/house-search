@@ -1,11 +1,11 @@
 // Insights: what moves the price per m² — school, S-train, distance to Copenhagen — with a regression model,
 // a school x S-train heatmap, a distance curve, an explorable scatter and a "good value" map.
-import { loadLeaflet, TILES, LABELS, TILE_CREDIT } from "./schools.js";
+import { loadLeaflet, TILES, LABELS, TILE_CREDIT, allSchools, allStations } from "./schools.js";
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const CPH = [55.6761, 12.5683]; // City Hall Square
 const GREEN = ["#f0fdf4", "#dcfce7", "#bbf7d0", "#86efac", "#4ade80", "#22c55e", "#16a34a", "#15803d", "#166534"];
-const I = { xKey: "school", map: null, layer: null, sel: null };
+const I = { xKey: "school", map: null, layer: null, sel: null, amap: null, alayers: {}, on: { price: true, noise: true, schools: true, stations: true }, noise: null };
 
 // ---------- maths ----------
 const median = (a) => { if (!a.length) return null; const b = a.slice().sort((x, y) => x - y), m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
@@ -180,6 +180,66 @@ function drawMap(rows) {
   const b = L.latLngBounds(rows.map((r) => [r.h.lat, r.h.lon])); if (b.isValid()) I.map.fitBounds(b, { padding: [16, 16] });
 }
 
+
+// ---------- area map: price heat + road noise + schools + S-train ----------
+const NOISE = [[55, "#fde68a"], [60, "#fbbf24"], [65, "#f97316"], [70, "#dc2626"], [75, "#7f1d1d"]];
+const schoolCol = (r) => (!r ? "#a8a29e" : r <= 50 ? "#166534" : r <= 200 ? "#22c55e" : r <= 400 ? "#f59e0b" : "#a8a29e");
+function priceGrid(rows) {
+  const dLat = 0.0055, dLon = 0.009; // ~600 m cells
+  const lats = rows.map((r) => r.h.lat), lons = rows.map((r) => r.h.lon);
+  const cells = [];
+  for (let la = Math.min(...lats) - dLat; la <= Math.max(...lats) + dLat; la += dLat)
+    for (let lo = Math.min(...lons) - dLon; lo <= Math.max(...lons) + dLon; lo += dLon) {
+      const c = [la + dLat / 2, lo + dLon / 2];
+      let ws = 0, vs = 0, near = Infinity;
+      for (const r of rows) { const d = crowKm(c[0], c[1], r.h.lat, r.h.lon); near = Math.min(near, d); if (d < 2.5) { const w = 1 / Math.max(0.15, d) ** 2; ws += w; vs += w * r.sqm; } }
+      if (near <= 1.1 && ws) cells.push({ b: [[la, lo], [la + dLat, lo + dLon]], v: vs / ws });
+    }
+  return cells;
+}
+function drawArea(rows, ctx) {
+  const el = document.getElementById("areamap"); if (!el || !window.L) return;
+  if (I.amap && I.amap.getContainer() !== el) { I.amap.remove(); I.amap = null; I.alayers = {}; }
+  if (!I.amap) {
+    I.amap = L.map(el, { zoomControl: true, scrollWheelZoom: false, preferCanvas: true });
+    L.tileLayer(TILES, { attribution: TILE_CREDIT + " · Noise: Miljøstyrelsen", maxZoom: 17 }).addTo(I.amap);
+    I.amap.createPane("labels"); I.amap.getPane("labels").style.zIndex = 450; I.amap.getPane("labels").style.pointerEvents = "none";
+    L.tileLayer(LABELS, { maxZoom: 17, pane: "labels" }).addTo(I.amap);
+    const b = L.latLngBounds(rows.map((r) => [r.h.lat, r.h.lon])); if (b.isValid()) I.amap.fitBounds(b, { padding: [10, 10] });
+  }
+  for (const l of Object.values(I.alayers)) l.remove();
+  I.alayers = {};
+  const canvas = L.canvas({ padding: 0.3 });
+  if (I.on.price) {
+    const cells = priceGrid(rows), vs = cells.map((c) => c.v), lo = quant(vs, 0.1), hi = quant(vs, 0.9);
+    I.alayers.price = L.layerGroup(cells.map((c) => L.rectangle(c.b, { renderer: canvas, stroke: false, fillColor: ramp((c.v - lo) / (hi - lo || 1)), fillOpacity: 0.55, interactive: true })
+      .bindTooltip(`About ${fmtK(c.v)} kr/m² here`, { sticky: true }))).addTo(I.amap);
+    I.priceRange = [lo, hi];
+  }
+  if (I.on.noise && I.noise) {
+    I.alayers.noise = L.geoJSON(I.noise, { renderer: canvas, interactive: false,
+      style: (f) => ({ stroke: false, fillColor: (NOISE.find(([d]) => d === f.properties.lden_min) || NOISE[0])[1], fillOpacity: 0.5 }) }).addTo(I.amap);
+  }
+  if (I.on.stations) {
+    I.alayers.stations = L.layerGroup(allStations().map((st) => L.circleMarker([st.lat, st.lon], { radius: 4.5, weight: 2, color: "#fff", fillColor: "#1d4ed8", fillOpacity: 1, pane: "markerPane" })
+      .bindTooltip(`<b>${esc(st.name)} St.</b><br>S-train`, { direction: "top" }))).addTo(I.amap);
+  }
+  if (I.on.schools) {
+    const pub = allSchools().filter((s) => s.public && s.lat != null && (s.grades?.score_rank || s.grades?.rank));
+    I.alayers.schools = L.layerGroup(pub.map((s) => { const r = s.grades.score_rank ?? s.grades.rank;
+      return L.circleMarker([s.lat, s.lon], { radius: r <= 50 ? 6.5 : r <= 200 ? 5 : 4, weight: 1.5, color: "#fff", fillColor: schoolCol(r), fillOpacity: 1 })
+        .bindTooltip(`<b>${esc(s.name)}</b><br>#${r} in Denmark${s.grades.avg ? ` · exams ${String(s.grades.avg).replace(".", ",")}` : ""}`, { direction: "top" })
+        .on("click", () => ctx.openSchool?.(s.osm)); })).addTo(I.amap);
+  }
+}
+function areaLegend() {
+  return `<div class="am-leg">
+    ${I.on.price && I.priceRange ? `<span><i class="grad" style="background:linear-gradient(90deg,${GREEN.join(",")})"></i>${fmtK(I.priceRange[0])}–${fmtK(I.priceRange[1])} kr/m²</span>` : ""}
+    ${I.on.noise ? `<span>${NOISE.map(([d, c]) => `<i class="sw" style="background:${c}" title="${d}+ dB"></i>`).join("")} road noise 55→75+ dB</span>` : ""}
+    ${I.on.schools ? `<span><i class="pt" style="background:#166534"></i>top 50 <i class="pt" style="background:#22c55e"></i>≤200 <i class="pt" style="background:#f59e0b"></i>≤400 <i class="pt" style="background:#a8a29e"></i>lower · schools</span>` : ""}
+    ${I.on.stations ? `<span><i class="pt" style="background:#1d4ed8;width:12px;height:12px"></i>S-train station</span>` : ""}</div>`;
+}
+
 // ---------- page ----------
 export function renderInsights(target, listings, ctx) {
   if (!ctx.schoolsReady()) { target.innerHTML = '<p class="muted center pad">Loading statistics…</p>'; ctx.loadSchools().then(ctx.rerender); return; }
@@ -202,6 +262,11 @@ export function renderInsights(target, listings, ctx) {
         <div><b>${Math.round(m.r2 * 100)}%</b><small>of price differences explained</small></div>
       </div>
     </header>
+    <section class="ins-card"><h3>The area at a glance</h3>
+      <p class="ins-sub">Price per m² as a heat layer, road noise zones, schools by national rank and S-train stations. Turn layers on and off; tap a school to open it.</p>
+      <div class="sc-tabs">${[["price", "Price heat"], ["noise", "Road noise"], ["schools", "Schools"], ["stations", "S-train"]].map(([k, l]) => `<button class="chip sm" data-layer="${k}" aria-pressed="${I.on[k]}">${l}</button>`).join("")}</div>
+      <div id="areamap" class="map ins-map tall"></div><div id="amleg"></div>
+    </section>
     <section class="ins-card"><h3>The price effect of each factor</h3>
       <p class="ins-sub">Change in price per m² with everything else held equal. Bars show the estimate; the light band is the 95% uncertainty range. Grey means the data can't tell it apart from zero yet.</p>
       ${effectChart(m)}
@@ -218,5 +283,8 @@ export function renderInsights(target, listings, ctx) {
   target.querySelectorAll("[data-xkey]").forEach((b) => (b.onclick = () => { I.xKey = b.dataset.xkey; ctx.rerender(); }));
   target.querySelectorAll("[data-gohouse]").forEach((b) => (b.onclick = () => ctx.goHouse(b.dataset.gohouse)));
   target.querySelectorAll(".scat .dot").forEach((d) => (d.onclick = () => ctx.goHouse(d.dataset.hid)));
-  loadLeaflet().then(() => drawMap(rows));
+  target.querySelectorAll("[data-layer]").forEach((b) => (b.onclick = () => { I.on[b.dataset.layer] = !I.on[b.dataset.layer]; b.setAttribute("aria-pressed", I.on[b.dataset.layer]); paintArea(); }));
+  const paintArea = () => { drawArea(rows, ctx); const lg = document.getElementById("amleg"); if (lg) lg.innerHTML = areaLegend(); };
+  const noise = I.noise ? Promise.resolve() : fetch("data/noise_lite.geojson").then((r) => r.json()).then((j) => { I.noise = j; }).catch(() => {});
+  loadLeaflet().then(() => { drawMap(rows); paintArea(); return noise; }).then(paintArea);
 }
