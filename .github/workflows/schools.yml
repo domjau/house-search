@@ -29,4 +29,4 @@ jobs:
           git config user.name "house-search bot"
           git config user.email "actions@users.noreply.github.com"
           git add data/schools.json data/school_districts.geojson
-          git diff --cached --quiet || (git commit -m "Update school data" && git push)
+          git diff --cached --quiet || (git commit -m "Update school data" && git pull --rebase origin main && git push)
