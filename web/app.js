@@ -1,6 +1,7 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_KEY, NOISE_LIMIT_DB } from "./config.js";
 import { renderSchools, selectSchool, loadSchools, getSchool } from "./schools.js";
+import { openTour, tourSeen, guideHTML, wireGuide } from "./tour.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById("app");
@@ -27,7 +28,9 @@ const WORK = [
   { who: "Cristina", place: "NNE", addr: "Bredevej 2, Virum", lat: 55.7930, lon: 12.4960 },
   { who: "Dominykas", place: "Novonesis", addr: "Biologiens Vej 2, Lyngby", lat: 55.7905, lon: 12.5190 },
 ];
-const BIKE_KMH = 16, BIKEABLE = 25;
+const BIKE_KMH = 16, BIKEABLE = 25, BIKE_PERFECT = 15;
+// Bike tiers: up to 15 min perfect (green), up to 25 min ok (amber), longer is red.
+const bikeTier = (m) => (m <= BIKE_PERFECT ? "perfect" : m <= BIKEABLE ? "okish" : "far");
 function crowM(a, b, c, d) { const R = 6371e3, r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r; return Math.hypot(x, y) * R; }
 const bikeTimes = (h) => (h.lat == null ? null : WORK.map((w) => Math.max(1, Math.round((crowM(h.lat, h.lon, w.lat, w.lon) * 1.3) / 1000 / BIKE_KMH * 60))));
 const bikeWorst = (h) => { const t = bikeTimes(h); return t ? Math.max(...t) : null; };
@@ -86,7 +89,7 @@ function score(h) {
   const walk = (h.station_m || 3000) * 1.3;
   const st = Math.max(0, 100 - Math.max(0, walk - 400) / 16); // 100 within ~5 min walk, 0 at ~25 min
   const b = bikeWorst(h);
-  const bike = b == null ? 50 : Math.max(0, Math.min(100, 100 - (b - 10) * 4)); // 100 at 10 min, 40 at 25, 0 at 35
+  const bike = b == null ? 50 : Math.max(0, Math.min(100, b <= 15 ? 100 : b <= 25 ? 100 - (b - 15) * 4 : 60 - (b - 25) * 6)); // 100 up to 15 min, 60 at 25, 0 at 35
   return Math.round(0.45 * sch + 0.3 * st + 0.25 * bike);
 }
 function sortList(list) {
@@ -175,6 +178,8 @@ function renderInner() {
   if (!state.user) return renderLogin();
   if (!state.members.some((m) => m.email.toLowerCase() === state.me)) return renderNoAccess();
   if (state.view === "access") return renderAccess();
+  if (state.view === "guide") { app.innerHTML = guideHTML(); wireGuide(app); return; }
+  if (!tourSeen() && !document.querySelector(".tour")) setTimeout(() => openTour(tourCtx()), 400);
   if (state.mode === "schools") return renderSchoolsPage();
   renderFeed();
 }
@@ -219,12 +224,17 @@ function renderNoAccess() {
   document.getElementById("out").onclick = () => sb.auth.signOut();
 }
 
+function tourCtx() {
+  const n = nameOf(state.me);
+  const perfect = state.listings.filter((h) => !isSold(h) && passes({ ...h }) && (bikeWorst(h) ?? 1e9) <= BIKEABLE && rankOf(h) && rankOf(h) <= 25 && (h.station_m ?? 1e9) <= 1500 && (h.price || 0) <= DEFAULT_FILTERS.priceMax && (h.living_area || 0) >= DEFAULT_FILTERS.minArea && (h.rooms || 0) >= DEFAULT_FILTERS.minRooms).length;
+  return { first: n === "you" ? (state.me || "").split("@")[0].split(/[._-]/)[0].replace(/^./, (c) => c.toUpperCase()) : n.split(" ")[0], w1: WORK[0].place, w2: WORK[1].place, perfect, scanned: state.listings.length };
+}
 function header() {
   const tabs = [["new", "New"], ["all", "All"], ["liked", "Liked"], ["both", state.members.length > 2 ? "Everyone likes" : "Both like"], ["talk", "Discussed"], ["sold", "Sold"], ["hidden", "Hidden"]];
   const run = state.lastRun ? new Date(state.lastRun.finished_at).toLocaleString("da-DK", { weekday: "short", hour: "2-digit", minute: "2-digit" }) : "not yet";
   return `<div class="top"><div class="wrap">
     <div class="row"><h1><img src="logo.svg" alt="" width="26" height="26">House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
-      <button data-go="access">Access</button></div></div>
+      <button data-go="guide" class="guide-btn">Guide</button><button data-go="access">Access</button></div></div>
     <div class="mode" role="group" aria-label="View"><button data-mode="houses" aria-pressed="${state.mode === "houses"}">Houses</button><button data-mode="schools" aria-pressed="${state.mode === "schools"}">Best schools</button></div>
     ${state.mode === "schools" ? "" : `<nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>`}
   </div></div>`;
@@ -310,7 +320,7 @@ function renderFeed() {
 
 function bikeLine(h) {
   const t = bikeTimes(h); if (!t) return "";
-  return `<br>Bike to work: ${WORK.map((w, i) => `<span class="${t[i] <= BIKEABLE ? "ok" : "warn"}">${esc(w.who)} ${t[i]} min</span>`).join(" · ")}`;
+  return `<br>Bike to work: ${WORK.map((w, i) => `<span class="bk ${bikeTier(t[i])}">${esc(w.who)} ${t[i]} min</span>`).join(" · ")}`;
 }
 function sel(key, label, opts) {
   return `<label class="fl"><span>${label}</span><select data-fsel="${key}">${opts.map(([v, t]) => `<option value="${v}"${String(state.f[key]) === String(v) ? " selected" : ""}>${t}</option>`).join("")}</select></label>`;
@@ -325,6 +335,7 @@ function filterBar() {
       <button class="chip" data-fopen aria-expanded="${state.showFilters}" aria-pressed="${n > 0}">Filters${n ? " · " + n : ""}</button>
       <button class="chip star" data-fperfect aria-pressed="${isPerfect(f)}" title="Top 25 school, S-train within 1,5 km, both of you bike to work in ${BIKEABLE} min or less">★ Perfect match</button>
       <button class="chip" data-ftoggle="bikeMax" aria-pressed="${f.bikeMax === BIKEABLE}">Both bike ≤ ${BIKEABLE} min</button>
+      <button class="chip" data-fbike15 aria-pressed="${f.bikeMax === BIKE_PERFECT}">Bike ≤ ${BIKE_PERFECT} min</button>
       <button class="chip" data-ftoggle="schoolTop" aria-pressed="${f.schoolTop === 25}">Top 25 school</button>
       <button class="chip" data-ftoggle="walk" aria-pressed="${f.walk}">Kids can walk</button>
       <button class="chip" data-ftoggle="plan" aria-pressed="${f.plan}">Has floor plan</button>
@@ -336,7 +347,7 @@ function filterBar() {
       ${sel("stationMax", "S-train within", [[500, "0,5 km"], [1000, "1 km"], [1500, "1,5 km"], [2000, "2 km"], [3000, "3 km"], [0, "Any distance"]])}
       ${sel("noiseMax", "Road noise", [[55, "Under 55 dB (quiet)"], [58, "Under 58 dB"], [65, "Under 65 dB"], [0, "Any"]])}
       ${sel("schoolTop", "District school rank", [[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]])}
-      ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "15 min or less"], [20, "20 min or less"], [25, "25 min or less"], [30, "30 min or less"]])}
+      ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "Perfect: 15 min or less"], [20, "20 min or less"], [25, "OK: 25 min or less"], [30, "30 min or less"]])}
       <div class="fl wide"><span>Areas</span><div class="area-chips">${areas.map((a) => `<button class="chip sm" data-farea="${esc(a)}" aria-pressed="${f.areas.includes(a)}">${esc(a)}</button>`).join("")}</div></div>
       <div class="fl wide fbtns"><button class="link-btn" data-freset style="color:var(--mute)">Reset to our criteria</button><button class="btn" data-fopen>Show houses</button></div>
     </div>` : `<p class="fsum">${esc(summary)}</p>`}`;
@@ -345,7 +356,7 @@ function filterBar() {
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
   const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);
-  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings, bikeTimes, WORK, BIKEABLE }, () => state.mode === "schools" && render());
+  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings, bikeTimes, bikeTier, WORK, BIKEABLE }, () => state.mode === "schools" && render());
 }
 
 function renderAccess() {
@@ -392,6 +403,7 @@ app.addEventListener("click", async (e) => {
   else if ("fopen" in t.dataset) { state.showFilters = !state.showFilters; render(); }
   else if (t.dataset.ftoggle) { const k = t.dataset.ftoggle; state.f[k] = k === "schoolTop" ? (state.f.schoolTop === 25 ? 0 : 25) : k === "bikeMax" ? (state.f.bikeMax === BIKEABLE ? 0 : BIKEABLE) : !state.f[k]; saveFilters(); render(); }
   else if (t.dataset.farea) { const a = t.dataset.farea, s = new Set(state.f.areas); s.has(a) ? s.delete(a) : s.add(a); state.f.areas = [...s]; saveFilters(); render(); }
+  else if ("fbike15" in t.dataset) { state.f.bikeMax = state.f.bikeMax === BIKE_PERFECT ? 0 : BIKE_PERFECT; saveFilters(); render(); }
   else if ("fperfect" in t.dataset) { const on = isPerfect(state.f); for (const [k, v] of Object.entries(PERFECT)) state.f[k] = on ? DEFAULT_FILTERS[k] : v; if (!on) state.sort = "score"; saveFilters(); localStorage.setItem("hf-sort", state.sort); render(); }
   else if ("freset" in t.dataset) { state.f = { ...DEFAULT_FILTERS }; saveFilters(); render(); }
   else if (t.dataset.vote) vote(t.closest(".post").dataset.id, Number(t.dataset.vote));
@@ -405,6 +417,7 @@ app.addEventListener("click", async (e) => {
     const { error } = await sb.from("comments").delete().eq("id", id);
     if (error) { alertBar("Could not delete the comment."); await load(); render(); }
   }
+  else if ("tour" in t.dataset) openTour(tourCtx());
   else if (t.dataset.go) { state.view = t.dataset.go; render(); window.scrollTo(0, 0); }
   else if (t.dataset.remove) {
     if (!confirm(`Remove ${t.dataset.remove}? They will no longer be able to sign in.`)) return;

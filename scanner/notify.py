@@ -14,6 +14,7 @@ from email.utils import formataddr, make_msgid
 from . import config
 
 INK, INK2, MUTE, FAINT, LINE, BG, OK = "#1c1917", "#44403c", "#57534e", "#78716c", "#e7e5e4", "#fafaf9", "#166534"
+AMBER, RED = "#b45309", "#b91c1c"
 FONT = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
 DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
@@ -88,7 +89,8 @@ def _card(h, kind, extra=None):
     if h.get("school_walk_m") and h["school_walk_m"] <= 1500:
         pills += _pill(f"School {km(h['school_walk_m'])} walk", color=OK)
     for who, mins in bike_times(h):
-        pills += _pill(f"{who} bikes {mins} min", color=OK if mins <= config.BIKEABLE_MIN else INK2)
+        color = OK if mins <= config.BIKE_PERFECT_MIN else AMBER if mins <= config.BIKEABLE_MIN else RED
+        pills += _pill(f"{who} bikes {mins} min", color=color)
     if plan and not sold:
         pills += f'<a href="{e(plan)}" style="text-decoration:none">{_pill("Floor plan ↗")}</a>'
 

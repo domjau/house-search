@@ -24,4 +24,5 @@ WORKPLACES = [
     ("Dominykas", "Novonesis", 55.7905, 12.5190),
 ]
 BIKE_KMH = 16             # straight line x 1.3 for real streets
-BIKEABLE_MIN = 25
+BIKEABLE_MIN = 25         # up to 25 min is OK (amber)
+BIKE_PERFECT_MIN = 15     # up to 15 min is perfect (green); longer than 25 is red
