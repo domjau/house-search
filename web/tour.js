@@ -104,7 +104,7 @@ const CHAPTERS = [
   ] },
   { id: "browse", n: "02", t: "Browse houses", s: "A feed you can scroll like Instagram", items: [
     ["Swipe the photos", "Every card has the listing photos and the floor plan. Swipe sideways to see them all."],
-    ["Read the facts at a glance", "Price, size, rooms, S-train walk, bike time to work (green ≤ 15 min, amber ≤ 25, red longer), road noise and the district school."],
+    ["Read the facts at a glance", "Under each house: school rank, S-train walk, both bike times, road noise and price per m² against the area, each as a dot on a green / amber / red line."],
     ["Tabs", "New (last 3 days), All, Liked, Both like, Discussed, Sold (with the sold price) and Hidden."],
     ["Score badge", "The number by the address is 0 to 100: school 45%, S-train 30%, bike to work 25%."],
   ] },

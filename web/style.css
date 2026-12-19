@@ -338,3 +338,24 @@ html.no-scroll,html.no-scroll body{overflow:hidden}
 .tv-legend{display:flex;justify-content:center;gap:8px;margin-top:14px;font-size:11px;font-weight:600}
 .tv-legend span{padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.1)}.tv-legend .g{color:#86efac}.tv-legend .a{color:#fcd34d}.tv-legend .r{color:#fca5a5}
 .top h1{white-space:nowrap}@media (max-width:430px){.top .meta>span{display:none}}
+/* Graphical house facts */
+.fchips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.fchips span{font-size:12px;color:var(--mute);background:#f5f5f4;border-radius:8px;padding:4px 8px}.fchips b{color:var(--ink);font-weight:600}
+.fchips .en b{color:#fff;background:var(--ec);border-radius:4px;padding:0 5px;margin-left:2px}
+.zrows{display:flex;flex-direction:column;background:#fafaf9;border:1px solid #f0efed;border-radius:14px;padding:4px 12px;margin-bottom:8px}
+.zrow{display:grid;grid-template-columns:minmax(0,38%) 1fr 62px;align-items:center;gap:10px;padding:6px 0;border-bottom:1px solid #f0efed}
+.zrow:last-child{border-bottom:0}
+.zl{display:flex;flex-direction:column;min-width:0;line-height:1.25}.zl span{font-size:13px;font-weight:500}
+.zl small{font-size:11px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.zl small .linkish{font-size:11px;color:var(--ink2)}
+.ztrack{position:relative;height:16px}
+.ztrack::before{content:"";position:absolute;left:0;right:0;top:7px;height:2px;background:#e7e5e4;border-radius:2px}
+.ztrack .z{position:absolute;top:6px;height:4px;opacity:.28}
+.ztrack .z:first-child{border-radius:2px 0 0 2px}.ztrack .z:last-of-type{border-radius:0 2px 2px 0}
+.z.perfect{background:#16a34a}.z.okish{background:#f59e0b}.z.far{background:#dc2626}
+.ztrack em{position:absolute;top:1px;width:2px;height:14px;margin-left:-1px;background:#a8a29e}
+.zdot{position:absolute;top:2px;width:12px;height:12px;border-radius:99px;transform:translateX(-50%);box-shadow:0 0 0 2px #fafaf9}
+.zdot.perfect{background:#16a34a}.zdot.okish{background:#d97706}.zdot.far{background:#dc2626}
+.zv{display:flex;flex-direction:column;align-items:flex-end;font-size:13px;font-weight:600;line-height:1.15;text-align:right}
+.zv small{font-size:10px;font-weight:400;color:var(--faint)}
+.zv.perfect{color:#15803d}.zv.okish{color:#b45309}.zv.far{color:#b91c1c}
+.zl small.zok{color:var(--ok)}

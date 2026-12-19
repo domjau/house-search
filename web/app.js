@@ -263,7 +263,7 @@ function post(h) {
   const talk = commentsOf(h.id);
   return `<article class="post${sold ? " sold" : ""}" data-id="${esc(h.id)}">
     <div class="hd"><div class="t"><div class="addr">${esc(h.address)}</div><div class="sub">${esc(h.zip)} ${esc(h.city)} · ${esc(KIND[h.kind] || h.kind)}</div></div>
-      <span class="badge score" title="School rank and S-train distance, 0–100">${score(h)}</span>${who.length && no.length ? '<span class="badge">DEBATE</span>' : ""}${isNew(h) ? '<span class="badge">NEW</span>' : ""}${sold ? '<span class="badge dark">SOLD</span>' : ""}</div>
+      <span class="badge score" title="Overall 0–100: school 45%, S-train 30%, bike to work 25%">${score(h)}</span>${who.length && no.length ? '<span class="badge">DEBATE</span>' : ""}${isNew(h) ? '<span class="badge">NEW</span>' : ""}${sold ? '<span class="badge dark">SOLD</span>' : ""}</div>
     <div class="pics"><div class="strip" data-strip>${pics.map((p, i) => `<img src="${esc(p.u)}" alt="${p.plan ? "Floor plan" : "Photo " + (i + 1)} of ${esc(h.address)}" class="${p.plan ? "plan" : ""}" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div>
       <span class="count" data-count>${pics.length ? (pics[0].plan ? "Floor plan" : `1 / ${pics.length}`) : "No photos"}</span></div>
     <div class="acts">
@@ -277,9 +277,9 @@ function post(h) {
       ${sold
         ? `<div class="price"><s>Asking ${kr(h.price)}</s></div><div style="font-size:16px;font-weight:600">${h.sold_price ? "Sold for " + kr(h.sold_price) : "Off the market · sold price not registered yet"}</div>`
         : `<div class="price"><b>${kr(h.price)}</b><small>${h.days_on_market ?? Math.round(days(h.first_seen))} days on market</small>${drop ? `<span class="drop">−${kr(drop)}</span>` : ""}</div>`}
-      <div class="facts">${esc(h.living_area)} m² · ${esc(h.rooms)} rooms${h.lot_area ? ` · ${esc(h.lot_area)} m² lot` : ""}${h.year_built ? ` · built ${esc(h.year_built)}` : ""}${h.energy_label ? ` · energy ${esc(h.energy_label)}` : ""}${h.monthly_expense ? ` · ejerudgift ${kr(h.monthly_expense)}/md` : ""}</div>
+      <div class="fchips">${factChips(h)}</div>
       ${allLike(h) ? `<div class="both">♥ ${state.members.length > 2 ? "Everyone likes this" : "You both like this"}</div>` : ""}
-      <div class="kv">S-train: ${esc(h.station_name)} St. ${km(h.station_m || 0)} · <span class="${(h.station_m || 1e9) * 1.3 <= 1000 ? "ok" : ""}">${walkMin((h.station_m || 0) * 1.3)} min walk</span>${bikeLine(h)}<br>Road noise: <span class="${noiseCls}">${noise}</span><br>School: ${school}</div>
+      ${infoRows(h)}
       ${thread(h, talk)}
     </div></article>`;
 }
@@ -318,6 +318,65 @@ function renderFeed() {
     ${state.toast ? '<div class="toast" role="status"><span>House hidden</span><button data-undo>Undo</button></div>' : ""}`;
 }
 
+// ---------- graphical house facts: one line per measure, dot on a zoned track (same look as school stats) ----------
+const median = (a) => { if (!a.length) return null; const b = a.slice().sort((x, y) => x - y), m = b.length >> 1; return b.length % 2 ? b[m] : (b[m - 1] + b[m]) / 2; };
+const sqmCache = new Map();
+function areaSqm(h) {
+  const a = areaOf(h); if (sqmCache.has(a)) return sqmCache.get(a);
+  const v = median(state.listings.filter((x) => areaOf(x) === a && x.price && x.living_area && !isSold(x)).map((x) => x.price / x.living_area));
+  sqmCache.set(a, v); return v;
+}
+// zones: [[upTo, tier], ...] over [lo, hi]; tier = perfect | okish | far
+function zrow({ label, sub, extra = "", value, v, lo, hi, zones, tick, tickLabel, cls, attrs = "" }) {
+  const x = (n) => Math.max(1.5, Math.min(98.5, ((n - lo) / (hi - lo)) * 100));
+  let from = lo;
+  const segs = zones.map(([to, t]) => { const seg = `<i class="z ${t}" style="left:${x(from)}%;width:${x(Math.min(to, hi)) - x(from)}%"></i>`; from = to; return seg; }).join("");
+  const tier = cls || (zones.find(([to]) => v <= to) || zones[zones.length - 1])[1];
+  return `<div class="zrow"${attrs}><div class="zl"><span>${label}</span>${sub ? `<small>${sub}</small>` : ""}${extra}</div>
+    <div class="ztrack">${segs}${tick != null ? `<em style="left:${x(tick)}%" title="${esc(tickLabel || "")}"></em>` : ""}<b class="zdot ${tier}" style="left:${x(v)}%"></b></div>
+    <span class="zv ${tier}">${value}</span></div>`;
+}
+function infoRows(h) {
+  const rows = [];
+  const sc = schoolOf(h), r = rankOf(h), of = sc?.grades?.of || 817;
+  if (h.school_name) {
+    const pct = r ? 100 * (1 - (r - 1) / of) : null;
+    const sub = `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>`;
+    const walkSub = h.school_walk_m ? `<small class="${h.school_walk_m <= 1500 ? "zok" : ""}">${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? " 🚶" : ""}</small>` : "";
+    rows.push(pct == null ? `<div class="zrow"><div class="zl"><span>School</span><small>${sub}</small>${walkSub}</div><div class="ztrack"></div><span class="zv">no rank</span></div>`
+      : zrow({ label: "School", sub, extra: walkSub, value: `#${r}${topLabel(r) ? `<small>${topLabel(r)} in DK</small>` : `<small>of ${of}</small>`}`, v: pct, lo: 0, hi: 100,
+        zones: [[75, "far"], [94, "okish"], [100, "perfect"]], tick: 50, tickLabel: "Middle of Denmark" })); // green = top ~50, amber = top ~200
+  }
+  if (h.station_m != null) {
+    const w = walkMin(h.station_m * 1.3);
+    rows.push(zrow({ label: "S-train", sub: `${esc(h.station_name)} St. · ${km(h.station_m)}`, value: `${w} min<small>walk</small>`, v: w, lo: 0, hi: 30, zones: [[10, "perfect"], [20, "okish"], [30, "far"]] }));
+  }
+  const t = bikeTimes(h);
+  if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: `to ${esc(wk.place)}`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]] })));
+  if (h.noise_db != null) {
+    const db = h.noise_db === 0 ? 50 : h.noise_db + 2;
+    rows.push(zrow({ label: "Road noise", sub: h.noise_db === 0 ? "quiet street" : "Lden at the address", value: h.noise_db === 0 ? "< 55<small>dB</small>" : `${h.noise_db}–${h.noise_db + 4}<small>dB</small>`, v: db, lo: 45, hi: 75, zones: [[55, "perfect"], [60, "okish"], [75, "far"]] }));
+  }
+  const avg = areaSqm(h);
+  if (avg && h.price && h.living_area) {
+    const me = h.price / h.living_area, ratio = me / avg;
+    rows.push(zrow({ label: "Price per m²", sub: `${esc(areaOf(h))} avg ${Math.round(avg / 1000)}k`, value: `${Math.round(me / 1000)}k<small>${ratio < 0.97 ? Math.round((1 - ratio) * 100) + "% below" : ratio > 1.03 ? Math.round((ratio - 1) * 100) + "% above" : "on average"}</small>`,
+      v: ratio, lo: 0.6, hi: 1.4, zones: [[0.97, "perfect"], [1.1, "okish"], [1.4, "far"]], tick: 1, tickLabel: "Area average" }));
+  }
+  return `<div class="zrows">${rows.join("")}</div>`;
+}
+function factChips(h) {
+  const E = { A: "#15803d", B: "#4d7c0f", C: "#a16207", D: "#c2410c", E: "#b91c1c", F: "#991b1b", G: "#7f1d1d" };
+  const el = (h.energy_label || "").toUpperCase(), ec = E[el[0]];
+  return [
+    h.living_area && `<span><b>${esc(h.living_area)}</b> m²</span>`,
+    h.rooms && `<span><b>${esc(h.rooms)}</b> rooms</span>`,
+    h.lot_area && `<span><b>${esc(h.lot_area)}</b> m² lot</span>`,
+    h.year_built && `<span>built <b>${esc(h.year_built)}</b></span>`,
+    el && `<span class="en" style="--ec:${ec || "#78716c"}">energy <b>${esc(el)}</b></span>`,
+    h.monthly_expense && `<span><b>${kr(h.monthly_expense).replace(" kr", "")}</b> kr/md</span>`,
+  ].filter(Boolean).join("");
+}
 function bikeLine(h) {
   const t = bikeTimes(h); if (!t) return "";
   return `<br>Bike to work: ${WORK.map((w, i) => `<span class="bk ${bikeTier(t[i])}">${esc(w.who)} ${t[i]} min</span>`).join(" · ")}`;
