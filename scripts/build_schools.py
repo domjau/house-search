@@ -166,14 +166,20 @@ def website_info(url):
 
 def commons_photos(lat, lon, name, limit=4):
     """Photos taken at the school from Wikimedia Commons (free licences)."""
-    try:
-        r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=30, headers={"User-Agent": "house-search/1.0 (private family project)"}, params={
-            "action": "query", "format": "json", "generator": "geosearch", "ggsnamespace": 6, "ggsradius": 250,
-            "ggscoord": f"{lat}|{lon}", "ggslimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 900})
-        pages = (r.json().get("query") or {}).get("pages", {}).values()
-    except Exception as ex:  # noqa: BLE001
-        print("  commons failed", ex)
+    import time
+    for attempt in range(4):
+        try:
+            r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=30, headers={"User-Agent": "house-search/1.0 (https://github.com/domjau/house-search)"}, params={
+                "action": "query", "format": "json", "generator": "geosearch", "ggsnamespace": 6, "ggsradius": 250,
+                "ggscoord": f"{lat}|{lon}", "ggslimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 900})
+            pages = (r.json().get("query") or {}).get("pages", {}).values()
+            break
+        except Exception as ex:  # noqa: BLE001
+            print("  commons failed", r.status_code if "r" in locals() else "", ex)
+            time.sleep(5 * (attempt + 1))
+    else:
         return []
+    time.sleep(0.5)
     key = [w for w in norm(name) if len(w) > 3]
     out = []
     for p in pages:
@@ -330,6 +336,12 @@ def main():
             if extra:
                 schools.append(extra)
 
+    # Many schools have no website in OpenStreetMap; the municipality's district data often links to it.
+    for d in ds:
+        served = district_schools(d, schools)
+        if d["link"] and len(served) == 1 and not served[0].get("website") and "/get/" not in d["link"]:
+            served[0]["website"] = d["link"]
+
     from concurrent.futures import ThreadPoolExecutor
     pub = [s for s in schools if s["public"]]
     with ThreadPoolExecutor(12) as pool:  # school websites are slow; fetch several at once
@@ -356,10 +368,18 @@ def main():
         print(f"{d['municipality']:15} {d['name'][:40]:40} -> {', '.join(s['name'] for s in served) or '??'}")
     if stats:
         add_grades(schools, stats)
-    with_d = [s for s in schools if s.get("district_ids")]
-    with ThreadPoolExecutor(4) as pool:
-        for s, photos in zip(with_d, pool.map(lambda s: commons_photos(s["lat"], s["lon"], s["name"]), with_d)):
-            s["photos"] = photos
+    else:  # no API key here: keep the grades we already had
+        try:
+            old = {x["osm"]: x for x in json.loads((DATA / "schools.json").read_text())["schools"]}
+        except FileNotFoundError:
+            old = {}
+        for s in schools:
+            for k in ("grades", "pupils", "pupils_year"):
+                if k in old.get(s["osm"], {}):
+                    s[k] = old[s["osm"]][k]
+    for s in schools:  # one at a time: Wikimedia rate-limits parallel requests
+        if s.get("district_ids"):
+            s["photos"] = commons_photos(s["lat"], s["lon"], s["name"])
 
     (DATA / "school_districts.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "GeoDanmark GeoFA, FKG 5710", "features": features}, ensure_ascii=False, separators=(",", ":")))
     (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "schools": schools}, ensure_ascii=False, indent=1))
