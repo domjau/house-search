@@ -237,38 +237,80 @@ def match_district(d, schools):
     return best if best_score >= 0.75 else None
 
 
-def grades(api_key):
-    """National 9th-grade averages per school from uddannelsesstatistik.dk. Returns {institution name: {...}}."""
+API = "https://api.uddannelsesstatistik.dk/Api/v1/statistik"
+
+
+def _stat(api_key, emne, underemne, measure, years=None):
+    body = {"område": "GS", "emne": emne, "underemne": underemne, "nøgletal": [f"[Measures].[{measure}]"],
+            "detaljering": ["[Institution].[Institution]", "[Institution].[Institutionsnummer]", "[Institution].[Institutionstype]",
+                            "[Institution].[Beliggenhedskommune]", "[Skoleår].[Skoleår]"],
+            "indlejret": False, "medTabelData": True}
+    if years:
+        body["filtre"] = {"[Skoleår].[Skoleår]": years}
+    r = requests.post(API, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=body, timeout=300)
+    r.raise_for_status()
+    out = []
+    for x in r.json():
+        row = {k.split("].[")[-1].strip("[]"): v for k, v in x.items()}
+        try:
+            row["value"] = float(str(row.pop(measure)).replace(",", "."))
+        except (KeyError, ValueError):
+            continue
+        out.append(row)
+    return out
+
+
+def school_stats(api_key):
+    """Exam averages (9th grade, bound exams), national rank and pupil numbers from uddannelsesstatistik.dk.
+    Returns a list of {name, number, municipality, avg, year, history, rank, of, pupils}."""
     if not api_key:
         print("No UDDANNELSESSTATISTIK_API_KEY: skipping grades.")
-        return {}
-    base = "https://api.uddannelsesstatistik.dk/Api/v1"
-    h = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
-    body = {"område": "Grundskole", "emne": "Karakterer", "underemne": "Karaktergennemsnit",
-            "nøgletal": ["Gennemsnit"], "detaljering": ["Institution", "Skoleår", "Institutionstype"], "formattering": "json"}
-    r = requests.post(f"{base}/statistik", headers=h, json=body, timeout=300)
-    if r.status_code != 200:
-        print("Grades request failed:", r.status_code, r.text[:500])
-        # Print the schema so the request can be adjusted.
-        s = requests.post(f"{base}/skema", headers=h, json={"område": "Grundskole"}, timeout=120)
-        print("Schema:", s.status_code, s.text[:3000])
-        return {}
-    rows = r.json()
-    print("Grade rows:", len(rows), "example:", rows[:2])
-    latest = max(str(x.get("Skoleår", "")) for x in rows)
-    out = {}
-    for x in rows:
-        if str(x.get("Skoleår")) != latest:
+        return []
+    try:
+        rows = _stat(api_key, "KARA", "KARAGNS", "Gennemsnit i bundne 9.-klasseprøver")
+        pupils = _stat(api_key, "ELEV", "ELEVEX", "Antal elever")
+    except Exception as ex:  # noqa: BLE001
+        print("Grades request failed:", ex)
+        return []
+    years = sorted({r["Skoleår"] for r in rows})
+    latest, recent = years[-1], years[-3:]
+    by = {}
+    for r in rows:
+        if r["Institutionstype"] != "Folkeskoler":
             continue
-        try:
-            avg = float(str(x.get("Gennemsnit")).replace(",", "."))
-        except ValueError:
+        e = by.setdefault(r["Institutionsnummer"], {"name": r["Institution"], "number": r["Institutionsnummer"],
+                                                    "municipality": r["Beliggenhedskommune"], "history": {}})
+        e["history"][r["Skoleår"]] = r["value"]
+    for e in by.values():
+        e["avg"] = e["history"].get(latest)
+        e["year"] = latest
+        last3 = [e["history"][y] for y in recent if y in e["history"]]
+        e["avg3"] = round(sum(last3) / len(last3), 2) if last3 else None
+    ranked = sorted((e for e in by.values() if e["avg"] is not None), key=lambda e: -e["avg"])
+    for i, e in enumerate(ranked):
+        # Ties share a rank: "#3" for every school with the same average as the 3rd.
+        e["rank"] = next(j for j, o in enumerate(ranked) if o["avg"] == e["avg"]) + 1
+        e["of"] = len(ranked)
+    pyears = sorted({p["Skoleår"] for p in pupils})
+    for p in pupils:
+        if p["Skoleår"] == pyears[-1] and p["Institutionsnummer"] in by and p["value"] >= 50:  # tiny counts are data errors
+            by[p["Institutionsnummer"]]["pupils"] = int(p["value"])
+            by[p["Institutionsnummer"]]["pupils_year"] = pyears[-1]
+    print(f"Grades: {len(ranked)} public schools ranked for {latest}")
+    return list(by.values())
+
+
+def match_stats(school, stats):
+    """Find a school's official statistics by name within its municipality."""
+    words = " ".join(norm(school["name"]))
+    best, score = None, 0
+    for e in stats:
+        if school.get("municipality") and e["municipality"] != school["municipality"]:
             continue
-        out[x["Institution"]] = {"avg": avg, "year": latest, "type": x.get("Institutionstype")}
-    ranked = sorted((v for v in out.values() if (v["type"] or "").lower().startswith("folkeskol")), key=lambda v: -v["avg"])
-    for i, v in enumerate(ranked):
-        v["rank"], v["of"] = i + 1, len(ranked)
-    return out
+        r = difflib.SequenceMatcher(None, words, " ".join(norm(e["name"]))).ratio()
+        if r > score:
+            best, score = e, r
+    return best if score >= 0.75 else None
 
 
 def main():
@@ -278,7 +320,7 @@ def main():
     print("OSM schools:", len(schools), "public:", sum(s["public"] for s in schools))
     facs = facilities()
     print("facilities:", len(facs))
-    grade = grades(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
+    stats = school_stats(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
 
     # Districts whose school is not in OpenStreetMap as a school
     for d in ds:
@@ -298,10 +340,6 @@ def main():
             if f["type"] not in seen:
                 seen.add(f["type"])
                 s["facilities"].append({"type": f["type"], "name": f["name"], "m": f["m"]})
-        if grade:
-            key = difflib.get_close_matches(s["name"], list(grade), n=1, cutoff=0.8)
-            if key:
-                s["grades"] = grade[key[0]] | {"matched_name": key[0]}
 
     features = []
     for i, d in enumerate(ds):
@@ -313,6 +351,8 @@ def main():
                                                            "link": d["link"], "schools": [s["osm"] for s in served]},
                          "geometry": mapping(d["geom"].simplify(0.00005))})
         print(f"{d['municipality']:15} {d['name'][:40]:40} -> {', '.join(s['name'] for s in served) or '??'}")
+    if stats:
+        add_grades(schools, stats)
     for s in schools:
         if s.get("district_ids"):
             s["photos"] = commons_photos(s["lat"], s["lon"], s["name"])
@@ -322,5 +362,30 @@ def main():
     print("wrote", len(features), "districts and", len(schools), "schools")
 
 
+def add_grades(schools, stats):
+    unmatched = []
+    for s in schools:
+        if not s["public"]:
+            continue
+        e = match_stats(s, stats)
+        if e:
+            s["grades"] = {k: e[k] for k in ("avg", "avg3", "year", "history", "rank", "of") if k in e} | {"official_name": e["name"]}
+            if e.get("pupils"):
+                s["pupils"], s["pupils_year"] = e["pupils"], e["pupils_year"]
+        elif s.get("district_ids"):
+            unmatched.append(s["name"])
+    print("No grades found for:", ", ".join(unmatched) or "none")
+
+
+def grades_only():
+    """Refresh only grades/pupils in data/schools.json (no OSM / website / photo fetching)."""
+    path = DATA / "schools.json"
+    data = json.loads(path.read_text())
+    stats = school_stats(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
+    if stats:
+        add_grades(data["schools"], stats)
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    grades_only() if "--grades-only" in sys.argv else main()

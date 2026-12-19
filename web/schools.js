@@ -145,7 +145,7 @@ function schoolCard(r, rank, h, open) {
   const pics = photosOf(s);
   const g = s.grades;
   const facts = [
-    g?.avg != null ? `<b>${g.avg.toFixed(1)}</b> exam average${g.rank ? ` · <b>#${g.rank}</b> of ${g.of} public schools in Denmark` : ""}` : '<span class="muted">Exam grades: coming soon</span>',
+    g?.avg != null ? `<b>${g.avg.toFixed(1)}</b> 9th-grade exam average (${esc(g.year)})${g.rank ? ` · <b>#${g.rank}</b> of ${g.of} public schools in Denmark` : ""}${g.avg3 ? ` · 3-year avg ${g.avg3.toFixed(1)}` : ""}` : '<span class="muted">Exam grades: coming soon</span>',
     s.pupils ? `${s.pupils.toLocaleString("da-DK")} pupils` : '<span class="muted">Pupils: coming soon</span>',
     s.web?.sfo ? "SFO (after-school care)" : s.web && Object.keys(s.web).length ? '<span class="muted">SFO: not mentioned on website</span>' : '<span class="muted">SFO: unknown</span>',
   ];

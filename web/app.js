@@ -147,9 +147,10 @@ function header() {
 }
 
 function post(h) {
-  const photos = (h.images || []).slice(0, 3);
-  const plans = (h.floor_plans || []).slice(0, 1);
-  const pics = [...photos.map((u) => ({ u, plan: false })), ...plans.map((u) => ({ u, plan: true }))];
+  // Every photo and floor plan we have. Floor plans go second: they matter most after the first impression.
+  const photos = (h.images || []).map((u) => ({ u, plan: false }));
+  const plans = (h.floor_plans || []).map((u) => ({ u, plan: true }));
+  const pics = [...photos.slice(0, 1), ...plans, ...photos.slice(1)];
   const v = myVote(h.id);
   const who = likers(h.id);
   const both = who.length >= 2;
