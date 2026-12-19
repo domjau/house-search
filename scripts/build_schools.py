@@ -31,7 +31,8 @@ MUNICIPALITIES = {157: "Gentofte", 173: "Lyngby-Taarbæk", 159: "Gladsaxe", 230:
 FACILITY_TYPES = {"Svømmehal": "Swimming pool", "Idrætshal": "Sports hall", "Idrætsanlæg": "Sports grounds",
                   "Boldbane": "Football pitch", "Ketchersportsanlæg": "Tennis/padel", "Klatreanlæg": "Climbing",
                   "Naturskole": "Nature school", "Skøjtebane": "Ice rink", "Teater": "Theatre", "Rideanlæg": "Riding"}
-PRIVATE_WORDS = ("privatskole", "friskole", "lilleskole", "efterskole", "international", "rudolf steiner", "steinerskole",
+NOT_SCHOOLS = ("dtu", "center for", "kriminalforsorg", "naturskole", "uddannelsescenter", "fgu", "sprogskole", "kursus", "tandklinik")
+PRIVATE_WORDS = ("privatskole", "private", "friskole", "lille skole", "vidar", "rygaard", "busses skole", "sankt ", "skt. ", "waldorf", "lilleskole", "efterskole", "international", "rudolf steiner", "steinerskole",
                  "katedralskole", "institut", "gymnasium", "kostskole", "realskole", "akademi", "french", "deutsche", "montessori")
 
 
@@ -95,7 +96,7 @@ out center tags;"""
         low = name.lower()
         op = (t.get("operator:type") or t.get("school:type") or "").lower()
         private = op in ("private", "privat") or any(w in low for w in PRIVATE_WORDS)
-        if any(w in low for w in ("gymnasium", "hf", "erhvervs", "musikskole", "sprogcenter", "køreskole", "danseskole", "efterskole")):
+        if any(w in low for w in ("gymnasium", "hf", "erhvervs", "musikskole", "sprogcenter", "køreskole", "danseskole", "efterskole") + NOT_SCHOOLS):
             continue
         schools.append({"name": name, "lat": lat, "lon": lon, "public": not private, "website": t.get("website") or t.get("contact:website"),
                         "osm": f"{el['type']}/{el['id']}", "tags": {k: v for k, v in t.items() if k.startswith(("school", "isced", "sport", "music", "swimming"))}})
@@ -132,7 +133,9 @@ def website_info(url):
     if not url.startswith("http"):
         url = "https://" + url
     try:
-        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (house-search; private)"})
+        r = requests.get(url, timeout=20, headers={
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+            "Accept": "text/html,application/xhtml+xml", "Accept-Language": "da,en;q=0.8"})
         r.raise_for_status()
     except Exception as ex:  # noqa: BLE001
         print("  website failed", url, ex)
@@ -155,6 +158,42 @@ def website_info(url):
         "sfo": any(w in low for w in (" sfo", "skolefritidsordning", "fritidsordning", "fritidshjem")),
         "highlights": [k for k, words in HIGHLIGHTS.items() if any(w in low for w in words)],
     }
+
+
+def commons_photos(lat, lon, name, limit=4):
+    """Photos taken at the school from Wikimedia Commons (free licences)."""
+    try:
+        r = requests.get("https://commons.wikimedia.org/w/api.php", timeout=30, headers={"User-Agent": "house-search/1.0 (private family project)"}, params={
+            "action": "query", "format": "json", "generator": "geosearch", "ggsnamespace": 6, "ggsradius": 250,
+            "ggscoord": f"{lat}|{lon}", "ggslimit": 30, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 900})
+        pages = (r.json().get("query") or {}).get("pages", {}).values()
+    except Exception as ex:  # noqa: BLE001
+        print("  commons failed", ex)
+        return []
+    key = [w for w in norm(name) if len(w) > 3]
+    out = []
+    for p in pages:
+        title = p["title"].lower()
+        if not title.endswith((".jpg", ".jpeg", ".png", ".webp")):
+            continue
+        info = (p.get("imageinfo") or [{}])[0]
+        relevant = any(k in title for k in key) or "skole" in title or "school" in title
+        out.append((0 if relevant else 1, {"url": info.get("thumburl") or info.get("url"), "page": info.get("descriptionurl"),
+                                         "credit": re.sub("<[^>]+>", "", ((info.get("extmetadata") or {}).get("Artist") or {}).get("value", ""))[:80]}))
+    return [x for _, x in sorted(out, key=lambda t: t[0]) if _ == 0][:limit]
+
+
+def district_schools(d, schools):
+    """Public schools that serve a district: matched by name (each part of 'A/B/C'), else every public school inside it."""
+    inside = [s for s in schools if s["public"] and d["geom"].buffer(0.003).contains(Point(s["lon"], s["lat"]))]
+    parts = [p for p in re.split(r"[/,]| og ", d["name"]) if norm(p)]
+    found = []
+    for part in parts:
+        target = " ".join(norm(part))
+        scored = sorted(((difflib.SequenceMatcher(None, target, " ".join(norm(s["name"]))).ratio(), s) for s in inside), key=lambda t: -t[0])
+        if scored and scored[0][0] >= 0.6:
+            found.append(scored[0][1])
+    return found or inside
 
 
 def match_district(d, schools):
@@ -232,14 +271,17 @@ def main():
 
     features = []
     for i, d in enumerate(ds):
-        s = match_district(d, schools)
-        if s:
+        served = district_schools(d, schools)
+        for s in served:
             s.setdefault("district_ids", []).append(i)
             s["municipality"] = d["municipality"]
         features.append({"type": "Feature", "properties": {"id": i, "name": d["name"], "municipality": d["municipality"], "grades": d["grades"],
-                                                           "link": d["link"], "school": s["name"] if s else None},
+                                                           "link": d["link"], "schools": [s["osm"] for s in served]},
                          "geometry": mapping(d["geom"].simplify(0.00005))})
-        print(f"{d['municipality']:15} {d['name'][:40]:40} -> {s['name'] if s else '??'}")
+        print(f"{d['municipality']:15} {d['name'][:40]:40} -> {', '.join(s['name'] for s in served) or '??'}")
+    for s in schools:
+        if s.get("district_ids"):
+            s["photos"] = commons_photos(s["lat"], s["lon"], s["name"])
 
     (DATA / "school_districts.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "GeoDanmark GeoFA, FKG 5710", "features": features}, ensure_ascii=False, separators=(",", ":")))
     (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "schools": schools}, ensure_ascii=False, indent=1))
