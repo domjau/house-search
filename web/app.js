@@ -114,7 +114,7 @@ function renderInner() {
 
 function renderLogin(msg = "") {
   app.innerHTML = `<div class="wrap page">
-    <div><h2>House finder</h2><p>Sign in with the email you were invited with. We'll send you a sign-in link.</p></div>
+    <div><img src="logo.svg" alt="" width="56" height="56" style="display:block;margin-bottom:16px"><h2>House finder</h2><p>Sign in with the email you were invited with. We'll send you a sign-in link.</p></div>
     <form class="form" id="login"><label for="em">Email</label>
       <div class="line"><input id="em" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">Send link</button></div>
       <span class="${msg.startsWith("Check") ? "muted" : "err"}" role="status">${esc(msg)}</span></form></div>`;
@@ -137,7 +137,7 @@ function header() {
   const tabs = [["new", "New"], ["all", "All"], ["liked", "Liked"], ["talk", "Discussed"], ["sold", "Sold"], ["hidden", "Hidden"]];
   const run = state.lastRun ? new Date(state.lastRun.finished_at).toLocaleString("da-DK", { weekday: "short", hour: "2-digit", minute: "2-digit" }) : "not yet";
   return `<div class="top"><div class="wrap">
-    <div class="row"><h1>House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
+    <div class="row"><h1><img src="logo.svg" alt="" width="26" height="26">House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
       <button data-go="access">Access</button></div></div>
     <nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>
   </div></div>`;

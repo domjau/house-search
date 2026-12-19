@@ -1,0 +1,192 @@
+"""Build data/schools.json and data/school_districts.geojson.
+
+Sources:
+  - School districts: GeoDanmark GeoFA, FKG theme 5710 "Skoledistrikter" (municipalities' official data)
+  - School locations and type: OpenStreetMap (amenity=school) via Overpass
+  - Facilities near each school: GeoFA facilities (swimming pool, sports hall, pitches) + OSM
+  - Grades and national ranking: uddannelsesstatistik.dk API (needs UDDANNELSESSTATISTIK_API_KEY)
+
+Runs in GitHub Actions ("Build school data" workflow), which commits the result.
+    python scripts/build_schools.py
+"""
+import difflib
+import json
+import os
+import re
+import sys
+from pathlib import Path
+
+import requests
+from shapely.geometry import Point, mapping, shape
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from scanner.geo import meters  # noqa: E402
+
+DATA = Path(__file__).resolve().parent.parent / "data"
+BBOX = (55.70, 12.26, 55.95, 12.65)  # lat/lon
+GEOFA = "https://geofa.geodanmark.dk/ows/fkg/fkg"
+OVERPASS = "https://overpass-api.de/api/interpreter"
+MUNICIPALITIES = {157: "Gentofte", 173: "Lyngby-Taarbæk", 159: "Gladsaxe", 230: "Rudersdal", 190: "Furesø", 223: "Hørsholm", 201: "Allerød"}
+FACILITY_TYPES = {"Svømmehal": "Swimming pool", "Idrætshal": "Sports hall", "Idrætsanlæg": "Sports grounds",
+                  "Boldbane": "Football pitch", "Ketchersportsanlæg": "Tennis/padel", "Klatreanlæg": "Climbing",
+                  "Naturskole": "Nature school", "Skøjtebane": "Ice rink", "Teater": "Theatre", "Rideanlæg": "Riding"}
+PRIVATE_WORDS = ("privatskole", "friskole", "lilleskole", "efterskole", "international", "rudolf steiner", "steinerskole",
+                 "katedralskole", "institut", "gymnasium", "kostskole", "realskole", "akademi", "french", "deutsche", "montessori")
+
+
+def wfs(layer):
+    params = {"SERVICE": "WFS", "VERSION": "1.1.0", "REQUEST": "GetFeature", "TYPENAME": layer, "SRSNAME": "EPSG:4326",
+              "OUTPUTFORMAT": "application/json", "BBOX": f"{BBOX[0]},{BBOX[1]},{BBOX[2]},{BBOX[3]},EPSG:4326"}
+    r = requests.get(GEOFA, params=params, timeout=300)
+    r.raise_for_status()
+    return r.json()["features"]
+
+
+def norm(name):
+    n = (name or "").lower()
+    for w in ("skoledistrikt", "skolen", "skole", "afdeling", "afd.", "  "):
+        n = n.replace(w, " ")
+    return re.sub(r"[^a-zæøå0-9 ]", " ", n).split()
+
+
+def districts():
+    out = []
+    for f in wfs("fkg:fkg.t_5710_born_skole_dis"):
+        p = f["properties"]
+        if p.get("kommunekode") not in MUNICIPALITIES or p.get("udd_distrikt_type") != "Skole":
+            continue
+        start, end = p.get("starttrin_kode"), p.get("sluttrin_kode")
+        if start not in (0, 11) and start is not None and start > 1:  # skip 7-9th / 10th-grade-only districts
+            continue
+        if end == 10 and start == 10:
+            continue
+        geom = shape(f["geometry"]).buffer(0)
+        out.append({"name": p["udd_distrikt_navn"], "municipality": MUNICIPALITIES[p["kommunekode"]],
+                    "grades": f"{p.get('starttrin') or ''}–{p.get('slutttrin') or ''}", "link": p.get("link") or None, "geom": geom})
+    return out
+
+
+def osm_schools():
+    q = f"""[out:json][timeout:120];
+(nwr["amenity"="school"]({BBOX[0]},{BBOX[1]},{BBOX[2]},{BBOX[3]}););
+out center tags;"""
+    r = requests.post(OVERPASS, data={"data": q}, timeout=300, headers={"User-Agent": "house-search/1.0"})
+    r.raise_for_status()
+    schools = []
+    for el in r.json()["elements"]:
+        t = el.get("tags", {})
+        name = t.get("name")
+        if not name:
+            continue
+        lat = el.get("lat") or el.get("center", {}).get("lat")
+        lon = el.get("lon") or el.get("center", {}).get("lon")
+        low = name.lower()
+        op = (t.get("operator:type") or t.get("school:type") or "").lower()
+        private = op in ("private", "privat") or any(w in low for w in PRIVATE_WORDS)
+        if any(w in low for w in ("gymnasium", "hf", "erhvervs", "musikskole", "sprogcenter", "køreskole", "danseskole", "efterskole")):
+            continue
+        schools.append({"name": name, "lat": lat, "lon": lon, "public": not private, "website": t.get("website") or t.get("contact:website"),
+                        "osm": f"{el['type']}/{el['id']}", "tags": {k: v for k, v in t.items() if k.startswith(("school", "isced", "sport", "music", "swimming"))}})
+    return schools
+
+
+def facilities():
+    out = []
+    for f in wfs("fkg:fkg.t_5800_fac_pkt"):
+        p = f["properties"]
+        label = FACILITY_TYPES.get(p.get("facil_ty"))
+        if label and f.get("geometry"):
+            lon, lat = f["geometry"]["coordinates"][:2]
+            out.append({"type": label, "name": p.get("navn") or label, "lat": lat, "lon": lon})
+    return out
+
+
+def match_district(d, schools):
+    """Find the public school a district belongs to: by name, and it should be inside or near the district."""
+    target = norm(d["name"])
+    best, best_score = None, 0
+    for s in schools:
+        if not s["public"]:
+            continue
+        score = difflib.SequenceMatcher(None, " ".join(target), " ".join(norm(s["name"]))).ratio()
+        inside = d["geom"].buffer(0.003).contains(Point(s["lon"], s["lat"]))
+        score += 0.35 if inside else -0.5
+        if score > best_score:
+            best, best_score = s, score
+    return best if best_score >= 0.75 else None
+
+
+def grades(api_key):
+    """National 9th-grade averages per school from uddannelsesstatistik.dk. Returns {institution name: {...}}."""
+    if not api_key:
+        print("No UDDANNELSESSTATISTIK_API_KEY: skipping grades.")
+        return {}
+    base = "https://api.uddannelsesstatistik.dk/Api/v1"
+    h = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}
+    body = {"område": "Grundskole", "emne": "Karakterer", "underemne": "Karaktergennemsnit",
+            "nøgletal": ["Gennemsnit"], "detaljering": ["Institution", "Skoleår", "Institutionstype"], "formattering": "json"}
+    r = requests.post(f"{base}/statistik", headers=h, json=body, timeout=300)
+    if r.status_code != 200:
+        print("Grades request failed:", r.status_code, r.text[:500])
+        # Print the schema so the request can be adjusted.
+        s = requests.post(f"{base}/skema", headers=h, json={"område": "Grundskole"}, timeout=120)
+        print("Schema:", s.status_code, s.text[:3000])
+        return {}
+    rows = r.json()
+    print("Grade rows:", len(rows), "example:", rows[:2])
+    latest = max(str(x.get("Skoleår", "")) for x in rows)
+    out = {}
+    for x in rows:
+        if str(x.get("Skoleår")) != latest:
+            continue
+        try:
+            avg = float(str(x.get("Gennemsnit")).replace(",", "."))
+        except ValueError:
+            continue
+        out[x["Institution"]] = {"avg": avg, "year": latest, "type": x.get("Institutionstype")}
+    ranked = sorted((v for v in out.values() if (v["type"] or "").lower().startswith("folkeskol")), key=lambda v: -v["avg"])
+    for i, v in enumerate(ranked):
+        v["rank"], v["of"] = i + 1, len(ranked)
+    return out
+
+
+def main():
+    ds = districts()
+    print("districts:", len(ds))
+    schools = osm_schools()
+    print("OSM schools:", len(schools), "public:", sum(s["public"] for s in schools))
+    facs = facilities()
+    print("facilities:", len(facs))
+    grade = grades(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
+
+    for s in schools:
+        near = [dict(f, m=round(meters(s["lat"], s["lon"], f["lat"], f["lon"]))) for f in facs]
+        near = sorted((f for f in near if f["m"] <= 600), key=lambda f: f["m"])
+        seen, s["facilities"] = set(), []
+        for f in near:
+            if f["type"] not in seen:
+                seen.add(f["type"])
+                s["facilities"].append({"type": f["type"], "name": f["name"], "m": f["m"]})
+        if grade:
+            key = difflib.get_close_matches(s["name"], list(grade), n=1, cutoff=0.8)
+            if key:
+                s["grades"] = grade[key[0]] | {"matched_name": key[0]}
+
+    features = []
+    for i, d in enumerate(ds):
+        s = match_district(d, schools)
+        if s:
+            s.setdefault("district_ids", []).append(i)
+            s["municipality"] = d["municipality"]
+        features.append({"type": "Feature", "properties": {"id": i, "name": d["name"], "municipality": d["municipality"], "grades": d["grades"],
+                                                           "link": d["link"], "school": s["name"] if s else None},
+                         "geometry": mapping(d["geom"].simplify(0.00005))})
+        print(f"{d['municipality']:15} {d['name'][:40]:40} -> {s['name'] if s else '??'}")
+
+    (DATA / "school_districts.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "GeoDanmark GeoFA, FKG 5710", "features": features}, ensure_ascii=False, separators=(",", ":")))
+    (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "schools": schools}, ensure_ascii=False, indent=1))
+    print("wrote", len(features), "districts and", len(schools), "schools")
+
+
+if __name__ == "__main__":
+    main()

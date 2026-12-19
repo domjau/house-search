@@ -161,7 +161,7 @@ def build(new, drops, sold, site_url, today=None):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px">
   <tr><td style="padding:0 0 22px;border-bottom:1px solid {LINE}">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>
-      <td style="font:600 18px/1.3 {FONT};color:{INK}">House finder</td>
+      <td style="font:600 18px/1.3 {FONT};color:{INK}"><img src="{e(site_url.rstrip('/'))}/icon-180.png" width="28" height="28" alt="" style="vertical-align:middle;border-radius:7px;margin-right:8px">House finder</td>
       <td align="right" style="font:400 13px/1.3 {FONT};color:{MUTE}">{e(date)}</td>
     </tr></table>
   </td></tr>

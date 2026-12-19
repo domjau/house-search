@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="House finder">
+  <rect width="64" height="64" rx="16" fill="#1c1917"/>
+  <!-- roof + walls drawn as one line, like a map route -->
+  <path d="M15 31 L32 17 L49 31 M20 27 V47 H44 V27" fill="none" stroke="#fafaf9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- door is a location pin -->
+  <path d="M32 46 C32 46 25.5 39.6 25.5 35.4 A6.5 6.5 0 0 1 38.5 35.4 C38.5 39.6 32 46 32 46 Z" fill="#4ade80"/>
+  <circle cx="32" cy="35.3" r="2.4" fill="#1c1917"/>
+</svg>
