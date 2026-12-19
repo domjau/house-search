@@ -21,7 +21,7 @@ function loadFilters() {
 function saveFilters() { localStorage.setItem("hf-filters", JSON.stringify(state.f)); }
 const areaOf = (h) => (String(h.zip) === "2500" ? "Valby" : h.municipality || h.city);
 const schoolOf = (h) => (h.school_id ? getSchool(h.school_id) : null);
-const rankOf = (h) => schoolOf(h)?.grades?.rank ?? null;
+const rankOf = (h) => schoolOf(h)?.grades?.score_rank ?? schoolOf(h)?.grades?.rank ?? null;
 function passes(h) {
   const f = state.f;
   if ((h.price || 0) > f.priceMax) return false;
@@ -209,7 +209,7 @@ function post(h) {
   const noiseCls = h.noise_db >= 60 ? "warn" : "";
   const sc = schoolOf(h)?.grades;
   const school = h.school_name
-    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${sc?.rank ? ` · <b>#${sc.rank}</b> in Denmark${topLabel(sc.rank) ? ` <span class="toprank">${topLabel(sc.rank)}</span>` : ""}` : ""}${sc?.avg ? " · avg " + sc.avg.toFixed(1) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)}, ${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
+    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${rankOf(h) ? ` · <b>#${rankOf(h)}</b> in Denmark${topLabel(rankOf(h)) ? ` <span class="toprank">${topLabel(rankOf(h))}</span>` : ""}` : ""}${sc?.avg ? " · exams " + sc.avg.toFixed(1) : ""}${schoolOf(h)?.wellbeing?.["Generel trivsel"] ? " · well-being " + schoolOf(h).wellbeing["Generel trivsel"].toFixed(1) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)}, ${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
     : '<span class="muted">not found</span>';
   const sold = isSold(h);
   const no = noes(h.id);

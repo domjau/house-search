@@ -6,16 +6,30 @@ const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World
 const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
 const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
 
-const S = { schools: null, districts: null, byId: {}, err: null, selected: null, scope: "ours", map: null, mapEl: null, layers: null, fitted: null };
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const S = { schools: null, districts: null, stations: [], byId: {}, err: null, selected: null, scope: "ours", map: null, mapEl: null, layers: null, fitted: null,
+  f: loadF(), showF: false };
+const DEFAULT_F = { area: "", station: "", top: 0, wellbeing: 0, sfo: false, pool: false, sort: "overall" };
+function loadF() { try { return { sort: "overall", area: "", station: "", top: 0, wellbeing: 0, sfo: false, pool: false, ...JSON.parse(localStorage.getItem("hf-school-filters") || "{}") }; } catch { return { sort: "overall" }; } }
+function saveF() { localStorage.setItem("hf-school-filters", JSON.stringify(S.f)); }
 
 // ---------- data ----------
 export async function loadSchools() {
   if (S.schools || S.err) return;
   try {
-    const [a, b] = await Promise.all([fetch("data/schools.json").then((r) => r.json()), fetch("data/school_districts.geojson").then((r) => r.json())]);
+    const [a, b, c] = await Promise.all([fetch("data/schools.json").then((r) => r.json()), fetch("data/school_districts.geojson").then((r) => r.json()),
+      fetch("data/s_tog_stations.json").then((r) => r.json()).catch(() => ({ stations: [] }))]);
     S.schools = a.schools;
+    S.stations = c.stations || [];
     S.districts = b.features;
-    S.schools.forEach((s) => (S.byId[s.osm] = s));
+    S.schools.forEach((s) => {
+      S.byId[s.osm] = s;
+      // Nearest S-train station, and the area name people use (post town / bydel).
+      let best = null;
+      for (const st of S.stations) { const m = metres(s.lat, s.lon, st.lat, st.lon); if (!best || m < best.m) best = { name: st.name, m }; }
+      s.station = best;
+      s.areaName = s.area || s.municipality || "";
+    });
   } catch (e) {
     S.err = "Could not load the school data.";
   }
@@ -49,12 +63,31 @@ const metres = (a, b, c, d) => {
   return 2 * r * Math.asin(Math.sqrt(Math.sin(dp / 2) ** 2 + Math.cos(p1) * Math.cos(p2) * Math.sin(dl / 2) ** 2));
 };
 
+const overallRank = (s) => s.grades?.score_rank ?? s.grades?.rank ?? null;
+const gwb = (s) => s.wellbeing?.["Generel trivsel"] ?? null;
+function passF(s) {
+  const f = S.f;
+  if (f.area && s.areaName !== f.area) return false;
+  if (f.station && !(s.station && s.station.name === f.station && s.station.m <= 1500)) return false;
+  if (f.top && !(overallRank(s) && overallRank(s) <= f.top)) return false;
+  if (f.wellbeing && !(gwb(s) >= f.wellbeing)) return false;
+  if (f.sfo && !s.web?.sfo) return false;
+  if (f.pool && !(s.facilities || []).some((x) => x.type === "Swimming pool" || x.type === "Sports hall")) return false;
+  return true;
+}
 function ranked(listings) {
   const pub = S.schools.filter((s) => s.public && s.district_ids?.length);
   const rows = pub.map((s) => ({ s, houses: housesIn(s, listings) }));
-  const inScope = S.scope === "all" ? rows : rows.filter((r) => SEARCH_MUNIS.includes(r.s.municipality) || r.houses.length);
-  return inScope.sort((a, b) =>
-    (b.s.grades?.avg ?? -1) - (a.s.grades?.avg ?? -1) || b.houses.length - a.houses.length || a.s.name.localeCompare(b.s.name, "da"));
+  const inScope = (S.scope === "all" ? rows : rows.filter((r) => SEARCH_MUNIS.includes(r.s.municipality) || r.houses.length)).filter((r) => passF(r.s));
+  const by = {
+    overall: (a, b) => (overallRank(a.s) ?? 9999) - (overallRank(b.s) ?? 9999),
+    exams: (a, b) => (b.s.grades?.avg ?? -1) - (a.s.grades?.avg ?? -1),
+    wellbeing: (a, b) => (gwb(b.s) ?? -1) - (gwb(a.s) ?? -1) || (b.s.wellbeing?.["Social trivsel"] ?? -1) - (a.s.wellbeing?.["Social trivsel"] ?? -1),
+    houses: (a, b) => b.houses.length - a.houses.length,
+    station: (a, b) => (a.s.station?.m ?? 1e9) - (b.s.station?.m ?? 1e9),
+    absence: (a, b) => (a.s.absence?.value ?? 99) - (b.s.absence?.value ?? 99),
+  }[S.f.sort] || (() => 0);
+  return inScope.sort((a, b) => by(a, b) || (overallRank(a.s) ?? 9999) - (overallRank(b.s) ?? 9999) || a.s.name.localeCompare(b.s.name, "da"));
 }
 
 // ---------- map ----------
@@ -153,26 +186,38 @@ function schoolCard(r, rank, h, open) {
   const { esc, kr, km } = h;
   const pics = photosOf(s);
   const g = s.grades;
-  const facts = [
-    g?.avg != null ? `<b>${g.avg.toFixed(1)}</b> 9th-grade exam average (${esc(g.year)})${g.rank ? ` · <b>#${g.rank}</b> of ${g.of} public schools in Denmark` : ""}${g.avg3 ? ` · 3-year avg ${g.avg3.toFixed(1)}` : ""}` : '<span class="muted">Exam grades: coming soon</span>',
-    s.pupils ? `${s.pupils.toLocaleString("da-DK")} pupils` : '<span class="muted">Pupils: coming soon</span>',
-    s.web?.sfo ? "SFO (after-school care)" : s.web && Object.keys(s.web).length ? '<span class="muted">SFO: not mentioned on website</span>' : '<span class="muted">SFO: unknown</span>',
-  ];
+  const wb = s.wellbeing || {};
+  const hist = g?.history ? Object.entries(g.history).slice(-6) : [];
+  const stat = (label, value, note = "") => `<div class="st"><span>${label}</span><b>${value}</b>${note ? `<small>${note}</small>` : ""}</div>`;
+  const facts = `<div class="stats">
+    ${g?.score_rank ? stat("Overall rank", `#${g.score_rank}`, `of ${g.of} · exams 70%, well-being 30%`) : ""}
+    ${g?.avg != null ? stat("Exam average", g.avg.toFixed(1).replace(".", ","), `#${g.rank} in Denmark · 9th grade ${esc(g.year)}`) : stat("Exam average", "–", "not published")}
+    ${g?.avg3 ? stat("3-year average", g.avg3.toFixed(1).replace(".", ","), "steadier than one year") : ""}
+    ${wb["Generel trivsel"] ? stat("Well-being", `${wb["Generel trivsel"].toFixed(1).replace(".", ",")}/5`, `social ${String(wb["Social trivsel"] ?? "–").replace(".", ",")} · calm ${String(wb["Ro og orden"] ?? "–").replace(".", ",")} · learning ${String(wb["Faglig trivsel"] ?? "–").replace(".", ",")}`) : ""}
+    ${s.absence ? stat("Pupil absence", `${s.absence.value.toFixed(1).replace(".", ",")} %`, "of school days · Denmark ≈ 7 %") : ""}
+    ${s.qualified_teachers ? stat("Qualified teachers", `${Math.round(s.qualified_teachers.value)} %`, "lessons taught by a teacher trained in the subject") : ""}
+    ${s.pupils_per_teacher ? stat("Pupils per teacher", s.pupils_per_teacher.value.toFixed(1).replace(".", ","), esc(s.pupils_per_teacher.year)) : ""}
+    ${stat("Pupils", s.pupils ? s.pupils.toLocaleString("da-DK") : "–")}
+    ${stat("SFO", s.web?.sfo ? "Yes" : "Unknown", s.web?.sfo ? "after-school care" : "not found on website")}
+    ${s.station ? stat("S-train", esc(s.station.name), `${km(s.station.m)} · ${Math.max(1, Math.round((s.station.m * 1.3) / 80))} min walk`) : ""}
+  </div>
+  ${hist.length > 2 ? (() => { const vs = hist.map(([, v]) => v), lo = Math.min(...vs), hi = Math.max(...vs);
+    return `<div class="trend-h">Exam average, last ${hist.length} years</div><div class="trend" aria-label="Exam average by year">${hist.map(([y, v]) => `<span style="--h:${Math.round(14 + ((v - lo) / (hi - lo || 1)) * 36)}px"><em>${String(v).replace(".", ",")}</em><i></i><small>${esc(y.slice(0, 4))}</small></span>`).join("")}</div>`; })() : ""}`;
   const pills = [...(s.web?.highlights || []).map((x) => `<span class="pill hi">${esc(x)}</span>`),
     ...(s.facilities || []).map((f) => `<span class="pill">${esc(f.type)} · ${f.m < 1000 ? f.m + " m" : km(f.m)}</span>`)];
   const site = s.web?.url || s.website;
   const sorted = houses.slice().sort((a, b) => metres(a.lat, a.lon, s.lat, s.lon) - metres(b.lat, b.lon, s.lat, s.lon));
   return `<article class="school${open ? " open" : ""}" data-school-card="${esc(s.osm)}">
     <button class="sc-hd" data-pick="${esc(s.osm)}" aria-expanded="${open}">
-      <span class="rank">${rank}</span>
-      <span class="t"><span class="addr">${esc(s.name)}</span><span class="sub">${esc(s.municipality || "")}${g?.avg != null ? " · avg " + g.avg.toFixed(1) : ""} · ${houses.length} ${houses.length === 1 ? "house" : "houses"}</span></span>
-      ${topBadge(g?.rank)}
+      <span class="rank">${overallRank(s) && S.f.sort === "overall" ? overallRank(s) : rank}</span>
+      <span class="t"><span class="addr">${esc(s.name)}</span><span class="sub">${esc(s.areaName || "")}${g?.avg != null ? " · exams " + g.avg.toFixed(1) : ""}${gwb(s) ? " · well-being " + gwb(s).toFixed(1) : ""} · ${houses.length} ${houses.length === 1 ? "house" : "houses"}</span></span>
+      ${topBadge(overallRank(s))}
     </button>
     ${open ? `
       ${pics.length ? `<div class="sc-pics">${pics.map((p) => `<figure><img src="${esc(p.url)}" alt="${esc(s.name)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.credit)}</a>` : esc(p.credit)}</figcaption></figure>`).join("")}</div>` : '<div class="sc-nopic muted">No photos found for this school yet.</div>'}
       <div class="body">
         ${s.web?.description ? `<p class="desc">${esc(s.web.description)}</p>` : ""}
-        <div class="kv">${facts.join("<br>")}</div>
+        ${facts}
         ${pills.length ? `<div class="pills">${pills.join("")}</div>` : ""}
         ${site ? `<a class="sc-link" href="${esc(site)}" target="_blank" rel="noopener">School website →</a>` : ""}
         <h3>Houses in this district that fit</h3>
@@ -191,6 +236,28 @@ function privateCard(s, h) {
     <div class="body">${pills ? `<div class="pills">${pills}</div>` : ""}${s.website ? `<a class="sc-link" href="${esc(s.website)}" target="_blank" rel="noopener">School website →</a>` : ""}</div></article>`;
 }
 
+function schoolFilters() {
+  const pub = S.schools.filter((s) => s.public && s.district_ids?.length && (S.scope === "all" || SEARCH_MUNIS.includes(s.municipality) || s.municipality === "København"));
+  const areas = [...new Set(pub.map((s) => s.areaName).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
+  const stations = [...new Set(pub.filter((s) => s.station && s.station.m <= 1500).map((s) => s.station.name))].sort((a, b) => a.localeCompare(b, "da"));
+  const f = S.f;
+  const n = ["area", "station", "top", "wellbeing", "sfo", "pool"].filter((k) => f[k]).length;
+  const opt = (v, t, cur) => `<option value="${v}"${String(cur) === String(v) ? " selected" : ""}>${t}</option>`;
+  return `<div class="filters">
+      <button class="chip" data-sfopen aria-expanded="${S.showF}" aria-pressed="${n > 0}">School filters${n ? " · " + n : ""}</button>
+      <label class="chip sort"><span class="sr">Sort schools</span><select data-sf="sort">${[["overall", "Overall rank"], ["exams", "Exam average"], ["wellbeing", "Well-being"], ["houses", "Most houses"], ["station", "Closest S-train"], ["absence", "Lowest absence"]].map(([v, t]) => opt(v, "Sort: " + t, f.sort)).join("")}</select></label>
+    </div>
+    ${S.showF ? `<div class="fpanel">
+      <label class="fl"><span>Area (town / bydel)</span><select data-sf="area">${opt("", "All areas", f.area)}${areas.map((a) => opt(esc(a), esc(a), f.area)).join("")}</select></label>
+      <label class="fl"><span>Near S-train station (≤ 1,5 km)</span><select data-sf="station">${opt("", "Any station", f.station)}${stations.map((a) => opt(esc(a), esc(a) + " St.", f.station)).join("")}</select></label>
+      <label class="fl"><span>Overall rank</span><select data-sf="top">${[[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]].map(([v, t]) => opt(v, t, f.top)).join("")}</select></label>
+      <label class="fl"><span>Well-being</span><select data-sf="wellbeing">${[[0, "Any"], [3.9, "3,9+ (very high)"], [3.8, "3,8+"], [3.7, "3,7+"]].map(([v, t]) => opt(v, t, f.wellbeing)).join("")}</select></label>
+      <label class="fl check"><input type="checkbox" data-sf="sfo" ${f.sfo ? "checked" : ""}> Has SFO</label>
+      <label class="fl check"><input type="checkbox" data-sf="pool" ${f.pool ? "checked" : ""}> Pool or sports hall nearby</label>
+      <div class="fl wide fbtns"><button class="link-btn" data-sfreset style="color:var(--mute)">Clear school filters</button><button class="btn" data-sfopen>Done</button></div>
+    </div>` : ""}`;
+}
+
 // ---------- view ----------
 export function renderSchools(target, listings, h, rerender) {
   if (S.err) { target.innerHTML = `<p class="err center pad">${h.esc(S.err)}</p>`; return; }
@@ -207,8 +274,10 @@ export function renderSchools(target, listings, h, rerender) {
       <button class="chip" data-scope="ours" aria-pressed="${S.scope === "ours"}">Where we search</button>
       <button class="chip" data-scope="all" aria-pressed="${S.scope === "all"}">All of greater Copenhagen</button>
     </div>
+    ${schoolFilters()}
     <div id="mapslot" class="map"></div>
     <div class="legend"><span>Public school, exam average:</span><span><i class="dot" style="background:#166534"></i>8+</span><span><i class="dot" style="background:#4d7c0f"></i>7–8</span><span><i class="dot" style="background:#a16207"></i>6–7</span><span><i class="dot" style="background:#b91c1c"></i>under 6</span><span><i class="dot priv"></i>Private</span><span><i class="dot house"></i>House that fits</span></div>
+    <p class="count">${rows.length} ${rows.length === 1 ? "school" : "schools"}</p>
     ${hasGrades ? "" : '<p class="note">Exam grades, national rank and pupil numbers appear here once the uddannelsesstatistik.dk key is added. Until then schools are sorted by how many fitting houses are in their district.</p>'}
     ${sel && !sel.public ? privateCard(sel, h) : ""}
     <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
@@ -216,4 +285,7 @@ export function renderSchools(target, listings, h, rerender) {
   drawMap(rows, listings, pick);
   target.querySelectorAll("[data-pick]").forEach((b) => (b.onclick = () => pick(b.dataset.pick)));
   target.querySelectorAll("[data-scope]").forEach((b) => (b.onclick = () => { S.scope = b.dataset.scope; S.fitted = null; rerender(); }));
+  target.querySelectorAll("[data-sf]").forEach((el) => (el.onchange = () => { S.f[el.dataset.sf] = el.type === "checkbox" ? el.checked : isNaN(+el.value) || el.value === "" ? el.value : +el.value; saveF(); S.fitted = null; rerender(); }));
+  target.querySelectorAll("[data-sfopen]").forEach((b) => (b.onclick = () => { S.showF = !S.showF; rerender(); }));
+  target.querySelectorAll("[data-sfreset]").forEach((b) => (b.onclick = () => { S.f = { ...DEFAULT_F }; saveF(); S.fitted = null; rerender(); }));
 }

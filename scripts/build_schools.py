@@ -103,7 +103,7 @@ out center tags;"""
         if any(w in low for w in ("gymnasium", "hf", "erhvervs", "musikskole", "sprogcenter", "køreskole", "danseskole", "efterskole") + NOT_SCHOOLS):
             continue
         schools.append({"name": name, "lat": lat, "lon": lon, "public": not private, "website": t.get("website") or t.get("contact:website"),
-                        "osm": f"{el['type']}/{el['id']}", "tags": {k: v for k, v in t.items() if k.startswith(("school", "isced", "sport", "music", "swimming"))}})
+                        "osm": f"{el['type']}/{el['id']}", "area": t.get("addr:city") or t.get("addr:suburb"), "tags": {k: v for k, v in t.items() if k.startswith(("school", "isced", "sport", "music", "swimming"))}})
     return schools
 
 
@@ -297,6 +297,44 @@ def school_stats(api_key):
         # Ties share a rank: "#3" for every school with the same average as the 3rd.
         e["rank"] = next(j for j, o in enumerate(ranked) if o["avg"] == e["avg"]) + 1
         e["of"] = len(ranked)
+    # Well-being (trivsel): national pupil survey, 1-5 scale, per indicator.
+    try:
+        body = {"område": "GS", "emne": "TRIV", "underemne": "TRIVIND", "nøgletal": ["[Measures].[Indikatorsvar]"],
+                "detaljering": ["[Institution].[Institutionsnummer]", "[Trivselsindikator].[Trivselsindikator]", "[Skoleår].[Skoleår]"],
+                "filtre": {"[Skoleår].[Skoleår]": years[-2:]}, "indlejret": False, "medTabelData": True}
+        r = requests.post(API, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=body, timeout=300)
+        r.raise_for_status()
+        triv = {}
+        for x in r.json():
+            row = {k.split("].[")[-1].strip("[]"): v for k, v in x.items()}
+            try:
+                val = float(str(row["Indikatorsvar"]).replace(",", "."))
+            except ValueError:
+                continue
+            triv.setdefault(row["Institutionsnummer"], {}).setdefault(row["Skoleår"], {})[row["Trivselsindikator"]] = val
+        for num, by_year in triv.items():
+            if num in by:
+                y = max(by_year)
+                by[num]["wellbeing"] = {"year": y, **{k: by_year[y][k] for k in by_year[y]}}
+        print("Well-being for", sum(1 for e in by.values() if "wellbeing" in e), "schools")
+    except Exception as ex:  # noqa: BLE001
+        print("Well-being request failed:", ex)
+    # Overall school score: 70% exam results, 30% general well-being, as national percentiles.
+    def pct(vals):
+        vals = sorted(vals)
+        return lambda v: sum(1 for x in vals if x <= v) / len(vals)
+    exams = pct([e["avg"] for e in by.values() if e.get("avg") is not None])
+    wb = [e["wellbeing"].get("Generel trivsel") for e in by.values() if e.get("wellbeing", {}).get("Generel trivsel") is not None]
+    wbp = pct(wb) if wb else None
+    for e in by.values():
+        if e.get("avg") is None:
+            continue
+        g = e.get("wellbeing", {}).get("Generel trivsel")
+        e["score"] = round(100 * (0.7 * exams(e["avg"]) + 0.3 * (wbp(g) if (wbp and g is not None) else exams(e["avg"]))))
+    scored = sorted((e for e in by.values() if "score" in e), key=lambda e: -e["score"])
+    for e in scored:
+        e["score_rank"] = next(j for j, o in enumerate(scored) if o["score"] == e["score"]) + 1
+    extra_stats(api_key, by)
     pyears = sorted({p["Skoleår"] for p in pupils})
     for p in pupils:
         if p["Skoleår"] == pyears[-1] and p["Institutionsnummer"] in by and p["value"] >= 50:  # tiny counts are data errors
@@ -304,6 +342,74 @@ def school_stats(api_key):
             by[p["Institutionsnummer"]]["pupils_year"] = pyears[-1]
     print(f"Grades: {len(ranked)} public schools ranked for {latest}")
     return list(by.values())
+
+
+def _rows(api_key, emne, underemne, measures, details, filters=None):
+    """Generic uddannelsesstatistik query: list of {short column name: value}."""
+    body = {"område": "GS", "emne": emne, "underemne": underemne, "nøgletal": [f"[Measures].[{m}]" for m in measures],
+            "detaljering": details, "indlejret": False, "medTabelData": True}
+    if filters:
+        body["filtre"] = filters
+    r = requests.post(API, headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=body, timeout=300)
+    r.raise_for_status()
+    return [{k.split("].[")[-1].strip("[]"): v for k, v in x.items()} for x in r.json()]
+
+
+def _num(v):
+    try:
+        return float(str(v).replace(",", ".").replace("%", "").strip())
+    except (TypeError, ValueError):
+        return None
+
+
+def _latest(rows, year_key, value_key):
+    """{institution number: value} for each school's most recent year."""
+    out = {}
+    for r in rows:
+        v = _num(r.get(value_key))
+        if v is None:
+            continue
+        n, y = r["Institutionsnummer"], r[year_key]
+        if n not in out or y > out[n][0]:
+            out[n] = (y, v)
+    return out
+
+
+def extra_stats(api_key, by):
+    """More facts per school: absence, qualified teachers, pupils per teacher, and how much
+    the school lifts pupils compared with their social background (socioeconomic reference)."""
+    jobs = {
+        "absence": ("ELEVFRAV", "FRAVAAR", "Gennemsnitligt fravær per skoleår", "Skoleår", "[Tid].[Skoleår]"),
+        "qualified_teachers": ("KOMP", "KOMPEX", "Med kompetence andel", "Skoleår", "[Skoleår].[Skoleår]"),
+        "pupils_per_teacher": ("PERS", "ELEVERAARSVAERK", "Elever pr lærerårsværk", "Skoleår", "[Skoleår].[Skoleår]"),
+    }
+    for key, (emne, under, measure, ykey, ydetail) in jobs.items():
+        try:
+            rows = _rows(api_key, emne, under, [measure], ["[Institution].[Institutionsnummer]", ydetail])
+            got = _latest(rows, ykey, measure)
+            for n, (y, v) in got.items():
+                if n in by:
+                    by[n][key] = {"value": v, "year": y}
+            print(f"{key}: {sum(1 for n in got if n in by)} schools")
+        except Exception as ex:  # noqa: BLE001
+            print(f"{key} request failed:", ex)
+    try:
+        rows = _rows(api_key, "SOCR", "SOCREF3ÅR", ["Karakter - 3-årig", "Soc_ref - 3-årig", "Forskel - 3-årig", "Signifikant - 3-årig"],
+                     ["[Institution].[Institutionsnummer]", "[Skoleår].[Skoleårsinterval (3-årig)]"])
+        latest = {}
+        for r in rows:
+            n, y = r["Institutionsnummer"], r["Skoleårsinterval (3-årig)"]
+            if _num(r.get("Forskel - 3-årig")) is None:
+                continue
+            if n not in latest or y > latest[n]["years"]:
+                latest[n] = {"years": y, "grade": _num(r.get("Karakter - 3-årig")), "expected": _num(r.get("Soc_ref - 3-årig")),
+                             "difference": _num(r.get("Forskel - 3-årig")), "significant": str(r.get("Signifikant - 3-årig", "")).strip()}
+        for n, v in latest.items():
+            if n in by:
+                by[n]["lift"] = v
+        print(f"socioeconomic reference: {sum(1 for n in latest if n in by)} schools")
+    except Exception as ex:  # noqa: BLE001
+        print("socioeconomic reference request failed:", ex)
 
 
 def match_stats(school, stats):
@@ -374,7 +480,7 @@ def main():
         except FileNotFoundError:
             old = {}
         for s in schools:
-            for k in ("grades", "pupils", "pupils_year"):
+            for k in ("grades", "pupils", "pupils_year", "wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift"):
                 if k in old.get(s["osm"], {}):
                     s[k] = old[s["osm"]][k]
     for s in schools:  # one at a time: Wikimedia rate-limits parallel requests
@@ -393,7 +499,10 @@ def add_grades(schools, stats):
             continue
         e = match_stats(s, stats)
         if e:
-            s["grades"] = {k: e[k] for k in ("avg", "avg3", "year", "history", "rank", "of") if k in e} | {"official_name": e["name"]}
+            s["grades"] = {k: e[k] for k in ("avg", "avg3", "year", "history", "rank", "of", "score", "score_rank") if k in e} | {"official_name": e["name"]}
+            for k in ("wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift"):
+                if e.get(k):
+                    s[k] = e[k]
             if e.get("pupils"):
                 s["pupils"], s["pupils_year"] = e["pupils"], e["pupils_year"]
         elif s.get("district_ids"):
