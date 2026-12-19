@@ -23,12 +23,19 @@ class Supa:
             start += 1000
 
     def upsert(self, table, rows, on_conflict="id"):
-        for i in range(0, len(rows), 200):
-            r = self.s.post(
-                f"{self.url}/{table}", params={"on_conflict": on_conflict}, json=rows[i:i + 200],
-                headers={"Prefer": "resolution=merge-duplicates,return=minimal"}, timeout=60,
-            )
-            r.raise_for_status()
+        # PostgREST needs every row in one request to have the same keys, so group rows by key set.
+        groups = {}
+        for row in rows:
+            groups.setdefault(tuple(sorted(row)), []).append(row)
+        for batch in groups.values():
+            for i in range(0, len(batch), 200):
+                r = self.s.post(
+                    f"{self.url}/{table}", params={"on_conflict": on_conflict}, json=batch[i:i + 200],
+                    headers={"Prefer": "resolution=merge-duplicates,return=minimal"}, timeout=60,
+                )
+                if not r.ok:
+                    print("Upsert failed:", r.status_code, r.text[:500])
+                r.raise_for_status()
 
     def update(self, table, match, values):
         r = self.s.patch(f"{self.url}/{table}", params={k: f"eq.{v}" for k, v in match.items()}, json=values,
