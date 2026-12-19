@@ -72,23 +72,6 @@
    },
    "pupils": 829,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Movia_bus_line_34_on_Nyelandsvej_02.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_02.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Movia_bus_line_34_on_Nyelandsvej_01.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_01.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Copenhagen_Business_School%2C_Solbjerg_Plads.jpg/960px-Copenhagen_Business_School%2C_Solbjerg_Plads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Business_School,_Solbjerg_Plads.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -108,7 +91,24 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Movia_bus_line_34_on_Nyelandsvej_02.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_02.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Movia_bus_line_34_on_Nyelandsvej_01.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_01.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Copenhagen_Business_School%2C_Solbjerg_Plads.jpg/960px-Copenhagen_Business_School%2C_Solbjerg_Plads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Business_School,_Solbjerg_Plads.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Trekronergade Freinetskole",
@@ -288,13 +288,6 @@
    },
    "pupils": 796,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg/960px-Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Christianshavn,_Copenhagen,_Denmark_-_panoramio_(6).jpg",
-     "credit": "L-BBE"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -314,7 +307,14 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg/960px-Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Christianshavn,_Copenhagen,_Denmark_-_panoramio_(6).jpg",
+     "credit": "L-BBE"
+    }
+   ]
   },
   {
    "name": "Fabrikken",
@@ -427,7 +427,28 @@
     93
    ],
    "municipality": "Lyngby-Taarbæk",
-   "photos": []
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Taarb%C3%A6k_Havn.jpg/960px-Taarb%C3%A6k_Havn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Havn.jpg",
+     "credit": "Thomas Rousing from Copenhagen, Denmark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg/960px-%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg",
+     "credit": "Lars Plougmann from United States"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Taarb%C3%A6k_Skole_01.jpg/960px-Taarb%C3%A6k_Skole_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Skole_01.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Taarb%C3%A6k_Havn_2014.jpg/960px-Taarb%C3%A6k_Havn_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Havn_2014.jpg",
+     "credit": "Guillaume Baviere from Copenhagen, Denmark"
+    }
+   ]
   },
   {
    "name": "Gideonskolen",
@@ -572,6 +593,26 @@
    },
    "pupils": 950,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/KVL_Bulowsvej_Copenhagen.jpg/960px-KVL_Bulowsvej_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -593,27 +634,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_(43624717004).jpg",
      "credit": "Jorge Franganillo"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.0,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 5.9,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 89.6,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 12.5,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Det musiske kompagni",
@@ -790,7 +811,7 @@
    "area": null,
    "tags": {},
    "web": {
-    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=28l%2F%2FOpdhw22%2BN3sCZ5tv%2BNpOM00sfrPFWm8Dy012RT1JYYwA7Bfn1PYn8hyaxWWXEWuLqd9c8dEryUOUDowO7Fq5h7NUC6pCmRTkgV%2FZ5PwjRFiqxdwu8eaSMVyjPOZPpMgwq7GriuNWj5GBeKIsizrMJ6jF2tqAPMnyRBJ9A4EAIVJtFVejkdlJ0G7Im%2F7g5TElGD4QNkw0xqujfNXIqmVL0HCj4MaBox8eOyO5BwCY%2BT23x5dcKoVl5YrhfJujeGNUnel4JS3IuOQCUnynMnBMN3PLYfQFnOxnDEkbWdaI212lJRBgkaJMBs%2BFZKld%2FOMHBDultW%2F545C%2FlXUpfOmdFmWXOkccAAAAAE%3D",
+    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=HX6yj%2BbweNaIKMfsCZ5tv%2BNpOM00sR9VHF%2Fjz%2FMjR9LIx%2FoCgpXYCbF%2Bj4%2BFWd%2BeWSb5MOszgU%2B1x0d5S1FZ8K%2FvqsJR3dJbtRc9w6obvFjwUBX42IWzXO5GdErnVIuaTwWnnZwwHiu3v6kDwjziWAMPzUzF%2Fn1MrCtW1WQmRI4Gy00Z1Ris3in6crDb7KHWSuQbSsPaQIFj5VAMH1SHydQa8%2FMQnw53ikdEMDZZmzaXl7QV61Ettrknsrz1U2PGFfc15HvCS9LVoqjzRYFZXF7Ve5j4BNMyrLPcehwSISWDrsPwB3ymiFM%2B13J1GwPNJKqA60pbyZi1G0rKat54AB7gGqhVAAAAAQ%3D%3D",
     "image": null,
     "description": null,
     "sfo": false,
@@ -1044,6 +1065,26 @@
    },
    "pupils": 534,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Danmarks_Designskole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1065,27 +1106,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Togbus_on_Strandboulevarden_02.JPG",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.9,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.6,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 84.5,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 12.9,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Unord",
@@ -1714,7 +1735,6 @@
    },
    "pupils": 761,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -1734,7 +1754,8 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ole Rømer Skolen Selsmosen",
@@ -1793,6 +1814,26 @@
    },
    "pupils": 579,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.7,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Dybb%C3%B8lsbro_Station_03.JPG/960px-Dybb%C3%B8lsbro_Station_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1814,27 +1855,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_stop_at_Dybb%C3%B8lsbro_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.9,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.0,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 8.9,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 95.5,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.7,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Niels Brock - EUX",
@@ -2256,7 +2277,6 @@
    },
    "pupils": 592,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -2276,7 +2296,8 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Korsvejens Skole",
@@ -2339,13 +2360,6 @@
    },
    "pupils": 391,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg/960px-Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg",
-     "credit": "Kim Bach"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -2365,7 +2379,14 @@
    "pupils_per_teacher": {
     "value": 9.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg/960px-Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg",
+     "credit": "Kim Bach"
+    }
+   ]
   },
   {
    "name": "Skottegårdsskolen",
@@ -2418,7 +2439,6 @@
    },
    "pupils": 440,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -2438,7 +2458,8 @@
    "pupils_per_teacher": {
     "value": 10.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Marie Kruses Skole",
@@ -2489,7 +2510,6 @@
    },
    "pupils": 448,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -2505,7 +2525,8 @@
    "qualified_teachers": {
     "value": 98.9,
     "year": "2025/2026"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Nørre Fælled Skole",
@@ -2551,13 +2572,6 @@
    },
    "pupils": 382,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/N%C3%B8rre_F%C3%A6lled_Skole.jpg/960px-N%C3%B8rre_F%C3%A6lled_Skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rre_F%C3%A6lled_Skole.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -2577,7 +2591,14 @@
    "pupils_per_teacher": {
     "value": 9.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/N%C3%B8rre_F%C3%A6lled_Skole.jpg/960px-N%C3%B8rre_F%C3%A6lled_Skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rre_F%C3%A6lled_Skole.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Risbjergskolen",
@@ -2628,7 +2649,6 @@
    },
    "pupils": 800,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -2648,7 +2668,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skolen på Duevej",
@@ -2695,7 +2716,6 @@
    },
    "pupils": 860,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -2715,7 +2735,8 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lindevangskolen",
@@ -2768,18 +2789,6 @@
    },
    "pupils": 733,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dk_frb_lindevang_skole.JPG/960px-Dk_frb_lindevang_skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Dk_frb_lindevang_skole.JPG",
-     "credit": "MyName (Olejasz)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lindevangsskolen.jpg/960px-Lindevangsskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Lindevangsskolen.jpg",
-     "credit": "Erik Nicolaisen Høy"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -2799,7 +2808,19 @@
    "pupils_per_teacher": {
     "value": 9.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Dk_frb_lindevang_skole.JPG/960px-Dk_frb_lindevang_skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dk_frb_lindevang_skole.JPG",
+     "credit": "MyName (Olejasz)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Lindevangsskolen.jpg/960px-Lindevangsskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lindevangsskolen.jpg",
+     "credit": "Erik Nicolaisen Høy"
+    }
+   ]
   },
   {
    "name": "Ingrid Jespersens Gymnasieskole",
@@ -2896,7 +2917,6 @@
    },
    "pupils": 741,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -2916,7 +2936,8 @@
    "pupils_per_teacher": {
     "value": 10.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Strandparkskolen",
@@ -3031,7 +3052,6 @@
    },
    "pupils": 780,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -3051,7 +3071,8 @@
    "pupils_per_teacher": {
     "value": 10.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Stengårdsskolen",
@@ -3178,7 +3199,6 @@
    },
    "pupils": 621,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -3198,7 +3218,14 @@
    "pupils_per_teacher": {
     "value": 14.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Movia_bus_stop_Ellebjergvej.jpg/960px-Movia_bus_stop_Ellebjergvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_stop_Ellebjergvej.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Esajasskolen",
@@ -3255,7 +3282,6 @@
     "score_rank": 663,
     "official_name": "Brøndby Strand Skole"
    },
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -3275,7 +3301,8 @@
    "pupils_per_teacher": {
     "value": 9.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Mølleholmskolen",
@@ -3328,7 +3355,6 @@
    },
    "pupils": 653,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.7,
@@ -3348,7 +3374,8 @@
    "pupils_per_teacher": {
     "value": 12.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Korsager Skole",
@@ -3395,7 +3422,6 @@
    },
    "pupils": 794,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -3415,7 +3441,8 @@
    "pupils_per_teacher": {
     "value": 12.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skolen på La Cours Vej",
@@ -3468,13 +3495,6 @@
    },
    "pupils": 734,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/NKT_headquarters_%28La_Cours_Vej%29_01.jpg/960px-NKT_headquarters_%28La_Cours_Vej%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:NKT_headquarters_(La_Cours_Vej)_01.jpg",
-     "credit": "Ramblersen2"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -3494,7 +3514,14 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/NKT_headquarters_%28La_Cours_Vej%29_01.jpg/960px-NKT_headquarters_%28La_Cours_Vej%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:NKT_headquarters_(La_Cours_Vej)_01.jpg",
+     "credit": "Ramblersen2"
+    }
+   ]
   },
   {
    "name": "Holmeagerskolen",
@@ -3541,7 +3568,6 @@
    },
    "pupils": 648,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -3561,7 +3587,8 @@
    "pupils_per_teacher": {
     "value": 14.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Krogårdskolen",
@@ -3614,7 +3641,6 @@
    },
    "pupils": 648,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -3634,7 +3660,8 @@
    "pupils_per_teacher": {
     "value": 14.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Vadgård Skole",
@@ -3687,7 +3714,6 @@
    },
    "pupils": 626,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -3707,7 +3733,8 @@
    "pupils_per_teacher": {
     "value": 14.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Mosedeskolen",
@@ -3754,13 +3781,6 @@
    },
    "pupils": 768,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mosede_kirke_%28Greve%29.JPG/960px-Mosede_kirke_%28Greve%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Mosede_kirke_(Greve).JPG",
-     "credit": "Bococo"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -3780,7 +3800,14 @@
    "pupils_per_teacher": {
     "value": 15.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Mosede_kirke_%28Greve%29.JPG/960px-Mosede_kirke_%28Greve%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Mosede_kirke_(Greve).JPG",
+     "credit": "Bococo"
+    }
+   ]
   },
   {
    "name": "Måløvhøj Skole",
@@ -3881,6 +3908,26 @@
    },
    "pupils": 548,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.2,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Steng%C3%A5rden_Station_05.jpg/960px-Steng%C3%A5rden_Station_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -3902,27 +3949,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_08.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 6.7,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 86.9,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.2,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Brøndby Strand Skole",
@@ -4030,7 +4057,6 @@
    },
    "pupils": 746,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -4050,7 +4076,8 @@
    "pupils_per_teacher": {
     "value": 14.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Kvikmarkens Privatskole",
@@ -4231,6 +4258,26 @@
    },
    "pupils": 714,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/N%C3%B8rrebroruten40Jagtvej.jpg/960px-N%C3%B8rrebroruten40Jagtvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4252,27 +4299,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rrebro_Park_Skole_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.8,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 85.9,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.9,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Nyager Skole",
@@ -4449,7 +4476,6 @@
    },
    "pupils": 912,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -4469,7 +4495,8 @@
    "pupils_per_teacher": {
     "value": 13.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hillerød Vest Skolen Afdeling Ålholm",
@@ -4516,7 +4543,6 @@
    },
    "pupils": 792,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -4536,7 +4562,8 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Gildbroskolen",
@@ -4583,7 +4610,6 @@
    },
    "pupils": 474,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -4603,7 +4629,8 @@
    "pupils_per_teacher": {
     "value": 10.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Dragør Skole Nord",
@@ -4679,6 +4706,26 @@
    },
    "pupils": 690,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.4,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Store_Magleby_Kirke_Copenhagen.jpg/960px-Store_Magleby_Kirke_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4700,27 +4747,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:StoreMaglebyHoll%C3%A6nderhallen.jpg",
      "credit": "Beethoven9"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 9.0,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 92.6,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.4,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Dragør Skole",
@@ -4777,6 +4804,26 @@
    },
    "pupils": 470,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Drag%C3%B8r.4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -4798,27 +4845,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_stop_Drag%C3%B8r_Stationsplads.JPG",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 9.9,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 84.4,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.9,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Løjtegårdsskolen",
@@ -4876,7 +4903,6 @@
    },
    "pupils": 816,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -4896,7 +4922,8 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Nordregårdsskolen",
@@ -4943,7 +4970,6 @@
    },
    "pupils": 354,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -4963,7 +4989,8 @@
    "pupils_per_teacher": {
     "value": 11.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skovlunde Skole",
@@ -5036,7 +5063,6 @@
    },
    "pupils": 872,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -5056,7 +5082,8 @@
    "pupils_per_teacher": {
     "value": 11.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hillerødsholmskolen",
@@ -5104,7 +5131,6 @@
    },
    "pupils": 687,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -5124,7 +5150,8 @@
    "pupils_per_teacher": {
     "value": 11.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Brøndbyøster Skole",
@@ -5169,7 +5196,6 @@
     "score_rank": 724,
     "official_name": "Brøndbyøster Skole"
    },
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -5185,7 +5211,8 @@
    "qualified_teachers": {
     "value": 90.7,
     "year": "2025/2026"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Grundtvigs Højskole",
@@ -5244,7 +5271,6 @@
    },
    "pupils": 506,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -5264,7 +5290,8 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Vibeholmskolen",
@@ -5312,7 +5339,6 @@
    },
    "pupils": 526,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -5332,7 +5358,8 @@
    "pupils_per_teacher": {
     "value": 11.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ganløse Skole",
@@ -5555,7 +5582,6 @@
    },
    "pupils": 704,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -5575,7 +5601,8 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Fløng Skole",
@@ -5628,6 +5655,26 @@
    },
    "pupils": 704,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.2,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Fl%C3%B8ng_kirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -5649,27 +5696,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:06-02-26-d4_Fl%C3%B8ng_(H%C3%B8je_Taastrup).jpg",
      "credit": "Bococo"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.8,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.2,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 6.0,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 80.3,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.2,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Hedehusene Skole",
@@ -5734,7 +5761,6 @@
    },
    "pupils": 417,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -5754,7 +5780,8 @@
    "pupils_per_teacher": {
     "value": 10.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Vedbæk Skole",
@@ -5817,13 +5844,6 @@
    },
    "pupils": 484,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg/960px-DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg",
-     "credit": "Kurt Rasmussen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -5843,7 +5863,8 @@
    "pupils_per_teacher": {
     "value": 12.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Bakkegårdsskolen",
@@ -5890,18 +5911,6 @@
    },
    "pupils": 732,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bakkeg%C3%A5rdsskolen_1.jpg/960px-Bakkeg%C3%A5rdsskolen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_1.jpg",
-     "credit": "Henrik Johansen from Vangede, Denmark"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bakkeg%C3%A5rdsskolen_2.jpg/960px-Bakkeg%C3%A5rdsskolen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_2.jpg",
-     "credit": "Henrik Johansen from Vangede, Denmark"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -5921,7 +5930,19 @@
    "pupils_per_teacher": {
     "value": 12.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bakkeg%C3%A5rdsskolen_1.jpg/960px-Bakkeg%C3%A5rdsskolen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_1.jpg",
+     "credit": "Henrik Johansen from Vangede, Denmark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Bakkeg%C3%A5rdsskolen_2.jpg/960px-Bakkeg%C3%A5rdsskolen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_2.jpg",
+     "credit": "Henrik Johansen from Vangede, Denmark"
+    }
+   ]
   },
   {
    "name": "Katrinedals Skole",
@@ -5968,7 +5989,6 @@
    },
    "pupils": 917,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -5988,7 +6008,8 @@
    "pupils_per_teacher": {
     "value": 14.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Engelsborgskolen",
@@ -6046,28 +6067,6 @@
    },
    "pupils": 912,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Movia_bus_line_400_at_Engelsborgvej.jpg/960px-Movia_bus_line_400_at_Engelsborgvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_400_at_Engelsborgvej.jpg",
-     "credit": "Christian Giersing"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Engelsborgskolen_01.jpg/960px-Engelsborgskolen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_01.jpg",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Engelsborgskolen_05.jpg/960px-Engelsborgskolen_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_05.jpg",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Engelsborgskolen_02.jpg/960px-Engelsborgskolen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_02.jpg",
-     "credit": "Ramblersen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -6087,7 +6086,8 @@
    "pupils_per_teacher": {
     "value": 12.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Sengeløse Skole",
@@ -6134,7 +6134,6 @@
    },
    "pupils": 463,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -6154,7 +6153,8 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Tre Falke Skolen",
@@ -6289,13 +6289,6 @@
    },
    "pupils": 647,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/H%C3%B8sterk%C3%B8b_Skole.JPG/960px-H%C3%B8sterk%C3%B8b_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:H%C3%B8sterk%C3%B8b_Skole.JPG",
-     "credit": "Niels Orbesen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -6315,7 +6308,8 @@
    "pupils_per_teacher": {
     "value": 13.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skovbrynet Skole",
@@ -6368,13 +6362,6 @@
    },
    "pupils": 400,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Skovbrynet_skole.jpg/960px-Skovbrynet_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
-     "credit": "Kjeld Johansen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -6394,7 +6381,14 @@
    "pupils_per_teacher": {
     "value": 8.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Skovbrynet_skole.jpg/960px-Skovbrynet_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
+     "credit": "Kjeld Johansen"
+    }
+   ]
   },
   {
    "name": "Engskolen",
@@ -6458,7 +6452,6 @@
    },
    "pupils": 774,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -6474,7 +6467,8 @@
    "pupils_per_teacher": {
     "value": 9.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ravnholm Skole",
@@ -6527,7 +6521,6 @@
    },
    "pupils": 826,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -6547,7 +6540,8 @@
    "pupils_per_teacher": {
     "value": 15.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Utterslev Skole",
@@ -6602,13 +6596,6 @@
    },
    "pupils": 628,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Skoleholdervej_i_Nordvestkvarteret.JPG/960px-Skoleholdervej_i_Nordvestkvarteret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Skoleholdervej_i_Nordvestkvarteret.JPG",
-     "credit": "Toxophilus"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -6628,7 +6615,14 @@
    "pupils_per_teacher": {
     "value": 12.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Skoleholdervej_i_Nordvestkvarteret.JPG/960px-Skoleholdervej_i_Nordvestkvarteret.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Skoleholdervej_i_Nordvestkvarteret.JPG",
+     "credit": "Toxophilus"
+    }
+   ]
   },
   {
    "name": "Ørestad Skole",
@@ -6698,7 +6692,6 @@
    },
    "pupils": 537,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -6718,7 +6711,8 @@
    "pupils_per_teacher": {
     "value": 11.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Amager Lille Skole",
@@ -6776,7 +6770,6 @@
    },
    "pupils": 726,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -6796,7 +6789,8 @@
    "pupils_per_teacher": {
     "value": 12.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Engholmskolen",
@@ -6843,13 +6837,6 @@
    },
    "pupils": 715,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/EngholmkirkenAlleroed.jpg/960px-EngholmkirkenAlleroed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:EngholmkirkenAlleroed.jpg",
-     "credit": "Storgaard"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -6869,7 +6856,14 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/EngholmkirkenAlleroed.jpg/960px-EngholmkirkenAlleroed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:EngholmkirkenAlleroed.jpg",
+     "credit": "Storgaard"
+    }
+   ]
   },
   {
    "name": "Skovvangskolen",
@@ -7085,7 +7079,6 @@
    },
    "pupils": 864,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -7105,7 +7098,8 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "UCC",
@@ -7189,7 +7183,6 @@
    },
    "pupils": 522,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -7209,7 +7202,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ålholm Skole",
@@ -7256,6 +7250,26 @@
    },
    "pupils": 592,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/%C3%85lholm_Station_02.JPG/960px-%C3%85lholm_Station_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -7277,27 +7291,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%85lholm_Station_05.JPG",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.9,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.0,
-    "Ro og orden": 3.5,
-    "Generel trivsel": 3.5
-   },
-   "absence": {
-    "value": 7.6,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 86.5,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.1,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Søndermarkskolen",
@@ -7344,18 +7338,6 @@
    },
    "pupils": 627,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dk_frb_johannesskolen.JPG/960px-Dk_frb_johannesskolen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Dk_frb_johannesskolen.JPG",
-     "credit": "No machine-readable author provided. Olejasz assumed (based on copyright claims)"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Johannesskolen.jpg/960px-Johannesskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Johannesskolen.jpg",
-     "credit": "Lhademmor"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -7375,7 +7357,19 @@
    "pupils_per_teacher": {
     "value": 10.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Dk_frb_johannesskolen.JPG/960px-Dk_frb_johannesskolen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Dk_frb_johannesskolen.JPG",
+     "credit": "No machine-readable author provided. Olejasz assumed (based on copyright claims)"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Johannesskolen.jpg/960px-Johannesskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Johannesskolen.jpg",
+     "credit": "Lhademmor"
+    }
+   ]
   },
   {
    "name": "Lykkebo Skole",
@@ -7408,18 +7402,6 @@
    },
    "pupils": 572,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lykkebo_Skole_01.jpg/960px-Lykkebo_Skole_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_01.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lykkebo_Skole_02.jpg/960px-Lykkebo_Skole_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_02.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -7435,7 +7417,19 @@
    "qualified_teachers": {
     "value": 99.3,
     "year": "2025/2026"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Lykkebo_Skole_01.jpg/960px-Lykkebo_Skole_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_01.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lykkebo_Skole_02.jpg/960px-Lykkebo_Skole_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_02.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Damhusengens Skole",
@@ -7486,7 +7480,6 @@
     "score_rank": 221,
     "official_name": "Damhusengens Skole"
    },
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -7506,7 +7499,8 @@
    "pupils_per_teacher": {
     "value": 13.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lindehøjskole",
@@ -7553,7 +7547,6 @@
    },
    "pupils": 887,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -7573,7 +7566,8 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Vanløse Privatskole",
@@ -7708,13 +7702,6 @@
    },
    "pupils": 284,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Randersgades_Skole.JPG/960px-Randersgades_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Randersgades_Skole.JPG",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -7734,7 +7721,14 @@
    "pupils_per_teacher": {
     "value": 10.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Randersgades_Skole.JPG/960px-Randersgades_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Randersgades_Skole.JPG",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Billedskolen i Tvillingehallen",
@@ -7801,7 +7795,6 @@
    },
    "pupils": 455,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -7821,7 +7814,8 @@
    "pupils_per_teacher": {
     "value": 9.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Avedøre Skole",
@@ -7877,7 +7871,6 @@
    },
    "pupils": 595,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -7897,7 +7890,8 @@
    "pupils_per_teacher": {
     "value": 11.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Torstorp Skole",
@@ -7950,7 +7944,6 @@
    },
    "pupils": 558,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -7970,7 +7963,8 @@
    "pupils_per_teacher": {
     "value": 10.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Charlotteskolen",
@@ -8063,13 +8057,6 @@
    },
    "pupils": 657,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%C3%98ster_Farimagsgades_Skole_03.jpg/960px-%C3%98ster_Farimagsgades_Skole_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:%C3%98ster_Farimagsgades_Skole_03.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -8089,7 +8076,14 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%C3%98ster_Farimagsgades_Skole_03.jpg/960px-%C3%98ster_Farimagsgades_Skole_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%C3%98ster_Farimagsgades_Skole_03.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Heibergskolen",
@@ -8136,18 +8130,6 @@
    },
    "pupils": 530,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Heibergskolen_2.JPG/960px-Heibergskolen_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen_2.JPG",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Heibergskolen.jpg/960px-Heibergskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -8167,7 +8149,19 @@
    "pupils_per_teacher": {
     "value": 15.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Heibergskolen_2.JPG/960px-Heibergskolen_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen_2.JPG",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Heibergskolen.jpg/960px-Heibergskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Brøndbyvester Skole, Krogagervej",
@@ -8387,18 +8381,6 @@
    },
    "pupils": 602,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/B%C3%BClowsvej_5B_og_5C%2C_hj%C3%B8rnet_af_Grundtvigsvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:B%C3%BClowsvej_5B_og_5C,_hj%C3%B8rnet_af_Grundtvigsvej.jpg",
-     "credit": "Unknown authorUnknown author"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg/960px-Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg",
-     "credit": "Jens Cederskjold"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -8418,7 +8400,19 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/B%C3%BClowsvej_5B_og_5C%2C_hj%C3%B8rnet_af_Grundtvigsvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:B%C3%BClowsvej_5B_og_5C,_hj%C3%B8rnet_af_Grundtvigsvej.jpg",
+     "credit": "Unknown authorUnknown author"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg/960px-Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg",
+     "credit": "Jens Cederskjold"
+    }
+   ]
   },
   {
    "name": "Brønshøj Skole",
@@ -8463,6 +8457,26 @@
     "score_rank": 172,
     "official_name": "Brønshøj Skole"
    },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 100.0,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 14.6,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rytterskolen_Br%C3%B8nsh%C3%B8j_09-04-06.jpg/960px-Rytterskolen_Br%C3%B8nsh%C3%B8j_09-04-06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -8484,27 +8498,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Br%C3%B8nsh%C3%B8j_Gadek%C3%A6r.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.0,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 7.9,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 100.0,
-    "year": "2024/2025"
-   },
-   "pupils_per_teacher": {
-    "value": 14.6,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Grantofteskolen",
@@ -8574,7 +8568,6 @@
    },
    "pupils": 692,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -8594,7 +8587,8 @@
    "pupils_per_teacher": {
     "value": 11.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Gladsaxe Ungdomsskole",
@@ -8662,7 +8656,6 @@
    },
    "pupils": 628,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -8682,7 +8675,8 @@
    "pupils_per_teacher": {
     "value": 12.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Grønnemose Skole",
@@ -8874,7 +8868,6 @@
    },
    "pupils": 585,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -8894,7 +8887,8 @@
    "pupils_per_teacher": {
     "value": 8.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Slangerup Skole afdeling Byvang",
@@ -8977,7 +8971,6 @@
    },
    "pupils": 560,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -8997,7 +8990,8 @@
    "pupils_per_teacher": {
     "value": 11.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Strandskolen",
@@ -9052,6 +9046,26 @@
    },
    "pupils": 654,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Strandskolen_Playground_%28254749297%29.jpeg/960px-Strandskolen_Playground_%28254749297%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9073,27 +9087,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandskolen_Playground_(254749311).jpeg",
      "credit": "\nOle Kirkeby"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.9,
-    "Faglig trivsel": 3.5,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.5,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 7.7,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 88.1,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.6,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Rygaards Skole",
@@ -9151,7 +9145,6 @@
    },
    "pupils": 453,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -9171,7 +9164,8 @@
    "pupils_per_teacher": {
     "value": 11.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Geelsgårdskolen",
@@ -9243,7 +9237,6 @@
    },
    "pupils": 895,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -9263,7 +9256,8 @@
    "pupils_per_teacher": {
     "value": 14.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Tove Ditlevsens Skole",
@@ -9377,23 +9371,6 @@
    },
    "pupils": 452,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Dsb-bahnhof-rungsted-kyst--843120.jpg/960px-Dsb-bahnhof-rungsted-kyst--843120.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Dsb-bahnhof-rungsted-kyst--843120.jpg",
-     "credit": "Kurt Rasmussen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Rungsted_Stasjon_-_panoramio.jpg/960px-Rungsted_Stasjon_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Rungsted_Stasjon_-_panoramio.jpg",
-     "credit": "Niels Orbesen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rungsted_Kyst_Station%2C_1897.jpg/960px-Rungsted_Kyst_Station%2C_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Rungsted_Kyst_Station,_1897.jpg",
-     "credit": "Peter Elfelt"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -9413,7 +9390,8 @@
    "pupils_per_teacher": {
     "value": 13.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Syvstjerneskolen",
@@ -9466,7 +9444,6 @@
    },
    "pupils": 762,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -9486,7 +9463,8 @@
    "pupils_per_teacher": {
     "value": 15.7,
     "year": "2021/2022"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Baltorpskolen - Rugvænget",
@@ -9630,7 +9608,6 @@
    },
    "pupils": 759,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -9650,7 +9627,8 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Frederiksberg Privatskole",
@@ -9703,7 +9681,6 @@
     167
    ],
    "municipality": "København",
-   "photos": [],
    "grades": {
     "avg": 7.5,
     "avg3": 7.77,
@@ -9751,7 +9728,8 @@
    "pupils_per_teacher": {
     "value": 14.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Stenløse Fritids & Ungdomsklub",
@@ -9827,6 +9805,26 @@
    },
    "pupils": 632,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.8,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Valby_Skole_%28Valby_Langgade%29.JPG/960px-Valby_Skole_%28Valby_Langgade%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -9848,27 +9846,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_23_at_Valby_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.9,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 8.6,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 84.9,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 12.8,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Vigerslev Allés Skole",
@@ -9915,7 +9893,6 @@
    },
    "pupils": 798,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -9935,7 +9912,8 @@
    "pupils_per_teacher": {
     "value": 9.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hanebjerg Skole Afdeling Brødeskov",
@@ -10113,7 +10091,6 @@
    },
    "pupils": 963,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10133,7 +10110,8 @@
    "pupils_per_teacher": {
     "value": 14.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Vidar Skolen",
@@ -10221,13 +10199,6 @@
    },
    "pupils": 314,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sankt_Knud_Lavard_Skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Sankt_Knud_Lavard_Skole.jpg",
-     "credit": "Kortved"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -10247,7 +10218,14 @@
    "pupils_per_teacher": {
     "value": 8.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sankt_Knud_Lavard_Skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Sankt_Knud_Lavard_Skole.jpg",
+     "credit": "Kortved"
+    }
+   ]
   },
   {
    "name": "Karlslunde Skole",
@@ -10300,7 +10278,6 @@
    },
    "pupils": 410,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10320,7 +10297,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Damagerskolen",
@@ -10366,7 +10344,6 @@
    },
    "pupils": 468,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10386,7 +10363,8 @@
    "pupils_per_teacher": {
     "value": 9.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "AHI International School",
@@ -10450,7 +10428,6 @@
    },
    "pupils": 712,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -10470,7 +10447,8 @@
    "pupils_per_teacher": {
     "value": 12.7,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skovvangskolen",
@@ -10528,7 +10506,6 @@
    },
    "pupils": 549,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10548,7 +10525,8 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Bagsværd Skole",
@@ -10603,13 +10581,6 @@
    },
    "pupils": 755,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bagsv%C3%A6rd_skole.jpg/960px-Bagsv%C3%A6rd_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_skole.jpg",
-     "credit": "Kjeld Johansen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -10629,7 +10600,14 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Bagsv%C3%A6rd_skole.jpg/960px-Bagsv%C3%A6rd_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_skole.jpg",
+     "credit": "Kjeld Johansen"
+    }
+   ]
   },
   {
    "name": "Maglehøjskolen",
@@ -10728,7 +10706,6 @@
    },
    "pupils": 523,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -10748,7 +10725,8 @@
    "pupils_per_teacher": {
     "value": 11.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Stavnsholtskolen",
@@ -10801,7 +10779,6 @@
    },
    "pupils": 554,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10821,7 +10798,8 @@
    "pupils_per_teacher": {
     "value": 12.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Boesagerskolen",
@@ -10868,7 +10846,6 @@
    },
    "pupils": 906,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -10884,7 +10861,8 @@
    "qualified_teachers": {
     "value": 94.5,
     "year": "2025/2026"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Slagslunde Skole",
@@ -10948,7 +10926,6 @@
    },
    "pupils": 711,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -10968,7 +10945,8 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ishøj Skole",
@@ -11021,7 +10999,6 @@
    },
    "pupils": 309,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -11041,7 +11018,8 @@
    "pupils_per_teacher": {
     "value": 12.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Kornmarkskolen Afdeling Lille Lyngby",
@@ -11116,7 +11094,6 @@
    },
    "pupils": 445,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -11136,7 +11113,8 @@
    "pupils_per_teacher": {
     "value": 7.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hareskov Skole",
@@ -11189,18 +11167,6 @@
    },
    "pupils": 788,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Hareskov_Station_06.jpg/960px-Hareskov_Station_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Hareskov_Station_06.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Hareskov_Station_08.jpg/960px-Hareskov_Station_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Hareskov_Station_08.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.3,
@@ -11220,7 +11186,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Syvstjerneskolen",
@@ -11335,7 +11302,6 @@
    },
    "pupils": 748,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -11355,7 +11321,8 @@
    "pupils_per_teacher": {
     "value": 10.7,
     "year": "2021/2022"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Amager Privatskole",
@@ -11422,7 +11389,6 @@
    },
    "pupils": 500,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -11442,7 +11408,8 @@
    "pupils_per_teacher": {
     "value": 11.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lergravsparkens Skole",
@@ -11490,7 +11457,6 @@
    },
    "pupils": 811,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -11510,7 +11476,8 @@
    "pupils_per_teacher": {
     "value": 14.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Holbergskolen",
@@ -11558,7 +11525,6 @@
    },
    "pupils": 608,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -11578,7 +11544,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Præstemoseskolen",
@@ -11636,7 +11603,6 @@
    },
    "pupils": 527,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -11656,7 +11622,8 @@
    "pupils_per_teacher": {
     "value": 11.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Holmegårdsskolen",
@@ -11712,7 +11679,6 @@
    },
    "pupils": 624,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -11732,7 +11698,8 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skolen Ved Sundet",
@@ -11779,6 +11746,26 @@
    },
    "pupils": 944,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.0,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Skolen_ved_Sundet_-_Copenhagen_003.jpg/960px-Skolen_ved_Sundet_-_Copenhagen_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -11800,27 +11787,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skolen_ved_Sundet_-_Copenhagen_005.jpg",
      "credit": "Kim Bach"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.2,
-    "Faglig trivsel": 3.8,
-    "Støtte og inspiration": 3.3,
-    "Ro og orden": 3.8,
-    "Generel trivsel": 3.8
-   },
-   "absence": {
-    "value": 8.2,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 87.9,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 14.0,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Bellahøj Skole",
@@ -11867,23 +11834,6 @@
    },
    "pupils": 520,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Frederikssundsvej_Bellah%C3%B8j_2006-4-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Frederikssundsvej_Bellah%C3%B8j_2006-4-9.jpg",
-     "credit": "\n\n\n\n\n\nThis file was made by Thomas Hindsgaul, and should be credited as: Photo: "
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/09-07-29-g1-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg/960px-09-07-29-g1-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g1-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
-     "credit": "Bococo"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/09-07-29-g2-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg/960px-09-07-29-g2-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g2-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
-     "credit": "Bococo"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -11903,7 +11853,24 @@
    "pupils_per_teacher": {
     "value": 10.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Frederikssundsvej_Bellah%C3%B8j_2006-4-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Frederikssundsvej_Bellah%C3%B8j_2006-4-9.jpg",
+     "credit": "\n\n\n\n\n\nThis file was made by Thomas Hindsgaul, and should be credited as: Photo: "
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/09-07-29-g1-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg/960px-09-07-29-g1-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g1-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
+     "credit": "Bococo"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/09-07-29-g2-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg/960px-09-07-29-g2-Bellah%C3%B8j_kirke_%28K%C3%B8benhavn%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g2-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
+     "credit": "Bococo"
+    }
+   ]
   },
   {
    "name": "Fredensborg Skole",
@@ -11950,7 +11917,6 @@
    },
    "pupils": 761,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -11970,7 +11936,8 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lynge Skole",
@@ -12017,23 +11984,6 @@
    },
    "pupils": 583,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/LyngeIdr%C3%A6tsanl%C3%A6g.jpg/960px-LyngeIdr%C3%A6tsanl%C3%A6g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:LyngeIdr%C3%A6tsanl%C3%A6g.jpg",
-     "credit": "Beethoven9"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/LyngeMaglebjergskolen.jpg/960px-LyngeMaglebjergskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:LyngeMaglebjergskolen.jpg",
-     "credit": "Beethoven9"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/LyngeSkole.jpg/960px-LyngeSkole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:LyngeSkole.jpg",
-     "credit": "Beethoven9"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -12053,7 +12003,24 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/LyngeIdr%C3%A6tsanl%C3%A6g.jpg/960px-LyngeIdr%C3%A6tsanl%C3%A6g.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LyngeIdr%C3%A6tsanl%C3%A6g.jpg",
+     "credit": "Beethoven9"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/LyngeMaglebjergskolen.jpg/960px-LyngeMaglebjergskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LyngeMaglebjergskolen.jpg",
+     "credit": "Beethoven9"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/LyngeSkole.jpg/960px-LyngeSkole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:LyngeSkole.jpg",
+     "credit": "Beethoven9"
+    }
+   ]
   },
   {
    "name": "Kornmarkskolen",
@@ -12100,7 +12067,6 @@
    },
    "pupils": 531,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -12120,7 +12086,8 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lundtofte Skole",
@@ -12193,7 +12160,6 @@
    },
    "pupils": 475,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -12213,7 +12179,8 @@
    "pupils_per_teacher": {
     "value": 10.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Tingbjerg Skole",
@@ -12260,6 +12227,26 @@
    },
    "pupils": 615,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.2,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Tingbjerg_tower.jpg/960px-Tingbjerg_tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12281,27 +12268,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tingbjerg_Bibliotek_Kulturhus_01.jpg",
      "credit": "Jasparbang"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 3.8,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.2,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 9.2,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 82.8,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.2,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Virum Skole",
@@ -12352,7 +12319,6 @@
     "score_rank": 1,
     "official_name": "Virum Skole"
    },
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.3,
@@ -12372,7 +12338,8 @@
    "pupils_per_teacher": {
     "value": 13.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Humlebæk Skole",
@@ -12425,13 +12392,6 @@
    },
    "pupils": 619,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Humle_Bio_in_Humleb%C3%A6k.JPG/960px-Humle_Bio_in_Humleb%C3%A6k.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Humle_Bio_in_Humleb%C3%A6k.JPG",
-     "credit": "Urbandweller"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -12451,7 +12411,14 @@
    "pupils_per_teacher": {
     "value": 14.5,
     "year": "2021/2022"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Humle_Bio_in_Humleb%C3%A6k.JPG/960px-Humle_Bio_in_Humleb%C3%A6k.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Humle_Bio_in_Humleb%C3%A6k.JPG",
+     "credit": "Urbandweller"
+    }
+   ]
   },
   {
    "name": "Damhusengens Skole",
@@ -12807,7 +12774,6 @@
    },
    "pupils": 851,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -12827,7 +12793,8 @@
    "pupils_per_teacher": {
     "value": 12.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Kildevældsskolen",
@@ -12874,6 +12841,26 @@
    },
    "pupils": 507,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 7.9,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Kildev%C3%A6ldsskolen.jpg/960px-Kildev%C3%A6ldsskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -12895,27 +12882,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kildev%C3%A6ldsskolen_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.3,
-    "Ro og orden": 3.8,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.5,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 89.6,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 7.9,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Skovlunde Skole, afdeling Lundebjerg",
@@ -12976,18 +12943,6 @@
    },
    "pupils": 745,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Amager_%288615410669%29.jpg/960px-Amager_%288615410669%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Amager_(8615410669).jpg",
-     "credit": "Lisa Risager from Denmark"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/KU_-_Amager_-_panoramio.jpg/960px-KU_-_Amager_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:KU_-_Amager_-_panoramio.jpg",
-     "credit": "Jens Cederskjold"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -13007,7 +12962,19 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Amager_%288615410669%29.jpg/960px-Amager_%288615410669%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Amager_(8615410669).jpg",
+     "credit": "Lisa Risager from Denmark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/KU_-_Amager_-_panoramio.jpg/960px-KU_-_Amager_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:KU_-_Amager_-_panoramio.jpg",
+     "credit": "Jens Cederskjold"
+    }
+   ]
   },
   {
    "name": "Gerbrandskolen",
@@ -13038,7 +13005,6 @@
    },
    "pupils": 691,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -13058,7 +13024,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ådalens Privatskole",
@@ -13144,7 +13111,6 @@
    },
    "pupils": 828,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -13164,7 +13130,8 @@
    "pupils_per_teacher": {
     "value": 9.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Arena Skole og Fritid",
@@ -13237,7 +13204,6 @@
    },
    "pupils": 533,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -13257,7 +13223,8 @@
    "pupils_per_teacher": {
     "value": 10.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Oehlenschlægersgades Skole",
@@ -13309,23 +13276,6 @@
    },
    "pupils": 526,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Oehlenschl%C3%A6gersgade_School_%2815289557504%29.jpg/960px-Oehlenschl%C3%A6gersgade_School_%2815289557504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgade_School_(15289557504).jpg",
-     "credit": "Tony Webster from Portland, Oregon, United States"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Oehlenschl%C3%A6gersgades_Tow_Truck_%2815724512560%29.jpg/960px-Oehlenschl%C3%A6gersgades_Tow_Truck_%2815724512560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Tow_Truck_(15724512560).jpg",
-     "credit": "Tony Webster from Portland, Oregon, United States"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Oehlenschl%C3%A6gersgades_Skole_%2815911150032%29.jpg/960px-Oehlenschl%C3%A6gersgades_Skole_%2815911150032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Skole_(15911150032).jpg",
-     "credit": "Tony Webster from Portland, Oregon, United States"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -13345,7 +13295,24 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Oehlenschl%C3%A6gersgade_School_%2815289557504%29.jpg/960px-Oehlenschl%C3%A6gersgade_School_%2815289557504%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgade_School_(15289557504).jpg",
+     "credit": "Tony Webster from Portland, Oregon, United States"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Oehlenschl%C3%A6gersgades_Tow_Truck_%2815724512560%29.jpg/960px-Oehlenschl%C3%A6gersgades_Tow_Truck_%2815724512560%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Tow_Truck_(15724512560).jpg",
+     "credit": "Tony Webster from Portland, Oregon, United States"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Oehlenschl%C3%A6gersgades_Skole_%2815911150032%29.jpg/960px-Oehlenschl%C3%A6gersgades_Skole_%2815911150032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Skole_(15911150032).jpg",
+     "credit": "Tony Webster from Portland, Oregon, United States"
+    }
+   ]
   },
   {
    "name": "NEXT Uddannelse København",
@@ -13418,7 +13385,6 @@
    },
    "pupils": 821,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -13438,7 +13404,8 @@
    "pupils_per_teacher": {
     "value": 14.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Måløvhøj Skole",
@@ -13513,7 +13480,6 @@
    },
    "pupils": 746,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -13533,7 +13499,8 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Kongevejens Skole",
@@ -13586,7 +13553,6 @@
    },
    "pupils": 663,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -13606,7 +13572,8 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Balsmoseskolen",
@@ -13659,7 +13626,6 @@
    },
    "pupils": 601,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -13675,7 +13641,8 @@
    "qualified_teachers": {
     "value": 59.6,
     "year": "2025/2026"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Maglegårdsskolen",
@@ -13722,7 +13689,6 @@
    },
    "pupils": 519,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -13742,7 +13708,8 @@
    "pupils_per_teacher": {
     "value": 13.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Karlslunde Dagskole",
@@ -13967,7 +13934,6 @@
    },
    "pupils": 735,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -13987,7 +13953,8 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Mosedeskolen",
@@ -14265,13 +14232,6 @@
    },
    "pupils": 746,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg/960px-Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -14291,7 +14251,14 @@
    "pupils_per_teacher": {
     "value": 13.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg/960px-Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Kildegård Privatskole",
@@ -14355,13 +14322,6 @@
    },
    "pupils": 543,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/S%C3%B8borg_kirke.jpg/960px-S%C3%B8borg_kirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8borg_kirke.jpg",
-     "credit": "Hemmingsen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -14381,7 +14341,14 @@
    "pupils_per_teacher": {
     "value": 13.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/S%C3%B8borg_kirke.jpg/960px-S%C3%B8borg_kirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8borg_kirke.jpg",
+     "credit": "Hemmingsen"
+    }
+   ]
   },
   {
    "name": "Vestervangskolen",
@@ -14449,7 +14416,6 @@
    },
    "pupils": 314,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.7,
@@ -14469,7 +14435,8 @@
    "pupils_per_teacher": {
     "value": 7.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Skovvejens Skole",
@@ -14578,7 +14545,6 @@
    },
    "pupils": 730,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -14598,7 +14564,8 @@
    "pupils_per_teacher": {
     "value": 15.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Sophienborgskolen",
@@ -14644,13 +14611,6 @@
    },
    "pupils": 538,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Sophienborgskolen.jpg/960px-Sophienborgskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Sophienborgskolen.jpg",
-     "credit": "Allanth"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -14670,7 +14630,14 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Sophienborgskolen.jpg/960px-Sophienborgskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sophienborgskolen.jpg",
+     "credit": "Allanth"
+    }
+   ]
   },
   {
    "name": "Fælledby Skole",
@@ -14735,13 +14702,6 @@
    },
    "pupils": 582,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg/960px-Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg",
-     "credit": "seier+seier"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -14761,7 +14721,14 @@
    "pupils_per_teacher": {
     "value": 13.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg/960px-Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg",
+     "credit": "seier+seier"
+    }
+   ]
   },
   {
    "name": "Trongårdsskolen",
@@ -14825,7 +14792,6 @@
    },
    "pupils": 625,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -14845,7 +14811,8 @@
    "pupils_per_teacher": {
     "value": 11.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hedegårdsskolen",
@@ -14893,18 +14860,6 @@
    },
    "pupils": 650,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hedeg%C3%A5rdskirken_2007.jpg/960px-Hedeg%C3%A5rdskirken_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rdskirken_2007.jpg",
-     "credit": "Claus B. Storgaard"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hedeg%C3%A5rds_kirke-Ballerup_2.JPG/960px-Hedeg%C3%A5rds_kirke-Ballerup_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rds_kirke-Ballerup_2.JPG",
-     "credit": "Bococo"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -14924,7 +14879,19 @@
    "pupils_per_teacher": {
     "value": 10.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Hedeg%C3%A5rdskirken_2007.jpg/960px-Hedeg%C3%A5rdskirken_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rdskirken_2007.jpg",
+     "credit": "Claus B. Storgaard"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Hedeg%C3%A5rds_kirke-Ballerup_2.JPG/960px-Hedeg%C3%A5rds_kirke-Ballerup_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rds_kirke-Ballerup_2.JPG",
+     "credit": "Bococo"
+    }
+   ]
   },
   {
    "name": "Birkerød Private Skole",
@@ -15081,23 +15048,6 @@
    },
    "pupils": 509,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2013-03-26_Skolyskolen_1.jpg/960px-2013-03-26_Skolyskolen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_1.jpg",
-     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2013-03-26_Skolyskolen_2.jpg/960px-2013-03-26_Skolyskolen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_2.jpg",
-     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2013-03-26_Skolyskolen_3.jpg/960px-2013-03-26_Skolyskolen_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_3.jpg",
-     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -15117,7 +15067,24 @@
    "pupils_per_teacher": {
     "value": 14.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2013-03-26_Skolyskolen_1.jpg/960px-2013-03-26_Skolyskolen_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_1.jpg",
+     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2013-03-26_Skolyskolen_2.jpg/960px-2013-03-26_Skolyskolen_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_2.jpg",
+     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2013-03-26_Skolyskolen_3.jpg/960px-2013-03-26_Skolyskolen_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_3.jpg",
+     "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
+    }
+   ]
   },
   {
    "name": "Holte Skole",
@@ -15175,18 +15142,6 @@
    },
    "pupils": 959,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ringkj%C3%B8bing_Landbobank_Holte.jpg/960px-Ringkj%C3%B8bing_Landbobank_Holte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte.jpg",
-     "credit": "Christian Giersing"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg/960px-Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg",
-     "credit": "Christian Giersing"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -15206,7 +15161,19 @@
    "pupils_per_teacher": {
     "value": 15.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Ringkj%C3%B8bing_Landbobank_Holte.jpg/960px-Ringkj%C3%B8bing_Landbobank_Holte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte.jpg",
+     "credit": "Christian Giersing"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg/960px-Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg",
+     "credit": "Christian Giersing"
+    }
+   ]
   },
   {
    "name": "NEXT - Handelsskole",
@@ -15276,7 +15243,6 @@
    },
    "pupils": 469,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -15296,7 +15262,8 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hanebjerg Skole Afdeling Gørløse",
@@ -15472,7 +15439,6 @@
    },
    "pupils": 691,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -15492,7 +15458,8 @@
    "pupils_per_teacher": {
     "value": 10.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Bordings Friskole",
@@ -15573,6 +15540,26 @@
    },
    "pupils": 789,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.0,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/R%C3%A5dmandsgade_Skole.JPG/960px-R%C3%A5dmandsgade_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15594,27 +15581,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A5dmandsgade_Skole_02.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.0,
-    "Ro og orden": 3.6,
-    "Generel trivsel": 3.6
-   },
-   "absence": {
-    "value": 8.5,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 86.5,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 14.0,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Grøndalsvængets Skole",
@@ -15667,7 +15634,6 @@
    },
    "pupils": 524,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -15687,7 +15653,8 @@
    "pupils_per_teacher": {
     "value": 9.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Ravnholm Skole",
@@ -15845,6 +15812,26 @@
    },
    "pupils": 490,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.1,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Blovstr%C3%B8d_Station_03.jpg/960px-Blovstr%C3%B8d_Station_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -15866,27 +15853,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Blovstr%C3%B8d_Station_04.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.2,
-    "Ro og orden": 3.8,
-    "Generel trivsel": 3.8
-   },
-   "absence": {
-    "value": 7.2,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 89.4,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 12.1,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Det Kongelige Vajsenhus",
@@ -15966,7 +15933,6 @@
    },
    "pupils": 956,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -15986,7 +15952,8 @@
    "pupils_per_teacher": {
     "value": 14.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Holte Skole",
@@ -16196,23 +16163,6 @@
    },
    "pupils": 462,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Vejlebrostien.jpg/960px-Vejlebrostien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Vejlebrostien.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Vejlebroskolen.jpg/960px-Vejlebroskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Vejlebroskolen.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg/960px-Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -16232,7 +16182,24 @@
    "pupils_per_teacher": {
     "value": 9.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Vejlebrostien.jpg/960px-Vejlebrostien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vejlebrostien.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Vejlebroskolen.jpg/960px-Vejlebroskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vejlebroskolen.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg/960px-Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Tjørnegårdsskolen",
@@ -16279,7 +16246,6 @@
    },
    "pupils": 508,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -16299,7 +16265,8 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "LIFE campus",
@@ -16386,7 +16353,6 @@
    },
    "pupils": 826,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -16406,7 +16372,8 @@
    "pupils_per_teacher": {
     "value": 13.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Pilegårdsskolen",
@@ -16451,7 +16418,6 @@
     "score_rank": 172,
     "official_name": "Pilegårdsskolen"
    },
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -16471,7 +16437,8 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Tagensbo Skole",
@@ -16517,18 +16484,6 @@
    },
    "pupils": 711,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Tagensbo_Kirke_Copenhagen.jpg/960px-Tagensbo_Kirke_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Tagensbo_Kirke_Copenhagen.jpg",
-     "credit": "Jan Rasmussen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Interior._hans_christian_hansen%2C_architect-_tagensbo_kirke_-_church%2C_copenhagen_1966-1970._%2814664718136%29.jpg/960px-Interior._hans_christian_hansen%2C_architect-_tagensbo_kirke_-_church%2C_copenhagen_1966-1970._%2814664718136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Interior._hans_christian_hansen,_architect-_tagensbo_kirke_-_church,_copenhagen_1966-1970._(14664718136).jpg",
-     "credit": "seier+seier"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.7,
@@ -16548,7 +16503,19 @@
    "pupils_per_teacher": {
     "value": 8.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Tagensbo_Kirke_Copenhagen.jpg/960px-Tagensbo_Kirke_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Tagensbo_Kirke_Copenhagen.jpg",
+     "credit": "Jan Rasmussen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Interior._hans_christian_hansen%2C_architect-_tagensbo_kirke_-_church%2C_copenhagen_1966-1970._%2814664718136%29.jpg/960px-Interior._hans_christian_hansen%2C_architect-_tagensbo_kirke_-_church%2C_copenhagen_1966-1970._%2814664718136%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Interior._hans_christian_hansen,_architect-_tagensbo_kirke_-_church,_copenhagen_1966-1970._(14664718136).jpg",
+     "credit": "seier+seier"
+    }
+   ]
   },
   {
    "name": "Skolen ved Nordens Plads",
@@ -16829,6 +16796,26 @@
    },
    "pupils": 435,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/S%C3%B8lvgade_Skole.JPG/960px-S%C3%B8lvgade_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -16850,27 +16837,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8lvgades_Skole.jpg",
      "credit": "Ramblersen2"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.1,
-    "Faglig trivsel": 3.8,
-    "Støtte og inspiration": 3.2,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.8
-   },
-   "absence": {
-    "value": 7.8,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 96.3,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.6,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Sankt Annæ Skole",
@@ -17030,7 +16997,6 @@
    },
    "pupils": 779,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -17050,7 +17016,8 @@
    "pupils_per_teacher": {
     "value": 11.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Strandvejsskolen",
@@ -17097,13 +17064,6 @@
    },
    "pupils": 553,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Strandvejsskolen.jpg/960px-Strandvejsskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Strandvejsskolen.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -17123,7 +17083,14 @@
    "pupils_per_teacher": {
     "value": 13.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Strandvejsskolen.jpg/960px-Strandvejsskolen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Strandvejsskolen.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Ullerød Skole",
@@ -17232,13 +17199,6 @@
    },
    "pupils": 617,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Strandvejen_i_Skovshoved.jpeg/960px-Strandvejen_i_Skovshoved.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Strandvejen_i_Skovshoved.jpeg",
-     "credit": "Pugilist"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -17258,7 +17218,14 @@
    "pupils_per_teacher": {
     "value": 14.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Strandvejen_i_Skovshoved.jpeg/960px-Strandvejen_i_Skovshoved.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Strandvejen_i_Skovshoved.jpeg",
+     "credit": "Pugilist"
+    }
+   ]
   },
   {
    "name": "Johannesskolen",
@@ -17323,7 +17290,6 @@
    },
    "pupils": 741,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -17343,7 +17309,8 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Johannesskolen",
@@ -17435,6 +17402,26 @@
    },
    "pupils": 605,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Skraafoto_Dataforsyningen_Husum_Skole_2023.png/960px-Skraafoto_Dataforsyningen_Husum_Skole_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -17456,27 +17443,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Husum_V%C3%A6nge_-_Festsalen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.7,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.2,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 85.7,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.8,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Birkerød Skole",
@@ -17534,7 +17501,6 @@
    },
    "pupils": 740,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -17554,7 +17520,8 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Herlev Privatskole",
@@ -17618,18 +17585,6 @@
    },
    "pupils": 512,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Vibenshus_Skole_01.JPG/960px-Vibenshus_Skole_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_01.JPG",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vibenshus_Skole_02.JPG/960px-Vibenshus_Skole_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_02.JPG",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -17649,7 +17604,19 @@
    "pupils_per_teacher": {
     "value": 12.8,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Vibenshus_Skole_01.JPG/960px-Vibenshus_Skole_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_01.JPG",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Vibenshus_Skole_02.JPG/960px-Vibenshus_Skole_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_02.JPG",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Mørkhøj Skole",
@@ -17702,13 +17669,6 @@
    },
    "pupils": 442,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/M%C3%B8rkh%C3%B8j_Kirke_2007.jpg/960px-M%C3%B8rkh%C3%B8j_Kirke_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%B8rkh%C3%B8j_Kirke_2007.jpg",
-     "credit": "Claus B. Storgaard"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -17728,7 +17688,14 @@
    "pupils_per_teacher": {
     "value": 10.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/M%C3%B8rkh%C3%B8j_Kirke_2007.jpg/960px-M%C3%B8rkh%C3%B8j_Kirke_2007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%B8rkh%C3%B8j_Kirke_2007.jpg",
+     "credit": "Claus B. Storgaard"
+    }
+   ]
   },
   {
    "name": "Skolen i Peter Vedels Gade",
@@ -17855,13 +17822,7 @@
     202
    ],
    "municipality": "Greve",
-   "photos": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Tune_kirke_%28Greve%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-     "page": "https://commons.wikimedia.org/wiki/File:Tune_kirke_(Greve).jpg",
-     "credit": "Bococo"
-    }
-   ]
+   "photos": []
   },
   {
    "name": "Tune Skole Lunden",
@@ -17991,6 +17952,26 @@
    },
    "pupils": 494,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Bavneh%C3%B8j_Kirke_2006-09.jpg/960px-Bavneh%C3%B8j_Kirke_2006-09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -18012,27 +17993,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bavneh%C3%B8j_All%C3%A9.jpg",
      "credit": "Leif Jørgensen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.7,
-    "Støtte og inspiration": 3.3,
-    "Ro og orden": 3.9,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.5,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 82.8,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 11.9,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Egelundskolen",
@@ -18087,7 +18048,6 @@
    },
    "pupils": 391,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -18107,7 +18067,8 @@
    "pupils_per_teacher": {
     "value": 12.1,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Lundehusskolen",
@@ -18161,7 +18122,6 @@
    },
    "pupils": 518,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -18181,7 +18141,8 @@
    "pupils_per_teacher": {
     "value": 9.9,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Institut Sankt Joseph",
@@ -18299,7 +18260,6 @@
    },
    "pupils": 752,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -18319,7 +18279,8 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Sluseholmen Skole",
@@ -18395,7 +18356,6 @@
    },
    "pupils": 706,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -18415,7 +18375,8 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Herstedlund Skole",
@@ -18468,7 +18429,6 @@
    },
    "pupils": 524,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.8,
@@ -18488,7 +18448,8 @@
    "pupils_per_teacher": {
     "value": 10.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Freinetskolen",
@@ -18571,18 +18532,6 @@
    },
    "pupils": 511,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Den_Classenske_Legatskole.JPG/960px-Den_Classenske_Legatskole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Den_Classenske_Legatskole.JPG",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vester_Voldgade_-_Den_Classenske_Friskole.jpg/960px-Vester_Voldgade_-_Den_Classenske_Friskole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Vester_Voldgade_-_Den_Classenske_Friskole.jpg",
-     "credit": "Michael MacKenzie"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -18602,7 +18551,19 @@
    "pupils_per_teacher": {
     "value": 15.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Den_Classenske_Legatskole.JPG/960px-Den_Classenske_Legatskole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Den_Classenske_Legatskole.JPG",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Vester_Voldgade_-_Den_Classenske_Friskole.jpg/960px-Vester_Voldgade_-_Den_Classenske_Friskole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Vester_Voldgade_-_Den_Classenske_Friskole.jpg",
+     "credit": "Michael MacKenzie"
+    }
+   ]
   },
   {
    "name": "Fritidshjemmet Ærtebjerg",
@@ -18752,7 +18713,6 @@
    },
    "pupils": 599,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -18772,7 +18732,8 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Usserød Skole",
@@ -18825,23 +18786,6 @@
    },
    "pupils": 444,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Usser%C3%B8d_arbejderboliger_1.JPG/960px-Usser%C3%B8d_arbejderboliger_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Usser%C3%B8d_arbejderboliger_1.JPG",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG/960px-Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg/960px-Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg",
-     "credit": "Quynhcholeva"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -18861,7 +18805,24 @@
    "pupils_per_teacher": {
     "value": 13.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Usser%C3%B8d_arbejderboliger_1.JPG/960px-Usser%C3%B8d_arbejderboliger_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Usser%C3%B8d_arbejderboliger_1.JPG",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG/960px-Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Usser%C3%B8d_%C3%85_arbejderboliger_2.JPG",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg/960px-Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg",
+     "credit": "Quynhcholeva"
+    }
+   ]
   },
   {
    "name": "Ølstykke Skole - Søhøj",
@@ -18975,7 +18936,6 @@
     92
    ],
    "municipality": "Gentofte",
-   "photos": [],
    "grades": {
     "avg": 7.2,
     "avg3": 7.53,
@@ -19003,6 +18963,8 @@
     "score_rank": 251,
     "official_name": "Hellerup Skole"
    },
+   "pupils": 440,
+   "pupils_year": "2025/2026",
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -19023,8 +18985,7 @@
     "value": 12.6,
     "year": "2022/2023"
    },
-   "pupils": 440,
-   "pupils_year": "2025/2026"
+   "photos": []
   },
   {
    "name": "Prins Henriks Skole",
@@ -19084,6 +19045,8 @@
     "score_rank": 306,
     "official_name": "Jetsmark Skole"
    },
+   "pupils": 539,
+   "pupils_year": "2025/2026",
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -19103,9 +19066,7 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
-   },
-   "pupils": 539,
-   "pupils_year": "2025/2026"
+   }
   },
   {
    "name": "Heibergskolen",
@@ -19146,6 +19107,8 @@
     "score_rank": 1,
     "official_name": "Heibergskolen"
    },
+   "pupils": 530,
+   "pupils_year": "2025/2026",
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.2,
@@ -19165,9 +19128,7 @@
    "pupils_per_teacher": {
     "value": 15.3,
     "year": "2022/2023"
-   },
-   "pupils": 530,
-   "pupils_year": "2025/2026"
+   }
   },
   {
    "name": "Nyboder Skole",
@@ -19185,7 +19146,6 @@
     144
    ],
    "municipality": "København",
-   "photos": [],
    "grades": {
     "avg": 8.0,
     "avg3": 7.7,
@@ -19214,6 +19174,8 @@
     "score_rank": 69,
     "official_name": "Nyboder Skole"
    },
+   "pupils": 429,
+   "pupils_year": "2025/2026",
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -19234,8 +19196,7 @@
     "value": 10.8,
     "year": "2022/2023"
    },
-   "pupils": 429,
-   "pupils_year": "2025/2026"
+   "photos": []
   },
   {
    "name": "Rødovre Skole",
@@ -19282,6 +19243,26 @@
    },
    "pupils": 757,
    "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.8,
+    "year": "2022/2023"
+   },
    "photos": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/R%C3%B8dovrekirke1.jpg/960px-R%C3%B8dovrekirke1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -19303,27 +19284,7 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B8dovrekirke4.jpg",
      "credit": "Jonas Mikkelsen"
     }
-   ],
-   "wellbeing": {
-    "year": "2025/2026",
-    "Social trivsel": 4.0,
-    "Faglig trivsel": 3.6,
-    "Støtte og inspiration": 3.1,
-    "Ro og orden": 3.8,
-    "Generel trivsel": 3.7
-   },
-   "absence": {
-    "value": 8.4,
-    "year": "2025/2026"
-   },
-   "qualified_teachers": {
-    "value": 81.9,
-    "year": "2025/2026"
-   },
-   "pupils_per_teacher": {
-    "value": 13.8,
-    "year": "2022/2023"
-   }
+   ]
   },
   {
    "name": "Dyvekeskolen",
@@ -19360,7 +19321,6 @@
    },
    "pupils": 779,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -19380,7 +19340,8 @@
    "pupils_per_teacher": {
     "value": 11.3,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Egelundskolen",
@@ -19584,7 +19545,6 @@
    },
    "pupils": 764,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -19604,7 +19564,8 @@
    "pupils_per_teacher": {
     "value": 9.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Marie Mørks Skole",
@@ -19663,23 +19624,6 @@
    },
    "pupils": 659,
    "pupils_year": "2025/2026",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Guldberg_Byplads_02.jpg/960px-Guldberg_Byplads_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Guldberg_Byplads_02.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Guldbergsgade_04.jpg/960px-Guldbergsgade_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Guldbergsgade_04.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Guldbergs_Have_01.jpg/960px-Guldbergs_Have_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Guldbergs_Have_01.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -19699,7 +19643,24 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
-   }
+   },
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Guldberg_Byplads_02.jpg/960px-Guldberg_Byplads_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Guldberg_Byplads_02.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Guldbergsgade_04.jpg/960px-Guldbergsgade_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Guldbergsgade_04.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Guldbergs_Have_01.jpg/960px-Guldbergs_Have_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Guldbergs_Have_01.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Skolen ved Søerne",
@@ -19755,7 +19716,6 @@
    },
    "pupils": 603,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -19775,7 +19735,8 @@
    "pupils_per_teacher": {
     "value": 12.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Læringshus Nærheden",
@@ -19842,7 +19803,6 @@
     168
    ],
    "municipality": "København",
-   "photos": [],
    "grades": {
     "avg": 7.3,
     "avg3": 7.17,
@@ -19862,6 +19822,8 @@
     "score_rank": 290,
     "official_name": "Skolen i Sydhavnen"
    },
+   "pupils": 793,
+   "pupils_year": "2025/2026",
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 3.9,
@@ -19882,8 +19844,7 @@
     "value": 13.3,
     "year": "2022/2023"
    },
-   "pupils": 793,
-   "pupils_year": "2025/2026"
+   "photos": []
   },
   {
    "name": "Hørsholm Skole",
@@ -19936,7 +19897,6 @@
    },
    "pupils": 703,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -19956,7 +19916,8 @@
    "pupils_per_teacher": {
     "value": 12.4,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Hummeltofteskolen",
@@ -20014,7 +19975,6 @@
    },
    "pupils": 801,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.1,
@@ -20034,7 +19994,8 @@
    "pupils_per_teacher": {
     "value": 11.6,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   },
   {
    "name": "Endrupskolen",
@@ -20087,7 +20048,6 @@
    },
    "pupils": 518,
    "pupils_year": "2025/2026",
-   "photos": [],
    "wellbeing": {
     "year": "2025/2026",
     "Social trivsel": 4.0,
@@ -20107,7 +20067,8 @@
    "pupils_per_teacher": {
     "value": 14.2,
     "year": "2022/2023"
-   }
+   },
+   "photos": []
   }
  ]
 }
