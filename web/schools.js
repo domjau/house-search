@@ -196,7 +196,7 @@ function schoolCard(r, rank, h, open) {
   // One row per measure: a 0-100 track of where the school sits among all Danish public schools (right = better).
   // One block per measure: two bars on the same scale, "This school" and "Denmark average", plus a plain verdict.
   const SCALE = { exams: [0, 12], wellbeing: [1, 5], calm: [1, 5], social: [1, 5], learning: [1, 5] };
-  const STYLE = "tiles"; // "bars" or "tiles"
+  const STYLE = "dot"; // "dot", "bars" or "tiles"
   const LOWER_BETTER = { absence: true, ppt: true };
   const tileRow = (label, key, raw, unit, hint, digits = 1) => {
     if (raw == null) return "";
@@ -210,7 +210,31 @@ function schoolCard(r, rank, h, open) {
       ${diff != null ? `<span class="schip ${even ? "even" : good ? "good" : "bad"}">${even ? "same as average" : `${diff > 0 ? "+" : "−"}${dk(Math.abs(diff), digits)} · ${good ? "better" : "worse"}`}</span>` : ""}
       ${hint ? `<small class="sh">${hint}</small>` : ""}</div>`;
   };
+  // Option B: the school is a dot on a line, Denmark's average is a grey tick, the coloured gap shows how far off.
+  const dotRow = (label, key, raw, unit, hint, digits = 1) => {
+    if (raw == null) return "";
+    const n = N[key] || {}, avg = n.avg;
+    let [lo, hi] = SCALE[key] || [n.min ?? 0, n.max ?? Math.max(raw, avg ?? 0) * 1.25];
+    // Centre the line on the Danish average and zoom so the gap is easy to see.
+    if (avg != null) { const half = Math.max(Math.abs(raw - avg) * 1.5, (hi - lo) / 6); lo = avg - half; hi = avg + half; }
+    else { lo = Math.min(lo, raw); hi = Math.max(hi, raw); }
+    const x = (v) => Math.max(2, Math.min(98, ((v - lo) / (hi - lo || 1)) * 100));
+    const diff = avg == null ? null : raw - avg;
+    const good = diff == null ? null : LOWER_BETTER[key] ? diff < 0 : diff > 0;
+    const even = diff != null && Math.abs(diff) < (digits ? 0.05 : 0.5);
+    const cls = even ? "even" : good ? "good" : "bad";
+    const a = avg == null ? null : x(avg), m = x(raw);
+    const tip = `${label}: this school ${dk(raw, digits)}${unit}, Danish average ${dk(avg, digits)}${unit}`;
+    return `<div class="drow" role="group" aria-label="${esc(tip)}" title="${esc(tip)}">
+      <div class="drow-h"><span>${label}${hint ? ` <small>${hint}</small>` : ""}</span>
+        ${diff != null ? `<b class="dv ${cls}">${even ? "same as average" : `${good ? "better" : "worse"} than average`}</b>` : ""}</div>
+      <div class="dtrack"><div class="dline"></div>
+        ${a != null ? `<div class="dgap ${cls}" style="left:${Math.min(a, m)}%;width:${Math.abs(m - a)}%"></div><div class="dkm" style="left:${a}%"></div><div class="dkl" style="left:${a}%">DK avg ${dk(avg, digits)}${unit}</div>` : ""}
+        <div class="ddot" style="left:${m}%"></div></div>
+      <div class="dme">This school: ${dk(raw, digits)}${unit}</div></div>`;
+  };
   const row = (label, key, raw, unit, hint, digits = 1) => {
+    if (STYLE === "dot") return dotRow(label, key, raw, unit, hint, digits);
     if (STYLE === "tiles") return tileRow(label, key, raw, unit, hint, digits);
     if (P[key] == null || raw == null) return "";
     const [verdict, cls] = tier(P[key], N[key]?.avg_pct ?? 50);
@@ -244,8 +268,8 @@ function schoolCard(r, rank, h, open) {
   }
   const facts = `
     ${g?.score_rank ? `<div class="hero"><div class="big">#${g.score_rank}</div><div><b>in Denmark overall</b><small>of ${g.of} public schools · exams count 70%, well-being 30%</small></div></div>` : '<p class="muted">No published exam results for this school.</p>'}
-    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>big number = this school · small line = average of all Danish public schools</small></div>
-    <div class="${STYLE === "tiles" ? "stiles" : "cmps"}">
+    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>${STYLE === "dot" ? "● this school · grey tick = average of all Danish public schools · coloured gap = how far off" : "big number = this school · small line = average of all Danish public schools"}</small></div>
+    <div class="${STYLE === "tiles" ? "stiles" : STYLE === "dot" ? "drows" : "cmps"}">
       ${row("Exam average", "exams", g?.avg, "", `9th grade ${esc(g?.year || "")} · scale up to 12`)}
       ${row("Well-being", "wellbeing", wb["Generel trivsel"], "/5", "pupil survey, 1–5")}
       ${row("Calm in class", "calm", wb["Ro og orden"], "/5", "")}

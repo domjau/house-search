@@ -199,3 +199,15 @@ span.cmp-x{background:none}
 .stile .sh{font-size:11px;color:var(--faint);margin-top:2px}
 .schip{font-size:11px;font-weight:600;border-radius:6px;padding:2px 7px;margin-top:5px}
 .schip.good{background:#dcfce7;color:#166534}.schip.bad{background:#fef3c7;color:#92400e}.schip.even{background:#f5f5f4;color:#57534e}
+/* School stats, option B: dot vs Danish average */
+.drows{display:flex;flex-direction:column}
+.drow{padding:10px 0 8px;border-bottom:1px solid #f5f5f4}
+.drow-h{display:flex;justify-content:space-between;gap:8px;font-size:13px}.drow-h small{font-size:11px;color:var(--faint)}
+.dv{font-size:12px;font-weight:600;white-space:nowrap}.dv.good{color:#15803d}.dv.bad{color:#b45309}.dv.even{color:#78716c}
+.dtrack{position:relative;height:30px;margin:14px 6px 0}
+.dline{position:absolute;left:0;right:0;top:14px;height:2px;background:#e7e5e4;border-radius:2px}
+.dgap{position:absolute;top:13px;height:4px;border-radius:2px}.dgap.good{background:#16a34a}.dgap.bad{background:#d97706}.dgap.even{background:none}
+.dkm{position:absolute;top:6px;width:2px;height:18px;margin-left:-1px;background:#a8a29e}
+.dkl{position:absolute;top:-12px;transform:translateX(-50%);font-size:10px;color:#a8a29e;white-space:nowrap}
+.ddot{position:absolute;top:8px;width:14px;height:14px;border-radius:99px;background:#1c1917;transform:translateX(-50%);box-shadow:0 0 0 3px #fff}
+.dme{font-size:12px;font-weight:600;margin-top:-2px}
