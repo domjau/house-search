@@ -1,6 +1,6 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_KEY, NOISE_LIMIT_DB } from "./config.js";
-import { renderSchools, selectSchool, loadSchools, getSchool } from "./schools.js";
+import { renderSchools, selectSchool, unfocusSchool, loadSchools, getSchool } from "./schools.js";
 import { openTour, tourSeen, guideHTML, wireGuide } from "./tour.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
@@ -420,7 +420,7 @@ function filterBar() {
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
   const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);
-  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings, bikeTimes, bikeTier, WORK, BIKEABLE }, () => state.mode === "schools" && render());
+  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings, bikeTimes, bikeTier, WORK, BIKEABLE, back: state.backY != null ? () => { const y = state.backY; state.backY = null; state.mode = "houses"; render(); requestAnimationFrame(() => window.scrollTo(0, y)); } : null }, () => state.mode === "schools" && render());
 }
 
 function renderAccess() {
@@ -461,8 +461,8 @@ function renderAccess() {
 app.addEventListener("click", async (e) => {
   const t = e.target.closest("button");
   if (!t) return;
-  if (t.dataset.mode) { state.mode = t.dataset.mode; render(); window.scrollTo(0, 0); }
-  else if ("school" in t.dataset) { if (t.dataset.school) selectSchool(t.dataset.school); state.mode = "schools"; render(); window.scrollTo(0, 0); }
+  if (t.dataset.mode) { unfocusSchool(); state.backY = null; state.mode = t.dataset.mode; render(); window.scrollTo(0, 0); }
+  else if ("school" in t.dataset) { state.backY = window.scrollY; if (t.dataset.school) selectSchool(t.dataset.school, true); state.mode = "schools"; render(); window.scrollTo(0, 0); }
   else if (t.dataset.tab) { state.tab = t.dataset.tab; state.toast = null; render(); window.scrollTo(0, 0); }
   else if ("fopen" in t.dataset) { state.showFilters = !state.showFilters; render(); }
   else if (t.dataset.ftoggle) { const k = t.dataset.ftoggle; state.f[k] = k === "schoolTop" ? (state.f.schoolTop === 25 ? 0 : 25) : k === "bikeMax" ? (state.f.bikeMax === BIKEABLE ? 0 : BIKEABLE) : !state.f[k]; saveFilters(); render(); }

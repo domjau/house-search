@@ -39,7 +39,8 @@ export async function loadSchools() {
 
 export function getSchool(id) { return S.byId[id] || null; }
 
-export function selectSchool(id) { S.selected = id; S.fitted = null; }
+export function unfocusSchool() { S.focus = false; }
+export function selectSchool(id, fromHouse = false) { S.selected = id; S.fitted = null; S.focus = fromHouse; }
 
 // Point in polygon (ray casting) for GeoJSON Polygon / MultiPolygon.
 function inRing(x, y, ring) {
@@ -365,7 +366,14 @@ export function renderSchools(target, listings, h, rerender) {
   const rows = ranked(listings);
   const sel = S.selected && S.byId[S.selected];
   const hasGrades = S.schools.some((s) => s.grades);
-  target.innerHTML = `
+  // Came from a house card: show that school's full card straight away, above the map and list.
+  let focus = "";
+  if (S.focus && sel?.public) {
+    const i = rows.findIndex((r) => r.s.osm === sel.osm);
+    const r = i >= 0 ? rows[i] : { s: sel, houses: housesIn(sel, listings) };
+    focus = `<div class="focus-school">${h.back ? '<button class="g-back dark" data-back>← Back to the house</button>' : ""}${schoolCard(r, overallRank(sel) || i + 1, h, true)}</div>`;
+  } else if (S.focus && sel) focus = `<div class="focus-school">${h.back ? '<button class="g-back dark" data-back>← Back to the house</button>' : ""}${privateCard(sel, h)}</div>`;
+  target.innerHTML = `${focus}
     <div class="filters">
       <button class="chip" data-scope="ours" aria-pressed="${S.scope === "ours"}">Where we search</button>
       <button class="chip" data-scope="all" aria-pressed="${S.scope === "all"}">All of greater Copenhagen</button>
@@ -375,9 +383,10 @@ export function renderSchools(target, listings, h, rerender) {
     <div class="legend"><span>Public school, exam average:</span><span><i class="dot" style="background:#166534"></i>8+</span><span><i class="dot" style="background:#4d7c0f"></i>7–8</span><span><i class="dot" style="background:#a16207"></i>6–7</span><span><i class="dot" style="background:#b91c1c"></i>under 6</span><span><i class="dot priv"></i>Private</span><span><i class="dot house"></i>House that fits</span></div>
     <p class="count">${rows.length} ${rows.length === 1 ? "school" : "schools"}</p>
     ${hasGrades ? "" : '<p class="note">Exam grades, national rank and pupil numbers appear here once the uddannelsesstatistik.dk key is added. Until then schools are sorted by how many fitting houses are in their district.</p>'}
-    ${sel && !sel.public ? privateCard(sel, h) : ""}
-    <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
-  const pick = (id) => { S.selected = S.selected === id ? null : id; S.fitted = null; rerender(); if (S.selected) document.querySelector(`[data-school-card="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+    ${sel && !sel.public && !S.focus ? privateCard(sel, h) : ""}
+    <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, !S.focus && r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
+  target.querySelectorAll("[data-back]").forEach((b) => (b.onclick = () => { S.focus = false; h.back(); }));
+  const pick = (id) => { S.focus = false; S.selected = S.selected === id ? null : id; S.fitted = null; rerender(); if (S.selected) document.querySelector(`[data-school-card="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
   drawMap(rows, listings, pick);
   target.querySelectorAll("[data-pick]").forEach((b) => (b.onclick = () => pick(b.dataset.pick)));
   target.querySelectorAll("[data-scope]").forEach((b) => (b.onclick = () => { S.scope = b.dataset.scope; S.fitted = null; rerender(); }));

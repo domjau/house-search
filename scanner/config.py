@@ -16,7 +16,7 @@ MIN_ROOMS = 4              # Boligsiden counts the living room, so 4 rooms ≈ 3
 MAX_STATION_M = 1500       # straight-line distance to nearest S-train station
 NOISE_LIMIT_DB = 58        # shown as a default filter on the website
 SOLD_LOOKBACK_DAYS = 180   # keep checking the land registry for a sold price this long
-EMAIL_SCHOOL_TOP = 100     # morning email: only houses whose district school is in Denmark's top 100 (overall rank)
+EMAIL_SCHOOL_TOP = 25      # morning email = Perfect match: district school in Denmark's top 25 (overall rank) ...
 
 # Workplaces for the bike-to-work estimate (approximate building positions; keep in sync with WORK in web/app.js).
 WORKPLACES = [

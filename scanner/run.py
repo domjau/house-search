@@ -48,6 +48,15 @@ def fetch_all():
     return rows
 
 
+def perfect(h):
+    if (h.get("school_rank") or 10**6) > config.EMAIL_SCHOOL_TOP:
+        return False
+    if (h.get("station_m") or 10**9) > config.MAX_STATION_M:
+        return False
+    times = [m for _, m in notify.bike_times(h)]
+    return bool(times) and max(times) <= config.BIKEABLE_MIN
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -76,7 +85,7 @@ def main(argv=None):
     run = db.insert("scan_runs", {})
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     try:
-        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m,matches,school_name,school_rank,school_rank_of,school_grade,school_wellbeing,school_walk_m")}
+        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m,matches,school_name,school_rank,school_rank_of,school_grade,school_wellbeing,school_walk_m,bike,lat,lon")}
         new, drops, upserts = [], [], []
         for r in rows.values():
             old = existing.get(r["id"])
@@ -116,8 +125,9 @@ def main(argv=None):
 
         first_run = not existing
         new_matching = [r for r in new if r["matches"] and (r.get("days_on_market") or 0) <= 14]
-        # The email only carries houses whose district school is a top school (see config.EMAIL_SCHOOL_TOP).
-        top = lambda h: (h.get("school_rank") or 10**6) <= config.EMAIL_SCHOOL_TOP
+        # The email only carries Perfect match houses (same as the ★ chip on the site):
+        # top-25 school, S-train within 1.5 km, and both of you bike to work in 25 min or less.
+        top = perfect
         new_matching = [r for r in new_matching if top(r)]
         drops = [(r, d) for r, d in drops if r["matches"] and top(r)]
         sold = [o for o in sold if o.get("matches", True) and top(o)]

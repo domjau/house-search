@@ -131,7 +131,7 @@ const CHAPTERS = [
     ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap."],
   ] },
   { id: "email", n: "06", t: "Morning email", s: "Only the houses worth your coffee", items: [
-    ["Every day at 06:00", "New houses, price drops and sold prices, but only where the district school is in Denmark's top 100."],
+    ["Every day at 06:00", "New houses, price drops and sold prices, but only Perfect matches: top-25 school, S-train within 1,5 km, and both of you bike to work in 25 minutes or less."],
     ["Everything on the card", "School rank, S-train, noise and both bike times are in the email too."],
   ] },
   { id: "invite", n: "07", t: "Invite people", s: "You decide who gets in", items: [
