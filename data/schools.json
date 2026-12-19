@@ -2,6 +2,136 @@
  "source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk",
  "schools": [
   {
+   "name": "Ungdomskolen",
+   "lat": 55.736698,
+   "lon": 12.1542689,
+   "public": true,
+   "website": null,
+   "osm": "node/293987622",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skolen på Nyelandsvej",
+   "lat": 55.6828139,
+   "lon": 12.5303254,
+   "public": true,
+   "website": null,
+   "osm": "node/368383331",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Tennis/padel",
+     "name": "Frederiksberg padelbaner",
+     "m": 444
+    }
+   ],
+   "district_ids": [
+    151
+   ],
+   "municipality": "Frederiksberg",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Movia_bus_line_34_on_Nyelandsvej_02.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_02.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Movia_bus_line_34_on_Nyelandsvej_01.jpg/960px-Movia_bus_line_34_on_Nyelandsvej_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_34_on_Nyelandsvej_01.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Copenhagen_Business_School%2C_Solbjerg_Plads.jpg/960px-Copenhagen_Business_School%2C_Solbjerg_Plads.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Business_School,_Solbjerg_Plads.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
+  },
+  {
+   "name": "Trekronergade Freinetskole",
+   "lat": 55.6572129,
+   "lon": 12.5197857,
+   "public": true,
+   "website": null,
+   "osm": "node/426949822",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skolen ved Milestedet",
+   "lat": 55.6700978,
+   "lon": 12.4506967,
+   "public": true,
+   "website": null,
+   "osm": "node/448285693",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Kornmarkskolen Afdeling Skævinge",
+   "lat": 55.9102926,
+   "lon": 12.1557272,
+   "public": true,
+   "website": null,
+   "osm": "node/461804516",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    5
+   ],
+   "municipality": "Hillerød",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_north_wing_02.jpg/960px-Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_north_wing_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_north_wing_02.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_courtyard.jpg/960px-Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_courtyard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_courtyard.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_west_wing_01.jpg/960px-Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_west_wing_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_west_wing_01.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_south_wing_02.jpg/960px-Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_south_wing_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Sk%C3%A6vinge_Pr%C3%A6steg%C3%A5_-_south_wing_02.jpg",
+     "credit": "Ramblersen"
+    }
+   ]
+  },
+  {
+   "name": "Freerslevhus",
+   "lat": 55.9118396,
+   "lon": 12.2339256,
+   "public": true,
+   "website": null,
+   "osm": "node/529779309",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Niels Brock",
+   "lat": 55.6825046,
+   "lon": 12.5745879,
+   "public": true,
+   "website": null,
+   "osm": "node/584876286",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Sorgenfriskolen",
    "lat": 55.7834737,
    "lon": 12.4904187,
@@ -27,6 +157,78 @@
    "tags": {},
    "web": {},
    "facilities": []
+  },
+  {
+   "name": "Krebs' Skole",
+   "lat": 55.6898694,
+   "lon": 12.5757128,
+   "public": true,
+   "website": "https://www.krebs-skole.dk/",
+   "osm": "node/906940118",
+   "tags": {},
+   "web": {
+    "url": "https://www.krebs-skole.dk/",
+    "image": "http://static1.squarespace.com/static/6a7f0b30e468ab5cfef55238/t/6a99412d68f1396fb295bc0b/1788428590026/Logo.png?format=1500w",
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Christianshavn Døttreskole",
+   "lat": 55.6733005,
+   "lon": 12.5939114,
+   "public": true,
+   "website": null,
+   "osm": "node/1239330376",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    142
+   ],
+   "municipality": "København",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg/960px-Christianshavn%2C_Copenhagen%2C_Denmark_-_panoramio_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Christianshavn,_Copenhagen,_Denmark_-_panoramio_(6).jpg",
+     "credit": "L-BBE"
+    }
+   ]
+  },
+  {
+   "name": "Prins Henriks Skole",
+   "lat": 55.6739171,
+   "lon": 12.5496938,
+   "public": true,
+   "website": null,
+   "osm": "node/1446562709",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Fabrikken",
+   "lat": 55.6227549,
+   "lon": 12.6141227,
+   "public": true,
+   "website": null,
+   "osm": "node/1485575883",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Sports grounds",
+     "name": "Streetbasket banen ved Travbaneparken",
+     "m": 131
+    },
+    {
+     "type": "Sports hall",
+     "name": "Amager- og Travbanehallen",
+     "m": 156
+    }
+   ]
   },
   {
    "name": "Lilleafdelingen",
@@ -62,6 +264,30 @@
    "facilities": []
   },
   {
+   "name": "Frederiksberg Slot - Hærens Officersskole",
+   "lat": 55.6720866,
+   "lon": 12.525126,
+   "public": true,
+   "website": null,
+   "osm": "node/1828255165",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Sosu C",
+   "lat": 55.6509471,
+   "lon": 12.4188799,
+   "public": true,
+   "website": "https://sosuc.dk/",
+   "osm": "node/2104836939",
+   "tags": {
+    "isced:level": "5"
+   },
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Taarbæk Skole",
    "lat": 55.7871612,
    "lon": 12.5947849,
@@ -83,7 +309,7 @@
     }
    ],
    "district_ids": [
-    33
+    93
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": [
@@ -110,6 +336,48 @@
    ]
   },
   {
+   "name": "Gideonskolen",
+   "lat": 55.6241784,
+   "lon": 12.3967352,
+   "public": true,
+   "website": "https://www.gideonskolen.dk/",
+   "osm": "node/3278432166",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Nordsjællands friskole",
+   "lat": 55.9304624,
+   "lon": 12.2534151,
+   "public": false,
+   "website": "https://nsj-friskole.dk/",
+   "osm": "node/3404320567",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Engskolen",
+   "lat": 55.6683,
+   "lon": 12.54556,
+   "public": true,
+   "website": null,
+   "osm": "node/3404320588",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Filipskolen",
+   "lat": 55.6595148,
+   "lon": 12.6334808,
+   "public": false,
+   "website": "https://www.filipskolen-kbh.dk/",
+   "osm": "node/3404320615",
+   "tags": {},
+   "facilities": []
+  },
+  {
    "name": "Forsikringsakademiet - Rungstedgaard",
    "lat": 55.8814746,
    "lon": 12.5424327,
@@ -120,12 +388,108 @@
    "facilities": []
   },
   {
+   "name": "Skandinavisk Yoga og Meditationsskole",
+   "lat": 55.68187,
+   "lon": 12.57448,
+   "public": true,
+   "website": "https://www.yoga.dk/",
+   "osm": "node/3404321177",
+   "tags": {},
+   "web": {
+    "url": "https://www.yoga.dk/",
+    "image": "https://www.yoga.dk/app/uploads/sites/11/kbh-mill-pawanmuktasana.jpg",
+    "description": "Kurser i Yoga og Meditation på dansk. Erfarne lærere underviser i Yoga og Meditation i København. Retreat med yoga og meditation.",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Amager International School",
+   "lat": 55.6481094,
+   "lon": 12.6349351,
+   "public": false,
+   "website": "http://www.a-i-s.dk/",
+   "osm": "node/3569780431",
+   "tags": {},
+   "facilities": []
+  },
+  {
    "name": "Atheneskolen",
    "lat": 55.7378603,
    "lon": 12.4833149,
    "public": true,
    "website": "https://atheneskolen.skoleporten.dk/",
    "osm": "node/3569883297",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skolen ved Bülowsvej",
+   "lat": 55.6812909,
+   "lon": 12.5448977,
+   "public": true,
+   "website": null,
+   "osm": "node/3777120309",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    149
+   ],
+   "municipality": "Frederiksberg",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/KVL_Bulowsvej_Copenhagen.jpg/960px-KVL_Bulowsvej_Copenhagen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:KVL_Bulowsvej_Copenhagen.jpg",
+     "credit": "Ib Rasmussen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/B%C3%BClowsvej_22.JPG/960px-B%C3%BClowsvej_22.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:B%C3%BClowsvej_22.JPG",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/B%C3%BClowsvej_22_%28Frederik_Riise%29.jpg/960px-B%C3%BClowsvej_22_%28Frederik_Riise%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:B%C3%BClowsvej_22_(Frederik_Riise).jpg",
+     "credit": "Frederik Riise"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_%2843624717004%29.jpg/960px-Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_%2843624717004%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_(43624717004).jpg",
+     "credit": "Jorge Franganillo"
+    }
+   ]
+  },
+  {
+   "name": "Taastrup Realskole",
+   "lat": 55.6496881,
+   "lon": 12.3057823,
+   "public": false,
+   "website": "https://taastruprealskole.dk",
+   "osm": "node/3800948985",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Det musiske kompagni",
+   "lat": 55.946331,
+   "lon": 12.253887,
+   "public": true,
+   "website": "https://www.edmk.dk/",
+   "osm": "node/3927214035",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Kirkebækskolen",
+   "lat": 55.6544414,
+   "lon": 12.3608788,
+   "public": true,
+   "website": null,
+   "osm": "node/3936117871",
    "tags": {},
    "web": {},
    "facilities": []
@@ -153,6 +517,71 @@
    ]
   },
   {
+   "name": "Hanebjerg Skole Afdeling Uvelse",
+   "lat": 55.8668492,
+   "lon": 12.2367883,
+   "public": true,
+   "website": null,
+   "osm": "node/3955176480",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    23
+   ],
+   "municipality": "Hillerød",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/UvelseKirke.jpg/960px-UvelseKirke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:UvelseKirke.jpg",
+     "credit": "Storgaard"
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Uvelse_kirke_%28Hiller%C3%B8d%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Uvelse_kirke_(Hiller%C3%B8d).jpg",
+     "credit": "Bococo"
+    }
+   ]
+  },
+  {
+   "name": "Johan Borups Højskole",
+   "lat": 55.6738033,
+   "lon": 12.577434,
+   "public": true,
+   "website": "http://www.borups.dk/",
+   "osm": "node/4328324005",
+   "tags": {},
+   "web": {
+    "url": "https://johanborups.dk/",
+    "image": null,
+    "description": "LIVSFILOSOFI MY OWN BOSS JOURNALISTIK DET LEVENDE BORD TÆNKETANKEN URBAN SPORT SAMMENSPIL TEGNING",
+    "sfo": false,
+    "highlights": [
+     "Music"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Improv Comedy Copenhagen",
+   "lat": 55.675997,
+   "lon": 12.574759,
+   "public": true,
+   "website": "http://www.improvcomedy.dk/",
+   "osm": "node/4401243845",
+   "tags": {},
+   "web": {
+    "url": "https://improvcomedy.eu",
+    "image": "https://cdn.prod.website-files.com/61e54552931ba5db8e50b1a8/61e545ab50337803e8f6502c_ICC-Theatre-Improv-Comedy-Copenhagen.jpg",
+    "description": "Enjoy award-winning improv comedy in Copenhagen with live English comedy shows, improv theatre performances, &amp; improv classes. Book tickets or join ICC Theatre today",
+    "sfo": false,
+    "highlights": [
+     "International"
+    ]
+   },
+   "facilities": []
+  },
+  {
    "name": "Skolen for Recovery",
    "lat": 55.723036,
    "lon": 12.3587338,
@@ -161,7 +590,7 @@
    "osm": "node/4432470658",
    "tags": {},
    "web": {
-    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=hEo%2Bjvrf1ZFYxw3sCZ5tv%2BNpOM00sVCzJ8nCja6WNxJ%2BWnVC8%2FnCHIGZzbibaD5byo9%2FcoaPA0axtLmNoxsk2VUVWwJsF3H96cg%2BJenJbeKWgPo%2Fowik3u4XZcIgorrAzPrlq2SZ8maLSoGeAHt5uJh9DBTc19kwF%2Binlu0yH40F9O929NgMcFkDIh1%2Bad2XlLo42JlRQv0NOXo%2Bkxs7cs75ta2BclPV7WlfM9fkL13QaC66LHZfkkovIa4K%2FDm5qk3FwBxIqIj07to1zqT3i8biU%2BovsUilWQoEWFBeynU8eIBiEQwfxs2tRlp6cn9vwrFgj6TUqBsFgBalaqrtnIdM83GloH6uAAAAAQ%3D%3D",
+    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=qYm8rg2zmJZ97%2B3sCZ5tv%2BNpOM00sb4QRgIyfFeg29KaTXEH1bkqDvXg1snejGbQbJRyyM0HiHj0VGGzJCu111MVHyADD6DjllZf%2Fd3tkFL23KaQDK9MhMPlDGDzYyvKCt9k6%2FpU4D3N%2FL2ZsTiv8IFQhbo27QHSS2%2F9Oga7SLDGZN2lnXSEEdiC1YQKdm3tU9Au2Fc8YCahBGjtJ3REnmOB1Up9viafAzInVx9ysqCIT1WvTevH%2FKMC9a%2F%2FEkp7fVL12KVbpkDD4Y5Odegn%2B0NvkhrQijtvH%2FAL6lvaHFAkEwkblLQqHjcsfzDu73CYof%2B1iveXWLL%2Bjt08Mx3kNvzhkreYhqIgYgAAAAE%3D",
     "image": null,
     "description": null,
     "sfo": false,
@@ -173,7 +602,12 @@
      "name": "Gør-Det-Selv naturformidling for børnefamilier    ",
      "m": 394
     }
-   ]
+   ],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
   },
   {
    "name": "Uddannelsescentret for Kollektiv Trafik",
@@ -185,6 +619,39 @@
    "tags": {},
    "web": {},
    "facilities": []
+  },
+  {
+   "name": "Ishøjgård",
+   "lat": 55.623345,
+   "lon": 12.301334,
+   "public": true,
+   "website": "https://ishøjgård.dk/",
+   "osm": "node/4679178761",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    221
+   ],
+   "municipality": "Ishøj",
+   "photos": []
+  },
+  {
+   "name": "Frederiksberg Seminarium",
+   "lat": 55.683099,
+   "lon": 12.529317,
+   "public": true,
+   "website": null,
+   "osm": "node/4690465835",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Tennis/padel",
+     "name": "Frederiksberg padelbaner",
+     "m": 373
+    }
+   ]
   },
   {
    "name": "CPH Business Academy Lyngby",
@@ -225,6 +692,68 @@
    "facilities": []
   },
   {
+   "name": "Goethe Institut",
+   "lat": 55.6827557,
+   "lon": 12.573185,
+   "public": false,
+   "website": "https://www.goethe.de/ins/dk/de/ueb/kon.html",
+   "osm": "node/4816211834",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Teater butikken",
+   "lat": 55.6681532,
+   "lon": 12.5628584,
+   "public": true,
+   "website": "https://www.teaterbutikken.org/",
+   "osm": "node/5044911946",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "CPH Cooking Class",
+   "lat": 55.6791516,
+   "lon": 12.5897706,
+   "public": true,
+   "website": "https://cphcookingclass.com/",
+   "osm": "node/5125972257",
+   "tags": {
+    "school": "cooking"
+   },
+   "web": {
+    "url": "https://www.copenhagencookingclass.com/",
+    "image": null,
+    "description": "Enjoy hands on cooking classes, team building events and private dining in central Copenhagen. Taught in English we welcome all skill levels. Cook, dine, learn",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    140
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Aspit Storkøbenhavn",
+   "lat": 55.647898,
+   "lon": 12.27288,
+   "public": true,
+   "website": "https://www.aspit.dk/",
+   "osm": "node/5258294402",
+   "tags": {},
+   "web": {
+    "url": "https://aspit.dk/",
+    "image": "https://aspit.dk/images/aspit-og-image.jpg",
+    "description": "AspIT tilbyder en 3-Ã¥rig IT-uddannelse som stu og LAB-forlÃ¸b til unge med autisme, ADHD eller lignende neurodivergent profil. Find din nÃ¦rmeste afdeling.",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
    "name": "Sunrise International Preschool",
    "lat": 55.7258519,
    "lon": 12.5702192,
@@ -252,6 +781,17 @@
    "facilities": []
   },
   {
+   "name": "Uranienborgs skola",
+   "lat": 55.9078621,
+   "lon": 12.6960379,
+   "public": true,
+   "website": null,
+   "osm": "node/6149450337",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Skolen på Strandboulevarden",
    "lat": 55.7023037,
    "lon": 12.5880004,
@@ -266,7 +806,34 @@
     "sfo": true,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    144,
+    146
+   ],
+   "municipality": "København",
+   "photos": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Danmarks_Designskole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "page": "https://commons.wikimedia.org/wiki/File:Danmarks_Designskole.jpg",
+     "credit": "Katrine12 at Danish Wikipedia"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Campus_-_The_Danish_Design_School.jpg/960px-Campus_-_The_Danish_Design_School.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Campus_-_The_Danish_Design_School.jpg",
+     "credit": "Danmarks Designskole The Danish Design School"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Togbus_on_Strandboulevarden_01.JPG/960px-Togbus_on_Strandboulevarden_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Togbus_on_Strandboulevarden_01.JPG",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Togbus_on_Strandboulevarden_02.JPG/960px-Togbus_on_Strandboulevarden_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Togbus_on_Strandboulevarden_02.JPG",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Unord",
@@ -280,6 +847,42 @@
     "url": "https://www.kurserforledige.com/uddannelser/unord/",
     "image": null,
     "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Københavns Professionshøjskole",
+   "lat": 55.6640976,
+   "lon": 12.5372896,
+   "public": true,
+   "website": "https://www.kp.dk",
+   "osm": "node/7331726818",
+   "tags": {},
+   "web": {
+    "url": "https://www.kp.dk/",
+    "image": "https://www.kp.dk/wp-content/uploads/2023/06/forsidebillede-large-1200x630.jpg",
+    "description": "Tag en videregående uddannelse på KP, hvor teori altid er tæt på praksis. Med en af vores 21 uddannelser gør du en forskel for mennesker.",
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "JUC SERVICE",
+   "lat": 55.674949,
+   "lon": 12.564657,
+   "public": true,
+   "website": "https://juc.dk/",
+   "osm": "node/8107469772",
+   "tags": {},
+   "web": {
+    "url": "https://juc.dk/",
+    "image": null,
+    "description": "JUC tilbyder praktisk juridisk undervisning til dig, der ønsker at udvikle dine juridiske færdigheder. JUC tilbyder også uddannelse i personlig udvikling og tilbyder træning i kommunikation, ledelse og forhandling for at styrke din professionelle karriere.",
     "sfo": false,
     "highlights": []
    },
@@ -303,6 +906,16 @@
    "facilities": []
   },
   {
+   "name": "Den Grønne Friskole",
+   "lat": 55.6644583,
+   "lon": 12.6213089,
+   "public": false,
+   "website": "https://dengroennefriskole.dk/",
+   "osm": "node/8154244598",
+   "tags": {},
+   "facilities": []
+  },
+  {
    "name": "Kasperskolen",
    "lat": 55.716497,
    "lon": 12.4000471,
@@ -312,6 +925,47 @@
    "tags": {},
    "web": {
     "url": "https://kasperskolen.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Langelinieskolen Holsteinsgade",
+   "lat": 55.6995722,
+   "lon": 12.5865382,
+   "public": true,
+   "website": "https://langelinieskolen.aula.dk/",
+   "osm": "node/8293708817",
+   "tags": {},
+   "web": {
+    "url": "https://langelinieskolen.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    144
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Fensmarkskolen",
+   "lat": 55.6958778,
+   "lon": 12.552122,
+   "public": true,
+   "website": "https://fensmarkskolen.aula.dk/",
+   "osm": "node/8476064266",
+   "tags": {},
+   "web": {
+    "url": "https://fensmarkskolen.aula.dk/",
     "image": null,
     "description": null,
     "sfo": false,
@@ -340,6 +994,79 @@
    "facilities": []
   },
   {
+   "name": "Terrible",
+   "lat": 55.6784806,
+   "lon": 12.5404065,
+   "public": true,
+   "website": "https://www.terrible.dk/",
+   "osm": "node/9101970202",
+   "tags": {
+    "school": "baking"
+   },
+   "web": {
+    "url": "https://www.terrible.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    155
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
+   "name": "TEC Frederiksberg",
+   "lat": 55.6828992,
+   "lon": 12.5190374,
+   "public": true,
+   "website": "https://www.tec.dk/",
+   "osm": "node/9629416927",
+   "tags": {},
+   "web": {
+    "url": "https://tec.dk/",
+    "image": "https://tec.dk/media/0ern3pwv/bygningsmaler-10.jpg",
+    "description": "Tag hånd om din fremtid, og vælg en uddannelse, der virkelig giver mening. På TEC kommer du tættere på virkeligheden – og lærer at løse fremtidens udfordringer ved at prøve teorien af i praksis.",
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": [
+    {
+     "type": "Tennis/padel",
+     "name": "Frederiksberg padelbaner",
+     "m": 370
+    }
+   ]
+  },
+  {
+   "name": "European School Copenhagen",
+   "lat": 55.66691,
+   "lon": 12.5338545,
+   "public": true,
+   "website": "https://escph.dk",
+   "osm": "node/10279779224",
+   "tags": {},
+   "web": {
+    "url": "https://escph.kk.dk/",
+    "image": null,
+    "description": "Discover our vibrant international community at European School Copenhagen. Multilingual education all the way from Primary to Upper Secondary (Europagymnasiet), where our students graduate with the EB – shaping global citizens in the heart of Copenhagen.",
+    "sfo": false,
+    "highlights": [
+     "International"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    155
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
    "name": "NEXT",
    "lat": 55.7184481,
    "lon": 12.5405445,
@@ -358,14 +1085,34 @@
   },
   {
    "name": "NEXT",
+   "lat": 55.683078,
+   "lon": 12.554594,
+   "public": true,
+   "website": null,
+   "osm": "node/10722048055",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "NEXT",
+   "lat": 55.6162416,
+   "lon": 12.3631744,
+   "public": true,
+   "website": null,
+   "osm": "node/10722325855",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "NEXT",
    "lat": 55.704946,
    "lon": 12.560443,
    "public": true,
    "website": null,
    "osm": "node/10722325872",
-   "tags": {
-    "school:gender": "mixed"
-   },
+   "tags": {},
    "web": {},
    "facilities": []
   },
@@ -416,6 +1163,89 @@
      "Outdoor"
     ]
    },
+   "facilities": [],
+   "district_ids": [
+    198
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
+  },
+  {
+   "name": "Ole Rømer Skolen Selsmosen",
+   "lat": 55.6545272,
+   "lon": 12.2899081,
+   "public": true,
+   "website": null,
+   "osm": "node/11505277001",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    209
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Skolen ved Dybbølsbro",
+   "lat": 55.6657106,
+   "lon": 12.5585747,
+   "public": true,
+   "website": null,
+   "osm": "node/11873258164",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    170
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Niels Brock - EUX",
+   "lat": 55.6781205,
+   "lon": 12.5647464,
+   "public": true,
+   "website": null,
+   "osm": "node/12543250824",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Sexologiskolen",
+   "lat": 55.6663252,
+   "lon": 12.5766596,
+   "public": true,
+   "website": null,
+   "osm": "node/12705066423",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    167
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Ungdomsskolen",
+   "lat": 55.6229431,
+   "lon": 12.6024695,
+   "public": true,
+   "website": "https://www.ungtaarnby.dk/",
+   "osm": "node/13020826599",
+   "tags": {},
+   "web": {
+    "url": "https://www.ungtaarnby.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Music"
+    ]
+   },
    "facilities": []
   },
   {
@@ -435,6 +1265,122 @@
      "Music",
      "Science & tech"
     ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Børne U.N.I",
+   "lat": 55.6706034,
+   "lon": 12.5483512,
+   "public": true,
+   "website": "https://borneuni.dk/",
+   "osm": "node/13107912701",
+   "tags": {},
+   "web": {
+    "url": "https://borneuni.dk/",
+    "image": "https://borneuni.dk/wp-content/uploads/2022/04/74FE0DF6-868B-4041-B66E-5321DA55A332-e1650610851877.jpeg",
+    "description": "Børne U.N.I på Vesterbro – i daglig tale Børneuni – er en lilleskole og en fri grundskole med ca. 300 elever fordelt på 10 årgange.",
+    "sfo": true,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "N. Zahles Seminarieskole",
+   "lat": 55.6827198,
+   "lon": 12.5692824,
+   "public": true,
+   "website": "https://seminarieskolen.zahles.dk/",
+   "osm": "node/13706031601",
+   "tags": {},
+   "web": {
+    "url": "https://seminarieskolen.zahles.dk/",
+    "image": "https://seminarieskolen.zahles.dk/wp-content/uploads/2024/12/0y-og-Natalie-2560x850-1.webp",
+    "description": "Velkommen til N. Zahles Seminarieskole. Vi er en traditionsbevidst privatskole i København. Vi bestræber os på høj faglighed.",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "N. Zahles Grundskole",
+   "lat": 55.6825268,
+   "lon": 12.5698944,
+   "public": true,
+   "website": "https://grundskolen.zahles.dk/",
+   "osm": "node/13706043901",
+   "tags": {},
+   "web": {
+    "url": "https://grundskolen.zahles.dk/",
+    "image": null,
+    "description": "N. Zahles Gymnasieskole er en privatskole med grundskole og gymnasium beliggende i hjertet af København.",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "N. Zahles Gymnasieskole",
+   "lat": 55.6824341,
+   "lon": 12.5697772,
+   "public": true,
+   "website": "https://gymnasiet.zahles.dk",
+   "osm": "node/13709019301",
+   "tags": {},
+   "web": {
+    "url": "https://gymnasiet.zahles.dk/",
+    "image": null,
+    "description": "Velkommen til Zahles Gymnasium, hvor du kan læse om vores studieretninger, sociale miljø, se mere om vores mange aktiviteter m.m. Zahles Gymnasium har en unik placering lige ved Nørreport og tilbyder et trygt miljø, hvor der er fokus på den enkelte elev.",
+    "sfo": false,
+    "highlights": [
+     "Music"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Basen Vest",
+   "lat": 55.6417726,
+   "lon": 12.2944544,
+   "public": true,
+   "website": "https://www.basen.dk/ny-elev/skoleafdelingerne/basen-vest/",
+   "osm": "node/13733141342",
+   "tags": {
+    "school": "special_education_needs"
+   },
+   "web": {
+    "url": "https://www.basen.dk/ny-elev/skoleafdelingerne/basen-vest/",
+    "image": "https://www.basen.dk/media/lc0hi2p0/1abe288b-dbb8-4924-b90b-d61e84ec6c17_1_201_a.jpeg?width=1200&amp;mode=min",
+    "description": "Afdelingen r&#xE5;der over et stort hyggeligt hus p&#xE5; Taastrup Hovedgade 175 omgivet af en opvokset have med plads til motion og leg.",
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Linie 10",
+   "lat": 55.6519809,
+   "lon": 12.3132874,
+   "public": true,
+   "website": "https://unghtk.dk/linie10",
+   "osm": "node/13742814069",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Vestegnens Privatskole",
+   "lat": 55.6535254,
+   "lon": 12.3027244,
+   "public": false,
+   "website": "https://vestegnens-privatskole.dk/",
+   "osm": "node/13750262572",
+   "tags": {
+    "school:type": "private"
    },
    "facilities": []
   },
@@ -460,12 +1406,32 @@
    "facilities": []
   },
   {
+   "name": "Høje Taastrup Privatskole",
+   "lat": 55.6408714,
+   "lon": 12.2640062,
+   "public": false,
+   "website": "https://www.htps.dk",
+   "osm": "node/13852780348",
+   "tags": {},
+   "facilities": []
+  },
+  {
    "name": "VerdensBørn Grundskole",
    "lat": 55.7218717,
    "lon": 12.5411885,
    "public": false,
    "website": "https://verdensbørn.com/",
    "osm": "node/13852794348",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Den Frie Fakkel",
+   "lat": 55.6183676,
+   "lon": 12.5717182,
+   "public": false,
+   "website": "https://www.denfriefakkel.dk",
+   "osm": "node/13852824482",
    "tags": {},
    "facilities": []
   },
@@ -487,6 +1453,127 @@
    "facilities": []
   },
   {
+   "name": "Slangerup Skole afdeling Kingo",
+   "lat": 55.8490655,
+   "lon": 12.1628146,
+   "public": true,
+   "website": null,
+   "osm": "node/13941652101",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Swimming pool",
+     "name": "Slangerup Svømmehal",
+     "m": 202
+    }
+   ]
+  },
+  {
+   "name": "Kastrupgårdsskolen",
+   "lat": 55.6328987,
+   "lon": 12.6274456,
+   "public": true,
+   "website": "https://kg.aula.dk/",
+   "osm": "way/4233021",
+   "tags": {},
+   "web": {
+    "url": "https://kg.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": [
+     "Sports"
+    ]
+   },
+   "facilities": [
+    {
+     "type": "Swimming pool",
+     "name": "Kastrup Svømmehal",
+     "m": 90
+    },
+    {
+     "type": "Sports grounds",
+     "name": "Kastrup Curlinghal",
+     "m": 112
+    },
+    {
+     "type": "Ice rink",
+     "name": "Kastrup Skøjtehal",
+     "m": 132
+    },
+    {
+     "type": "Sports hall",
+     "name": "Kastrup Gymnastikhal",
+     "m": 201
+    },
+    {
+     "type": "Tennis/padel",
+     "name": "Amager Tennis og Badmintonhal",
+     "m": 307
+    }
+   ],
+   "district_ids": [
+    110
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
+   "name": "Korsvejens Skole",
+   "lat": 55.6345288,
+   "lon": 12.6183889,
+   "public": true,
+   "website": "https://www.ko.uvtaarnby.dk/",
+   "osm": "way/4233022",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Swimming pool",
+     "name": "Korsvejens Svømmehal",
+     "m": 72
+    },
+    {
+     "type": "Sports hall",
+     "name": "Kastrup Gymnastikhal",
+     "m": 448
+    },
+    {
+     "type": "Tennis/padel",
+     "name": "Amager Tennis og Badmintonhal",
+     "m": 459
+    }
+   ],
+   "district_ids": [
+    111
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
+   "name": "Skottegårdsskolen",
+   "lat": 55.6372872,
+   "lon": 12.6374201,
+   "public": true,
+   "website": null,
+   "osm": "way/4233023",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Sports grounds",
+     "name": "Kastrup Idrætsanlæg Ved Diget",
+     "m": 495
+    }
+   ],
+   "district_ids": [
+    112
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
    "name": "Marie Kruses Skole",
    "lat": 55.8146596,
    "lon": 12.387524,
@@ -504,6 +1591,22 @@
    "facilities": []
   },
   {
+   "name": "Kirsebærhavens Skole",
+   "lat": 55.6484955,
+   "lon": 12.5031461,
+   "public": true,
+   "website": null,
+   "osm": "way/24532376",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    177
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
    "name": "Nørre Fælled Skole",
    "lat": 55.7049926,
    "lon": 12.5586779,
@@ -512,7 +1615,70 @@
    "osm": "way/24844957",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    159
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Risbjergskolen",
+   "lat": 55.641001,
+   "lon": 12.4881466,
+   "public": true,
+   "website": "http://www.risbjergskolen.skoleintra.dk/",
+   "osm": "way/25342560",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    58,
+    63,
+    73,
+    76,
+    85
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Skolen på Duevej",
+   "lat": 55.6909262,
+   "lon": 12.5280227,
+   "public": true,
+   "website": null,
+   "osm": "way/25609915",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    153
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
+   "name": "Lindevangskolen",
+   "lat": 55.6804525,
+   "lon": 12.5086553,
+   "public": true,
+   "website": "https://frb-li.aula.dk/",
+   "osm": "way/25609932",
+   "tags": {},
+   "web": {
+    "url": "https://frb-li.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    148
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
   },
   {
    "name": "Ingrid Jespersens Gymnasieskole",
@@ -521,6 +1687,42 @@
    "public": true,
    "website": null,
    "osm": "way/25676638",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    144
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Dansborgskolen",
+   "lat": 55.6304158,
+   "lon": 12.4836604,
+   "public": true,
+   "website": null,
+   "osm": "way/25878112",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    57,
+    64,
+    72,
+    75,
+    84
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Strandparkskolen",
+   "lat": 55.6450502,
+   "lon": 12.5303993,
+   "public": true,
+   "website": null,
+   "osm": "way/25916613",
    "tags": {},
    "web": {},
    "facilities": []
@@ -536,9 +1738,102 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    19
+    39
    ],
    "municipality": "Gladsaxe",
+   "photos": []
+  },
+  {
+   "name": "Stengårdsskolen",
+   "lat": 55.7735762,
+   "lon": 12.1694108,
+   "public": true,
+   "website": null,
+   "osm": "way/26138408",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    0,
+    27
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Tinderhøj Skole",
+   "lat": 55.6949737,
+   "lon": 12.4502194,
+   "public": true,
+   "website": null,
+   "osm": "way/26165254",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Ellebjerg Skole",
+   "lat": 55.6506546,
+   "lon": 12.5318713,
+   "public": true,
+   "website": null,
+   "osm": "way/26165427",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    175
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Esajasskolen",
+   "lat": 55.6505198,
+   "lon": 12.4797514,
+   "public": true,
+   "website": null,
+   "osm": "way/26167903",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Brøndby Strand Skole",
+   "lat": 55.6202734,
+   "lon": 12.4086429,
+   "public": true,
+   "website": "https://brondbystrandskole.skoleporten.dk/sp",
+   "osm": "way/26169680",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    180
+   ],
+   "municipality": "Brøndby",
+   "photos": []
+  },
+  {
+   "name": "Mølleholmskolen",
+   "lat": 55.6427007,
+   "lon": 12.3201753,
+   "public": true,
+   "website": "https://moelleholmskolen.htk.dk",
+   "osm": "way/26171126",
+   "tags": {},
+   "web": {
+    "url": "https://moelleholmskolen.htk.dk/",
+    "image": "https://cdn.moliri.dk/image/moliri-public/hojetaastrupkommune/thumbnail?filename=moelleholmskolen-forsidebillede.jpg&folderPath=Billeder+Skoler%2fM%c3%b8lleholmskolen&width=1200&amp;height=630&amp;ResizeMode=0&amp;ConvertToWebP=false",
+    "description": "Velkommen til M&#xF8;lleholmskolen",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    216
+   ],
+   "municipality": "Høje-Taastrup",
    "photos": []
   },
   {
@@ -550,7 +1845,66 @@
    "osm": "way/26230513",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    43
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Skolen på La Cours Vej",
+   "lat": 55.6850061,
+   "lon": 12.5183985,
+   "public": true,
+   "website": null,
+   "osm": "way/26230781",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Tennis/padel",
+     "name": "Frederiksberg padelbaner",
+     "m": 356
+    }
+   ],
+   "district_ids": [
+    152
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
+   "name": "Holmeagerskolen",
+   "lat": 55.5806814,
+   "lon": 12.2990334,
+   "public": true,
+   "website": null,
+   "osm": "way/26233508",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    214
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "Krogårdskolen",
+   "lat": 55.5927474,
+   "lon": 12.3221111,
+   "public": true,
+   "website": null,
+   "osm": "way/26236912",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    215
+   ],
+   "municipality": "Greve",
+   "photos": []
   },
   {
    "name": "Vadgård Skole",
@@ -563,9 +1917,25 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    27
+    130
    ],
    "municipality": "Gladsaxe",
+   "photos": []
+  },
+  {
+   "name": "Mosedeskolen",
+   "lat": 55.5784862,
+   "lon": 12.2773051,
+   "public": true,
+   "website": null,
+   "osm": "way/26238707",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    207
+   ],
+   "municipality": "Greve",
    "photos": []
   },
   {
@@ -583,7 +1953,12 @@
     "sfo": true,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    15
+   ],
+   "municipality": "Ballerup",
+   "photos": []
   },
   {
    "name": "Technical Education Copenhagen",
@@ -602,7 +1977,12 @@
      "Science & tech"
     ]
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
   },
   {
    "name": "Stengård Skole",
@@ -615,31 +1995,21 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    26
+    129
    ],
    "municipality": "Gladsaxe",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Steng%C3%A5rden_Station_05.jpg/960px-Steng%C3%A5rden_Station_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_05.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Steng%C3%A5rden_Station_04.jpg/960px-Steng%C3%A5rden_Station_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_04.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Steng%C3%A5rden_Station_06.jpg/960px-Steng%C3%A5rden_Station_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_06.jpg",
-     "credit": "Leif Jørgensen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Steng%C3%A5rden_Station_08.jpg/960px-Steng%C3%A5rden_Station_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_08.jpg",
-     "credit": "Leif Jørgensen"
-    }
-   ]
+   "photos": []
+  },
+  {
+   "name": "Brøndby Strand Skole",
+   "lat": 55.6264154,
+   "lon": 12.3995066,
+   "public": true,
+   "website": null,
+   "osm": "way/26363834",
+   "tags": {},
+   "web": {},
+   "facilities": []
   },
   {
    "name": "Frederiksborg Byskole",
@@ -650,7 +2020,13 @@
    "osm": "way/26374333",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    8,
+    8
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Kvikmarkens Privatskole",
@@ -659,6 +2035,27 @@
    "public": false,
    "website": null,
    "osm": "way/26375163",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Nørregård",
+   "lat": 55.6640419,
+   "lon": 12.4290385,
+   "public": true,
+   "website": null,
+   "osm": "way/26392570",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Albertslund lille skole",
+   "lat": 55.6880859,
+   "lon": 12.3714867,
+   "public": false,
+   "website": null,
+   "osm": "way/26406349",
    "tags": {},
    "facilities": []
   },
@@ -703,18 +2100,196 @@
    "osm": "way/26417552",
    "tags": {},
    "web": {},
+   "facilities": [],
+   "district_ids": [
+    185
+   ],
+   "municipality": "Herlev",
+   "photos": []
+  },
+  {
+   "name": "Nørrebro Park Skole",
+   "lat": 55.6901186,
+   "lon": 12.5451007,
+   "public": true,
+   "website": null,
+   "osm": "way/26440211",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    157
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Nyager Skole",
+   "lat": 55.688801,
+   "lon": 12.4473901,
+   "public": true,
+   "website": "https://rk-nyagerskole.aula.dk",
+   "osm": "way/26464193",
+   "tags": {},
+   "web": {
+    "url": "https://rk-nyagerskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
    "facilities": []
   },
   {
+   "name": "Sønderkærskolen",
+   "lat": 55.6489918,
+   "lon": 12.4765295,
+   "public": true,
+   "website": null,
+   "osm": "way/26490068",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Egholmskolen",
+   "lat": 55.6215783,
+   "lon": 12.3886775,
+   "public": true,
+   "website": "https://egholmskolen.skoleporten.dk/",
+   "osm": "way/26518223",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    182
+   ],
+   "municipality": "Vallensbæk",
+   "photos": []
+  },
+  {
    "name": "Hillerød Vest Skolen Afdeling Ålholm",
-   "lat": 55.9399107,
+   "lat": 55.9399152,
    "lon": 12.2652787,
    "public": true,
    "website": null,
    "osm": "way/26528191",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    2
+   ],
+   "municipality": "Hillerød",
+   "photos": []
+  },
+  {
+   "name": "Gildbroskolen",
+   "lat": 55.6187822,
+   "lon": 12.3625555,
+   "public": true,
+   "website": null,
+   "osm": "way/26556209",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    225
+   ],
+   "municipality": "Ishøj",
+   "photos": []
+  },
+  {
+   "name": "Dragør Skole Nord",
+   "lat": 55.5985784,
+   "lon": 12.6597596,
+   "public": true,
+   "website": null,
+   "osm": "way/26560695",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    116
+   ],
+   "municipality": "Dragør",
+   "photos": []
+  },
+  {
+   "name": "Store Magleby Skole",
+   "lat": 55.5953059,
+   "lon": 12.6376172,
+   "public": true,
+   "website": null,
+   "osm": "way/26560770",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    117
+   ],
+   "municipality": "Dragør",
+   "photos": []
+  },
+  {
+   "name": "Dragør Skole",
+   "lat": 55.5934455,
+   "lon": 12.6695465,
+   "public": true,
+   "website": null,
+   "osm": "way/26560981",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    115,
+    116
+   ],
+   "municipality": "Dragør",
+   "photos": []
+  },
+  {
+   "name": "Løjtegårdsskolen",
+   "lat": 55.6236915,
+   "lon": 12.6198194,
+   "public": true,
+   "website": null,
+   "osm": "way/26565245",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Sports hall",
+     "name": "Amager- og Travbanehallen",
+     "m": 247
+    },
+    {
+     "type": "Sports grounds",
+     "name": "Streetbasket banen ved Travbaneparken",
+     "m": 418
+    }
+   ],
+   "district_ids": [
+    109
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
+   "name": "Nordregårdsskolen",
+   "lat": 55.6375257,
+   "lon": 12.6012234,
+   "public": true,
+   "website": null,
+   "osm": "way/26581850",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    113
+   ],
+   "municipality": "Tårnby",
+   "photos": []
   },
   {
    "name": "Skovlunde Skole",
@@ -725,7 +2300,28 @@
    "osm": "way/26582022",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    178
+   ],
+   "municipality": "Ballerup",
+   "photos": []
+  },
+  {
+   "name": "Herstedøsterskole",
+   "lat": 55.6757664,
+   "lon": 12.364228,
+   "public": true,
+   "website": null,
+   "osm": "way/26588028",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    229
+   ],
+   "municipality": "Albertslund",
+   "photos": []
   },
   {
    "name": "Hillerødsholmskolen",
@@ -736,7 +2332,29 @@
    "osm": "way/26715971",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    11,
+    11
+   ],
+   "municipality": "Hillerød",
+   "photos": []
+  },
+  {
+   "name": "Brøndbyøster Skole",
+   "lat": 55.6615666,
+   "lon": 12.4474275,
+   "public": true,
+   "website": null,
+   "osm": "way/26807718",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    181
+   ],
+   "municipality": "Brøndby",
+   "photos": []
   },
   {
    "name": "Grundtvigs Højskole",
@@ -760,9 +2378,26 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    7
+    25
    ],
    "municipality": "Allerød",
+   "photos": []
+  },
+  {
+   "name": "Vibeholmskolen",
+   "lat": 55.614933,
+   "lon": 12.3354938,
+   "public": true,
+   "website": null,
+   "osm": "way/27183583",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    221,
+    224
+   ],
+   "municipality": "Ishøj",
    "photos": []
   },
   {
@@ -774,7 +2409,119 @@
    "osm": "way/27993001",
    "tags": {},
    "web": {},
+   "facilities": [],
+   "district_ids": [
+    29
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Gasværksvejens Skole",
+   "lat": 55.6699925,
+   "lon": 12.5571507,
+   "public": true,
+   "website": "https://gas.aula.dk",
+   "osm": "way/28012999",
+   "tags": {},
+   "web": {
+    "url": "https://www.aula.dk/portal/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
    "facilities": []
+  },
+  {
+   "name": "Heerup Skole",
+   "lat": 55.692083,
+   "lon": 12.5094728,
+   "public": true,
+   "website": "https://heerupskole.aula.dk/",
+   "osm": "way/28013497",
+   "tags": {},
+   "web": {
+    "url": "https://heerupskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Outdoor"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Rødkilde Skole",
+   "lat": 55.6971894,
+   "lon": 12.5081301,
+   "public": true,
+   "website": "http://www.roed.kk.dk/",
+   "osm": "way/28013682",
+   "tags": {},
+   "web": {
+    "url": "https://www.kk.dk:443/",
+    "image": "https://www.kk.dk/sites/default/files/kk_open_graph_image/kk-logo_blue.jpg",
+    "description": "Her kan du finde information om borgerservice, pasning og skole, jobsøgning og ledighed, byggeri og bolig, parkering, sundhed og sygdom og meget mere...",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    162
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Fløng Skole",
+   "lat": 55.6623237,
+   "lon": 12.1790319,
+   "public": true,
+   "website": null,
+   "osm": "way/28593257",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    201
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Hedehusene Skole",
+   "lat": 55.6513875,
+   "lon": 12.2072883,
+   "public": true,
+   "website": null,
+   "osm": "way/28640689",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Arenaskolen",
+   "lat": 55.594606,
+   "lon": 12.3322494,
+   "public": true,
+   "website": "https://arenaskolen.aula.dk/",
+   "osm": "way/28669851",
+   "tags": {},
+   "web": {
+    "url": "https://arenaskolen.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    222
+   ],
+   "municipality": "Greve",
+   "photos": []
   },
   {
    "name": "Vedbæk Skole",
@@ -803,16 +2550,10 @@
     }
    ],
    "district_ids": [
-    39
+    99
    ],
    "municipality": "Rudersdal",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg/960px-DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg",
-     "credit": "Kurt Rasmussen"
-    }
-   ]
+   "photos": []
   },
   {
    "name": "Bakkegårdsskolen",
@@ -823,7 +2564,28 @@
    "osm": "way/30412694",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
+  },
+  {
+   "name": "Karinedals Skole",
+   "lat": 55.690712,
+   "lon": 12.4972896,
+   "public": true,
+   "website": null,
+   "osm": "way/30412837",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    42
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Engelsborgskolen",
@@ -847,31 +2609,47 @@
     }
    ],
    "district_ids": [
-    35
+    95
    ],
    "municipality": "Lyngby-Taarbæk",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Movia_bus_line_400_at_Engelsborgvej.jpg/960px-Movia_bus_line_400_at_Engelsborgvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_400_at_Engelsborgvej.jpg",
-     "credit": "Christian Giersing"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Engelsborgskolen_01.jpg/960px-Engelsborgskolen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_01.jpg",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Engelsborgskolen_05.jpg/960px-Engelsborgskolen_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_05.jpg",
-     "credit": "Ramblersen"
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Engelsborgskolen_02.jpg/960px-Engelsborgskolen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_02.jpg",
-     "credit": "Ramblersen"
-    }
-   ]
+   "photos": []
+  },
+  {
+   "name": "Sengeløse Skole",
+   "lat": 55.6816371,
+   "lon": 12.2474935,
+   "public": true,
+   "website": null,
+   "osm": "way/34156858",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    211
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Tre Falke Skolen",
+   "lat": 55.6800316,
+   "lon": 12.4978547,
+   "public": true,
+   "website": "https://trefalkeskolen.aula.dk",
+   "osm": "way/34582092",
+   "tags": {
+    "isced:level": "2"
+   },
+   "web": {
+    "url": "https://trefalkeskolen.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Sports"
+    ]
+   },
+   "facilities": []
   },
   {
    "name": "Rude Skov Skole",
@@ -900,21 +2678,15 @@
     }
    ],
    "district_ids": [
-    14
+    34
    ],
    "municipality": "Rudersdal",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/H%C3%B8sterk%C3%B8b_Skole.JPG/960px-H%C3%B8sterk%C3%B8b_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:H%C3%B8sterk%C3%B8b_Skole.JPG",
-     "credit": "Niels Orbesen"
-    }
-   ]
+   "photos": []
   },
   {
    "name": "Skovbrynet Skole",
-   "lat": 55.7589055,
-   "lon": 12.4324948,
+   "lat": 55.7589137,
+   "lon": 12.4325001,
    "public": true,
    "website": null,
    "osm": "way/40701693",
@@ -922,16 +2694,10 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    23
+    126
    ],
    "municipality": "Gladsaxe",
-   "photos": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Skovbrynet_skole.jpg/960px-Skovbrynet_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
-     "credit": "Kjeld Johansen"
-    }
-   ]
+   "photos": []
   },
   {
    "name": "Engskolen",
@@ -942,7 +2708,12 @@
    "osm": "way/43544952",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    184
+   ],
+   "municipality": "Herlev",
+   "photos": []
   },
   {
    "name": "Kildegårdskolen",
@@ -953,7 +2724,13 @@
    "osm": "way/43544993",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    30,
+    133
+   ],
+   "municipality": "Herlev",
+   "photos": []
   },
   {
    "name": "Ravnholm Skole",
@@ -972,7 +2749,7 @@
     }
    ],
    "district_ids": [
-    16
+    36
    ],
    "municipality": "Rudersdal",
    "photos": []
@@ -994,6 +2771,54 @@
      "Science & tech"
     ]
    },
+   "facilities": [],
+   "district_ids": [
+    102
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Ørestad Skole",
+   "lat": 55.6311668,
+   "lon": 12.5815695,
+   "public": true,
+   "website": null,
+   "osm": "way/59641555",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    169
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Sundbyøster Skole",
+   "lat": 55.6516755,
+   "lon": 12.6141681,
+   "public": true,
+   "website": null,
+   "osm": "way/65084805",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    119,
+    123
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Amager Lille Skole",
+   "lat": 55.6514468,
+   "lon": 12.6172055,
+   "public": false,
+   "website": null,
+   "osm": "way/65259478",
+   "tags": {},
    "facilities": []
   },
   {
@@ -1007,7 +2832,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    22
+    7
    ],
    "municipality": "Allerød",
    "photos": []
@@ -1023,7 +2848,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    6
+    24
    ],
    "municipality": "Allerød",
    "photos": []
@@ -1057,6 +2882,49 @@
    "facilities": []
   },
   {
+   "name": "Reerslev Skole",
+   "lat": 55.6198622,
+   "lon": 12.1863023,
+   "public": true,
+   "website": null,
+   "osm": "way/68678007",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    204
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Skelgårdsskolen",
+   "lat": 55.6052353,
+   "lon": 12.587381,
+   "public": true,
+   "website": null,
+   "osm": "way/85334399",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Sports grounds",
+     "name": "Vestamager Idrætsanlæg",
+     "m": 284
+    },
+    {
+     "type": "Swimming pool",
+     "name": "Vestamager Svømmehal",
+     "m": 335
+    }
+   ],
+   "district_ids": [
+    114
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
    "name": "UCC",
    "lat": 55.9304268,
    "lon": 12.3137697,
@@ -1076,6 +2944,108 @@
    "facilities": []
   },
   {
+   "name": "Kofoeds Skole",
+   "lat": 55.6668259,
+   "lon": 12.6177413,
+   "public": true,
+   "website": null,
+   "osm": "way/88260138",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    124
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Hanssted Skole",
+   "lat": 55.6661782,
+   "lon": 12.4862722,
+   "public": true,
+   "website": null,
+   "osm": "way/89068311",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    49
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Ålholm Skole",
+   "lat": 55.6700043,
+   "lon": 12.4947304,
+   "public": true,
+   "website": null,
+   "osm": "way/89147099",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    48
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Søndermarkskolen",
+   "lat": 55.6743238,
+   "lon": 12.5029906,
+   "public": true,
+   "website": null,
+   "osm": "way/89843921",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    147
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
+   "name": "Lykkebo Skole",
+   "lat": 55.6598607,
+   "lon": 12.4847372,
+   "public": true,
+   "website": null,
+   "osm": "way/91604280",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    52
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Damhusengens Skole",
+   "lat": 55.6863054,
+   "lon": 12.4807777,
+   "public": true,
+   "website": "https://damhusengensskole.aula.dk/",
+   "osm": "way/95689734",
+   "tags": {},
+   "web": {
+    "url": "https://damhusengensskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    46
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
    "name": "Lindehøjskole",
    "lat": 55.7322938,
    "lon": 12.4252616,
@@ -1084,7 +3054,46 @@
    "osm": "way/101892389",
    "tags": {},
    "web": {},
+   "facilities": [],
+   "district_ids": [
+    183
+   ],
+   "municipality": "Herlev",
+   "photos": []
+  },
+  {
+   "name": "Vanløse Privatskole",
+   "lat": 55.6821994,
+   "lon": 12.4878083,
+   "public": false,
+   "website": null,
+   "osm": "way/105709297",
+   "tags": {},
    "facilities": []
+  },
+  {
+   "name": "Kontiki - Børnenes Skole",
+   "lat": 55.9520629,
+   "lon": 12.3082228,
+   "public": true,
+   "website": "https://kontiki-skolen.dk/",
+   "osm": "way/110160432",
+   "tags": {},
+   "web": {
+    "url": "https://kontiki-skolen.dk/",
+    "image": "https://kontiki-skolen.dk/wp-content/uploads/2026/02/Website000001.jpg",
+    "description": "Børnenes friskole i Hillerød. Kontakt Kontiki - Børnenes Skole Kontiki er en et-sporet friskole i nordsjælland, belinggende i naturskønne omgivelser tæt på Hillerød by. Skolen har egen skolebus.",
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    13
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Grønnevang Skole Afdeling Østervang",
@@ -1095,7 +3104,14 @@
    "osm": "way/110422707",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    10,
+    14,
+    14
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Grønnevang Skole Afdeling Jespervej",
@@ -1106,7 +3122,12 @@
    "osm": "way/110432997",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    10
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Randersgades Skole",
@@ -1117,6 +3138,108 @@
    "osm": "way/114113779",
    "tags": {},
    "web": {},
+   "facilities": [],
+   "district_ids": [
+    143
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Billedskolen i Tvillingehallen",
+   "lat": 55.6682791,
+   "lon": 12.563378,
+   "public": true,
+   "website": "https://www.billedskolen.kk.dk/",
+   "osm": "way/115857538",
+   "tags": {},
+   "web": {
+    "url": "https://billedskolen.kk.dk/",
+    "image": null,
+    "description": "Københavns Kommunes billedskole for børn og unge.",
+    "sfo": false,
+    "highlights": [
+     "Arts"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Blågårds Skole",
+   "lat": 55.6878168,
+   "lon": 12.5504589,
+   "public": true,
+   "website": null,
+   "osm": "way/115912301",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    158
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Avedøre Skole",
+   "lat": 55.632031,
+   "lon": 12.4554713,
+   "public": true,
+   "website": null,
+   "osm": "way/120877588",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    54,
+    68,
+    82,
+    91
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Torstorp Skole",
+   "lat": 55.6383466,
+   "lon": 12.2734844,
+   "public": true,
+   "website": "https://torstorpskole.htk.dk",
+   "osm": "way/124069745",
+   "tags": {},
+   "web": {
+    "url": "https://torstorpskole.htk.dk/",
+    "image": "https://cdn.moliri.dk/image/moliri-public/hojetaastrupkommune/thumbnail?filename=Klubben-i-Centrum-09-2024.jpg&folderPath=Billeder+HTK.dk%2fA+-+coverbilleder%2fSkoler&width=1200&amp;height=630&amp;ResizeMode=0&amp;ConvertToWebP=false",
+    "description": "Torstorp Skole",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    210
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Charlotteskolen",
+   "lat": 55.6474621,
+   "lon": 12.2164257,
+   "public": true,
+   "website": null,
+   "osm": "way/124069746",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Sankt Pauls Skole",
+   "lat": 55.6481823,
+   "lon": 12.2559644,
+   "public": false,
+   "website": null,
+   "osm": "way/125566714",
+   "tags": {},
    "facilities": []
   },
   {
@@ -1128,7 +3251,34 @@
    "osm": "way/127448219",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    16
+   ],
+   "municipality": "Ballerup",
+   "photos": []
+  },
+  {
+   "name": "Øster Farimagsgade Skole",
+   "lat": 55.6929231,
+   "lon": 12.5778924,
+   "public": true,
+   "website": "http://www.oef.kk.dk/",
+   "osm": "way/127661213",
+   "tags": {},
+   "web": {
+    "url": "https://www.kk.dk:443/",
+    "image": "https://www.kk.dk/sites/default/files/kk_open_graph_image/kk-logo_blue.jpg",
+    "description": "Her kan du finde information om borgerservice, pasning og skole, jobsøgning og ledighed, byggeri og bolig, parkering, sundhed og sygdom og meget mere...",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    139
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Heibergskolen",
@@ -1137,6 +3287,65 @@
    "public": true,
    "website": null,
    "osm": "way/128224007",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    145
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Brøndbyvester Skole, Krogagervej",
+   "lat": 55.6497258,
+   "lon": 12.4015651,
+   "public": true,
+   "website": null,
+   "osm": "way/131910202",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "St. Petri Skole",
+   "lat": 55.6797251,
+   "lon": 12.5694815,
+   "public": true,
+   "website": "https://www.sanktpetriskole.dk/",
+   "osm": "way/133137606",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "DIA Privatskole",
+   "lat": 55.6903091,
+   "lon": 12.5617268,
+   "public": false,
+   "website": "https://www.dia-privatskole.dk/",
+   "osm": "way/135253730",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Lycée Français Prins Henrik",
+   "lat": 55.6740715,
+   "lon": 12.5482498,
+   "public": true,
+   "website": null,
+   "osm": "way/138577728",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Frejaskolen",
+   "lat": 55.6650648,
+   "lon": 12.5155491,
+   "public": true,
+   "website": null,
+   "osm": "way/143895144",
    "tags": {},
    "web": {},
    "facilities": []
@@ -1153,6 +3362,45 @@
    "facilities": []
   },
   {
+   "name": "Valhøj Skole",
+   "lat": 55.6769054,
+   "lon": 12.4505112,
+   "public": true,
+   "website": null,
+   "osm": "way/147990988",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Frederiksgård Skole",
+   "lat": 55.6965009,
+   "lon": 12.5390766,
+   "public": true,
+   "website": null,
+   "osm": "way/148312492",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skolen på Grundtvigsvej",
+   "lat": 55.6781927,
+   "lon": 12.5392295,
+   "public": true,
+   "website": null,
+   "osm": "way/149543544",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    150,
+    155
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
    "name": "Brønshøj Skole",
    "lat": 55.7038471,
    "lon": 12.4954989,
@@ -1161,7 +3409,12 @@
    "osm": "way/149874911",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    47
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Grantofteskolen",
@@ -1172,7 +3425,12 @@
    "osm": "way/151282888",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
   },
   {
    "name": "Gladsaxe Skole",
@@ -1185,7 +3443,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    24
+    127
    ],
    "municipality": "Gladsaxe",
    "photos": []
@@ -1212,7 +3470,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    20
+    40
    ],
    "municipality": "Gladsaxe",
    "photos": []
@@ -1237,7 +3495,12 @@
    "osm": "way/163994949",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    133
+   ],
+   "municipality": "Herlev",
+   "photos": []
   },
   {
    "name": "Den Lille Skole",
@@ -1257,6 +3520,17 @@
    "website": "https://gladsaxeprivatskole.skoleporten.dk/sp",
    "osm": "way/165771793",
    "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "UCN 10. klasseskolen",
+   "lat": 55.6690177,
+   "lon": 12.4424221,
+   "public": true,
+   "website": null,
+   "osm": "way/166816186",
+   "tags": {},
+   "web": {},
    "facilities": []
   },
   {
@@ -1280,6 +3554,100 @@
    "facilities": []
   },
   {
+   "name": "Gungehusskolen",
+   "lat": 55.64308,
+   "lon": 12.4682194,
+   "public": true,
+   "website": null,
+   "osm": "way/182197041",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    59,
+    62,
+    71,
+    78,
+    87
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Slangerup Skole afdeling Byvang",
+   "lat": 55.848264,
+   "lon": 12.1648787,
+   "public": true,
+   "website": null,
+   "osm": "way/183820191",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Swimming pool",
+     "name": "Slangerup Svømmehal",
+     "m": 282
+    }
+   ]
+  },
+  {
+   "name": "Slangerup Skole afdeling Lindegård",
+   "lat": 55.8375844,
+   "lon": 12.1747372,
+   "public": true,
+   "website": null,
+   "osm": "way/201026551",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Vallensbæk Skole",
+   "lat": 55.6324279,
+   "lon": 12.3704471,
+   "public": true,
+   "website": null,
+   "osm": "way/208529895",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Swimming pool",
+     "name": "Vallensbæk Svømmehal",
+     "m": 365
+    }
+   ],
+   "district_ids": [
+    186
+   ],
+   "municipality": "Vallensbæk",
+   "photos": []
+  },
+  {
+   "name": "Strandskolen",
+   "lat": 55.5631214,
+   "lon": 12.2514118,
+   "public": true,
+   "website": "https://strandskolen-greve.aula.dk/",
+   "osm": "way/214003611",
+   "tags": {},
+   "web": {
+    "url": "https://strandskolen-greve.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": [
+     "Music"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    206
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
    "name": "Rygaards Skole",
    "lat": 55.7302076,
    "lon": 12.556848,
@@ -1298,7 +3666,12 @@
    "osm": "way/216658258",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Geelsgårdskolen",
@@ -1307,6 +3680,33 @@
    "public": true,
    "website": null,
    "osm": "way/219698273",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Tove Ditlevsens Skole",
+   "lat": 55.6662692,
+   "lon": 12.5451222,
+   "public": true,
+   "website": null,
+   "osm": "way/221226636",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    172
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Tove Ditlevsens Skole",
+   "lat": 55.6693648,
+   "lon": 12.5465682,
+   "public": true,
+   "website": null,
+   "osm": "way/221226637",
    "tags": {},
    "web": {},
    "facilities": []
@@ -1328,7 +3728,7 @@
    },
    "facilities": [],
    "district_ids": [
-    41
+    101
    ],
    "municipality": "Hørsholm",
    "photos": []
@@ -1344,7 +3744,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    5
+    22
    ],
    "municipality": "Furesø",
    "photos": []
@@ -1370,7 +3770,45 @@
      "name": "Gør-Det-Selv naturformidling for børnefamilier    ",
      "m": 316
     }
-   ]
+   ],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
+  },
+  {
+   "name": "Holmebo",
+   "lat": 55.581441,
+   "lon": 12.2879016,
+   "public": true,
+   "website": null,
+   "osm": "way/230003759",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skolen i Sydhavnen",
+   "lat": 55.6507055,
+   "lon": 12.5533447,
+   "public": true,
+   "website": "http://www.sis.kk.dk/",
+   "osm": "way/236636108",
+   "tags": {},
+   "web": {
+    "url": "https://www.kk.dk:443/",
+    "image": "https://www.kk.dk/sites/default/files/kk_open_graph_image/kk-logo_blue.jpg",
+    "description": "Her kan du finde information om borgerservice, pasning og skole, jobsøgning og ledighed, byggeri og bolig, parkering, sundhed og sygdom og meget mere...",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    168
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Skovgårdsskolen",
@@ -1387,6 +3825,21 @@
     "sfo": true,
     "highlights": []
    },
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
+  },
+  {
+   "name": "Frederiksberg Privatskole",
+   "lat": 55.6763831,
+   "lon": 12.4588142,
+   "public": false,
+   "website": "https://frb-privatskole.dk/",
+   "osm": "way/253495496",
+   "tags": {},
    "facilities": []
   },
   {
@@ -1407,6 +3860,65 @@
    ]
   },
   {
+   "name": "Stenløse Fritids & Ungdomsklub",
+   "lat": 55.7617612,
+   "lon": 12.2007832,
+   "public": true,
+   "website": null,
+   "osm": "way/277128907",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    0
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Frejaskolen",
+   "lat": 55.665191,
+   "lon": 12.5139227,
+   "public": true,
+   "website": null,
+   "osm": "way/279949395",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Valby Skole",
+   "lat": 55.6650402,
+   "lon": 12.5082687,
+   "public": true,
+   "website": null,
+   "osm": "way/279950335",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    173
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Vigerslev Allés Skole",
+   "lat": 55.6622694,
+   "lon": 12.5074951,
+   "public": true,
+   "website": null,
+   "osm": "way/279950764",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    51
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
    "name": "Hanebjerg Skole Afdeling Brødeskov",
    "lat": 55.8879918,
    "lon": 12.2878825,
@@ -1415,23 +3927,23 @@
    "osm": "way/281481792",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    12,
+    12
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
-   "name": "Søholmskolen, afdeling Bistrup",
+   "name": "Søholmskolen",
    "lat": 55.8283464,
    "lon": 12.4283573,
    "public": true,
-   "website": "https://soeholm-skolen.aula.dk/",
+   "website": "http://www.bistrupskolen.dk",
    "osm": "way/293910100",
    "tags": {},
-   "web": {
-    "url": "https://soeholm-skolen.aula.dk/",
-    "image": null,
-    "description": null,
-    "sfo": true,
-    "highlights": []
-   },
+   "web": {},
    "facilities": [
     {
      "type": "Sports grounds",
@@ -1448,7 +3960,56 @@
      "name": "Nordvangssøen, Bidstrup",
      "m": 242
     }
-   ]
+   ],
+   "district_ids": [
+    34
+   ],
+   "municipality": "Rudersdal",
+   "photos": []
+  },
+  {
+   "name": "Sortedamskolens skolegård",
+   "lat": 55.6975248,
+   "lon": 12.5775023,
+   "public": true,
+   "website": null,
+   "osm": "way/295786251",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    136,
+    144
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Sortedamskolen indskolingshuset",
+   "lat": 55.6970523,
+   "lon": 12.573948,
+   "public": true,
+   "website": null,
+   "osm": "way/295786254",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Kirkebjerg Skole",
+   "lat": 55.6956262,
+   "lon": 12.4834006,
+   "public": true,
+   "website": "http://www.kirkebjergskole.kk.dk/",
+   "osm": "way/295787268",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    45
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Vidar Skolen",
@@ -1469,7 +4030,12 @@
    "osm": "way/309872328",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    29
+   ],
+   "municipality": "Egedal",
+   "photos": []
   },
   {
    "name": "Lindegårdsskolen",
@@ -1495,10 +4061,58 @@
     }
    ],
    "district_ids": [
-    34
+    94
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
+  },
+  {
+   "name": "Karlslunde Skole",
+   "lat": 55.5710871,
+   "lon": 12.2288451,
+   "public": true,
+   "website": "https://karlslundeskole.aula.dk/",
+   "osm": "way/320100494",
+   "tags": {},
+   "web": {
+    "url": "https://karlslundeskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    205
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "Damagerskolen",
+   "lat": 55.5886258,
+   "lon": 12.2772254,
+   "public": true,
+   "website": "https://damagerskolen.skoleporten.dk/sp",
+   "osm": "way/320373056",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    213
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "AHI International School",
+   "lat": 55.6877058,
+   "lon": 12.4871916,
+   "public": false,
+   "website": "https://www.ahis.dk/",
+   "osm": "way/320406609",
+   "tags": {},
+   "facilities": []
   },
   {
    "name": "Solvangskolen",
@@ -1511,9 +4125,36 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    9
+    32
    ],
    "municipality": "Furesø",
+   "photos": []
+  },
+  {
+   "name": "Skovvangskolen",
+   "lat": 55.6837417,
+   "lon": 12.4140666,
+   "public": true,
+   "website": "http://glostrupskole.dk/skovvang-skole/",
+   "osm": "way/323742992",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Football pitch",
+     "name": "Glostrup Skole, afd. Skovvang",
+     "m": 79
+    },
+    {
+     "type": "Sports hall",
+     "name": "Hvissingehallen",
+     "m": 81
+    }
+   ],
+   "district_ids": [
+    190
+   ],
+   "municipality": "Glostrup",
    "photos": []
   },
   {
@@ -1527,10 +4168,21 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    25
+    128
    ],
    "municipality": "Gladsaxe",
    "photos": []
+  },
+  {
+   "name": "Maglehøjskolen",
+   "lat": 55.8009015,
+   "lon": 12.1515171,
+   "public": true,
+   "website": null,
+   "osm": "way/324840307",
+   "tags": {},
+   "web": {},
+   "facilities": []
   },
   {
    "name": "Lyngholmskolen",
@@ -1543,7 +4195,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    0
+    17
    ],
    "municipality": "Furesø",
    "photos": []
@@ -1559,7 +4211,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    8
+    31
    ],
    "municipality": "Furesø",
    "photos": []
@@ -1573,7 +4225,82 @@
    "osm": "way/325752603",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    220
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Slagslunde Skole",
+   "lat": 55.7985744,
+   "lon": 12.2167719,
+   "public": true,
+   "website": null,
+   "osm": "way/326001221",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    29
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Hedelyskolen",
+   "lat": 55.5914128,
+   "lon": 12.2885265,
+   "public": true,
+   "website": "https://hedelyskolen.skoleporten.dk/sp",
+   "osm": "way/326910940",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    208
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "Ishøj Skole",
+   "lat": 55.6256933,
+   "lon": 12.2961108,
+   "public": true,
+   "website": "https://ishojskole.aula.dk/",
+   "osm": "way/327141914",
+   "tags": {},
+   "web": {
+    "url": "https://www.aula.dk/portal/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    221
+   ],
+   "municipality": "Ishøj",
+   "photos": []
+  },
+  {
+   "name": "Kornmarkskolen Afdeling Lille Lyngby",
+   "lat": 55.9360459,
+   "lon": 12.1530702,
+   "public": true,
+   "website": "https://kornmarkskolen.skoleporten.dk/",
+   "osm": "way/327281456",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    4
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Bagsværd Friskole",
@@ -1586,6 +4313,22 @@
    "facilities": []
   },
   {
+   "name": "Strandgårdskolen",
+   "lat": 55.6075831,
+   "lon": 12.3443632,
+   "public": true,
+   "website": null,
+   "osm": "way/330279682",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    223
+   ],
+   "municipality": "Ishøj",
+   "photos": []
+  },
+  {
    "name": "Hareskov Skole",
    "lat": 55.7649039,
    "lon": 12.4029694,
@@ -1596,7 +4339,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    4
+    21
    ],
    "municipality": "Furesø",
    "photos": []
@@ -1623,9 +4366,55 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    2
+    19
    ],
    "municipality": "Furesø",
+   "photos": []
+  },
+  {
+   "name": "Amager Privatskole",
+   "lat": 55.6251424,
+   "lon": 12.5998407,
+   "public": false,
+   "website": null,
+   "osm": "way/346620590",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Engstrandskolen",
+   "lat": 55.6262836,
+   "lon": 12.4801588,
+   "public": true,
+   "website": null,
+   "osm": "way/355058263",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    56,
+    70,
+    77,
+    86
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Lergravsparkens Skole",
+   "lat": 55.6618981,
+   "lon": 12.6154868,
+   "public": true,
+   "website": null,
+   "osm": "way/358559027",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    124,
+    125
+   ],
+   "municipality": "København",
    "photos": []
   },
   {
@@ -1637,7 +4426,48 @@
    "osm": "way/361447525",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92,
+    106
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Præstemoseskolen",
+   "lat": 55.6546401,
+   "lon": 12.4660837,
+   "public": true,
+   "website": null,
+   "osm": "way/367167705",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    53,
+    66,
+    79,
+    88
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Skolen Ved Sundet",
+   "lat": 55.6527076,
+   "lon": 12.6275192,
+   "public": true,
+   "website": null,
+   "osm": "way/368456556",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    121
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Bellahøj Skole",
@@ -1648,7 +4478,28 @@
    "osm": "way/370288675",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    161
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Fredensborg Skole",
+   "lat": 55.9645712,
+   "lon": 12.4196966,
+   "public": true,
+   "website": null,
+   "osm": "way/372437283",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    198
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
   },
   {
    "name": "Lynge Skole",
@@ -1661,9 +4512,25 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    3
+    20
    ],
    "municipality": "Allerød",
+   "photos": []
+  },
+  {
+   "name": "Kornmarkskolen",
+   "lat": 55.9087047,
+   "lon": 12.1539892,
+   "public": true,
+   "website": null,
+   "osm": "way/372880049",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    5
+   ],
+   "municipality": "Hillerød",
    "photos": []
   },
   {
@@ -1703,7 +4570,7 @@
     }
    ],
    "district_ids": [
-    28
+    131
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
@@ -1717,7 +4584,12 @@
    "osm": "way/375679108",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    103
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Virum Skole",
@@ -1736,10 +4608,76 @@
     }
    ],
    "district_ids": [
-    30
+    134
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
+  },
+  {
+   "name": "Humlebæk Skole",
+   "lat": 55.9566802,
+   "lon": 12.5324654,
+   "public": true,
+   "website": null,
+   "osm": "way/388620132",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    193
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
+  },
+  {
+   "name": "Damhusengens Skole",
+   "lat": 55.6853179,
+   "lon": 12.4807572,
+   "public": true,
+   "website": "https://damhusengensskole.aula.dk/",
+   "osm": "way/396531643",
+   "tags": {},
+   "web": {
+    "url": "https://damhusengensskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Hendriksholm Skole",
+   "lat": 55.6688211,
+   "lon": 12.45712,
+   "public": true,
+   "website": null,
+   "osm": "way/396663631",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Naturcenter Amager Strand",
+   "lat": 55.6631718,
+   "lon": 12.6378993,
+   "public": true,
+   "website": null,
+   "osm": "way/403752277",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Højdevangens Skole",
+   "lat": 55.6464795,
+   "lon": 12.6041139,
+   "public": true,
+   "website": null,
+   "osm": "way/412022465",
+   "tags": {},
+   "web": {},
+   "facilities": []
   },
   {
    "name": "Sofieskolen",
@@ -1779,6 +4717,17 @@
    ]
   },
   {
+   "name": "Kalvebod Fælled Skole",
+   "lat": 55.624036,
+   "lon": 12.5700361,
+   "public": true,
+   "website": null,
+   "osm": "way/418606353",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "International School of Hellerup",
    "lat": 55.7225498,
    "lon": 12.5605235,
@@ -1786,6 +4735,17 @@
    "website": "https://www.ish.dk/",
    "osm": "way/422184877",
    "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "SOSU H",
+   "lat": 55.6675084,
+   "lon": 12.5571202,
+   "public": true,
+   "website": null,
+   "osm": "way/424269803",
+   "tags": {},
+   "web": {},
    "facilities": []
   },
   {
@@ -1823,12 +4783,7 @@
      "name": "Birkerød Sø",
      "m": 408
     }
-   ],
-   "district_ids": [
-    14
-   ],
-   "municipality": "Rudersdal",
-   "photos": []
+   ]
   },
   {
    "name": "Kildevældsskolen",
@@ -1839,7 +4794,12 @@
    "osm": "way/427176903",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    104
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Skovlunde Skole, afdeling Lundebjerg",
@@ -1850,6 +4810,50 @@
    "osm": "way/435611565",
    "tags": {},
    "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Amager Fælled Skole",
+   "lat": 55.6619308,
+   "lon": 12.5951623,
+   "public": true,
+   "website": null,
+   "osm": "way/436343087",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    118,
+    119,
+    124
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Gerbrandskolen",
+   "lat": 55.6476462,
+   "lon": 12.6167407,
+   "public": true,
+   "website": "https://gerbrandskolen.skoleporten.dk/sp",
+   "osm": "way/436604611",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    120
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Ådalens Privatskole",
+   "lat": 55.6114386,
+   "lon": 12.3694953,
+   "public": false,
+   "website": null,
+   "osm": "way/443784838",
+   "tags": {},
    "facilities": []
   },
   {
@@ -1872,6 +4876,33 @@
    "facilities": []
   },
   {
+   "name": "Herstedvester Skole",
+   "lat": 55.6693427,
+   "lon": 12.3417449,
+   "public": true,
+   "website": null,
+   "osm": "way/464479560",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    228
+   ],
+   "municipality": "Albertslund",
+   "photos": []
+  },
+  {
+   "name": "Arena Skole og Fritid",
+   "lat": 55.6249892,
+   "lon": 12.5756483,
+   "public": true,
+   "website": null,
+   "osm": "way/465896653",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Vallerødskolen",
    "lat": 55.8944863,
    "lon": 12.5197861,
@@ -1882,9 +4913,31 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    12
+    200
    ],
    "municipality": "Hørsholm",
+   "photos": []
+  },
+  {
+   "name": "Oehlenschlægersgades Skole",
+   "lat": 55.6675336,
+   "lon": 12.5506911,
+   "public": true,
+   "website": "http://www.oeh.kk.dk/",
+   "osm": "way/480987210",
+   "tags": {},
+   "web": {
+    "url": "https://www.kk.dk:443/",
+    "image": "https://www.kk.dk/sites/default/files/kk_open_graph_image/kk-logo_blue.jpg",
+    "description": "Her kan du finde information om borgerservice, pasning og skole, jobsøgning og ledighed, byggeri og bolig, parkering, sundhed og sygdom og meget mere...",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    165
+   ],
+   "municipality": "København",
    "photos": []
   },
   {
@@ -1917,7 +4970,7 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    1
+    18
    ],
    "municipality": "Furesø",
    "photos": []
@@ -1960,7 +5013,7 @@
     }
    ],
    "district_ids": [
-    31
+    135
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
@@ -1982,7 +5035,7 @@
     }
    ],
    "district_ids": [
-    36
+    96
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
@@ -2002,7 +5055,12 @@
     "sfo": false,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    28
+   ],
+   "municipality": "Egedal",
+   "photos": []
   },
   {
    "name": "Maglegårdsskolen",
@@ -2013,7 +5071,67 @@
    "osm": "way/504682922",
    "tags": {},
    "web": {},
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
+  },
+  {
+   "name": "Karlslunde Dagskole",
+   "lat": 55.5757923,
+   "lon": 12.2148353,
+   "public": true,
+   "website": null,
+   "osm": "way/506472133",
+   "tags": {},
+   "web": {},
    "facilities": []
+  },
+  {
+   "name": "Tårnbygårdsskolen",
+   "lat": 55.6190668,
+   "lon": 12.6050876,
+   "public": true,
+   "website": "https://tg.aula.dk/",
+   "osm": "way/522798441",
+   "tags": {},
+   "web": {
+    "url": "https://tg.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Nordvangskolen",
+   "lat": 55.677955,
+   "lon": 12.3994437,
+   "public": true,
+   "website": "http://glostrupskole.dk/",
+   "osm": "way/531236013",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Football pitch",
+     "name": "Glostrup Skole, afd. Nordvang",
+     "m": 23
+    },
+    {
+     "type": "Sports hall",
+     "name": "Nordvanghallen",
+     "m": 80
+    }
+   ],
+   "district_ids": [
+    188
+   ],
+   "municipality": "Glostrup",
+   "photos": []
   },
   {
    "name": "Copenhagen International School",
@@ -2023,6 +5141,36 @@
    "website": "https://www.cis.dk/",
    "osm": "way/538606485",
    "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Langhøjskolen",
+   "lat": 55.6206627,
+   "lon": 12.4895279,
+   "public": true,
+   "website": null,
+   "osm": "way/549755704",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    61,
+    67,
+    74,
+    83
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Mosedeskolen",
+   "lat": 55.5790822,
+   "lon": 12.276022,
+   "public": true,
+   "website": null,
+   "osm": "way/550794402",
+   "tags": {},
+   "web": {},
    "facilities": []
   },
   {
@@ -2040,15 +5188,47 @@
     "sfo": true,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Parkskolen",
-   "lat": 55.7319871,
-   "lon": 12.3652505,
+   "lat": 55.7319701,
+   "lon": 12.3652612,
    "public": true,
    "website": null,
    "osm": "way/554239470",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
+  },
+  {
+   "name": "Ejby Skole",
+   "lat": 55.6958045,
+   "lon": 12.4062396,
+   "public": true,
+   "website": null,
+   "osm": "way/566518612",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Ole Rømer-Skolen Gadehaven",
+   "lat": 55.6519849,
+   "lon": 12.2688086,
+   "public": true,
+   "website": null,
+   "osm": "way/568173795",
    "tags": {},
    "web": {},
    "facilities": []
@@ -2073,7 +5253,12 @@
    "osm": "way/594492808",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Kildegård Privatskole",
@@ -2096,9 +5281,46 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    21
+    41
    ],
    "municipality": "Gladsaxe",
+   "photos": []
+  },
+  {
+   "name": "Vestervangskolen",
+   "lat": 55.6667428,
+   "lon": 12.3772909,
+   "public": true,
+   "website": "http://glostrupskole.dk/",
+   "osm": "way/605466990",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Football pitch",
+     "name": "Basketbane",
+     "m": 105
+    },
+    {
+     "type": "Sports grounds",
+     "name": "Glostrup Idrætspark",
+     "m": 169
+    },
+    {
+     "type": "Sports hall",
+     "name": "Glostrup Idrætspark",
+     "m": 223
+    },
+    {
+     "type": "Tennis/padel",
+     "name": "Glostrup Idrætspark",
+     "m": 325
+    }
+   ],
+   "district_ids": [
+    191
+   ],
+   "municipality": "Glostrup",
    "photos": []
   },
   {
@@ -2123,9 +5345,26 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    32
+    92
    ],
    "municipality": "Gentofte",
+   "photos": []
+  },
+  {
+   "name": "Sophienborgskolen",
+   "lat": 55.9512254,
+   "lon": 12.2666316,
+   "public": true,
+   "website": null,
+   "osm": "way/608367322",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    1,
+    1
+   ],
+   "municipality": "Hillerød",
    "photos": []
   },
   {
@@ -2137,23 +5376,22 @@
    "osm": "way/661682720",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Trongårdsskolen",
    "lat": 55.7786852,
    "lon": 12.531707,
    "public": true,
-   "website": "https://trongaardsskolen.ltk.dk/",
+   "website": null,
    "osm": "way/662025843",
    "tags": {},
-   "web": {
-    "url": "https://trongaardsskolen.ltk.dk/",
-    "image": null,
-    "description": "Trong&#xE5;rdsskolen",
-    "sfo": false,
-    "highlights": []
-   },
+   "web": {},
    "facilities": [
     {
      "type": "Swimming pool",
@@ -2167,7 +5405,7 @@
     }
    ],
    "district_ids": [
-    37
+    97
    ],
    "municipality": "Lyngby-Taarbæk",
    "photos": []
@@ -2181,7 +5419,13 @@
    "osm": "way/663753895",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    218,
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
   },
   {
    "name": "Birkerød Private Skole",
@@ -2220,6 +5464,17 @@
    ]
   },
   {
+   "name": "Langbjergskolen",
+   "lat": 55.6228438,
+   "lon": 12.4350766,
+   "public": true,
+   "website": null,
+   "osm": "way/667922784",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Skovlyskolen",
    "lat": 55.8240146,
    "lon": 12.492023,
@@ -2241,7 +5496,7 @@
     }
    ],
    "district_ids": [
-    38
+    98
    ],
    "municipality": "Rudersdal",
    "photos": []
@@ -2268,7 +5523,7 @@
     }
    ],
    "district_ids": [
-    13
+    33
    ],
    "municipality": "Rudersdal",
    "photos": []
@@ -2282,7 +5537,50 @@
    "osm": "way/673065796",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    219
+   ],
+   "municipality": "Ballerup",
+   "photos": []
+  },
+  {
+   "name": "Langebjergskolen",
+   "lat": 55.9617904,
+   "lon": 12.5051971,
+   "public": true,
+   "website": "https://langebjergskolen.aula.dk/",
+   "osm": "way/674445604",
+   "tags": {},
+   "web": {
+    "url": "https://langebjergskolen.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    194
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
+  },
+  {
+   "name": "Hanebjerg Skole Afdeling Gørløse",
+   "lat": 55.8864362,
+   "lon": 12.195254,
+   "public": true,
+   "website": null,
+   "osm": "way/675972467",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    6
+   ],
+   "municipality": "Hillerød",
+   "photos": []
   },
   {
    "name": "Lyngby Friskole",
@@ -2306,6 +5604,85 @@
    ]
   },
   {
+   "name": "Hundige Lille Skole",
+   "lat": 55.6050123,
+   "lon": 12.3336835,
+   "public": false,
+   "website": "https://hundige-ls.skoleporten.dk/sp",
+   "osm": "way/676754421",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Greve Privatskole",
+   "lat": 55.6047892,
+   "lon": 12.3355886,
+   "public": false,
+   "website": "https://greve-privatskole.skoleporten.dk/sp",
+   "osm": "way/676754424",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Skovmoseskolen",
+   "lat": 55.6795215,
+   "lon": 12.4432542,
+   "public": true,
+   "website": null,
+   "osm": "way/683920291",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Brøndbyvester Skole, Tornehøj",
+   "lat": 55.6458476,
+   "lon": 12.4132768,
+   "public": true,
+   "website": null,
+   "osm": "way/684914074",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    179
+   ],
+   "municipality": "Brøndby",
+   "photos": []
+  },
+  {
+   "name": "Søndervangskolen",
+   "lat": 55.6660033,
+   "lon": 12.4068381,
+   "public": true,
+   "website": null,
+   "osm": "way/684921723",
+   "tags": {},
+   "web": {},
+   "facilities": [
+    {
+     "type": "Sports hall",
+     "name": "Søndervanghallen",
+     "m": 84
+    }
+   ],
+   "district_ids": [
+    189
+   ],
+   "municipality": "Glostrup",
+   "photos": []
+  },
+  {
+   "name": "Bordings Friskole",
+   "lat": 55.6940533,
+   "lon": 12.576797,
+   "public": false,
+   "website": null,
+   "osm": "way/688246939",
+   "tags": {},
+   "facilities": []
+  },
+  {
    "name": "Nivå Skole Nord",
    "lat": 55.9404701,
    "lon": 12.4906853,
@@ -2314,7 +5691,50 @@
    "osm": "way/689275173",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    196
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
+  },
+  {
+   "name": "Rådmandsgade Skole",
+   "lat": 55.6990617,
+   "lon": 12.5501847,
+   "public": true,
+   "website": null,
+   "osm": "way/697851929",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    164
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Grøndalsvængets Skole",
+   "lat": 55.6983149,
+   "lon": 12.5268107,
+   "public": true,
+   "website": "https://gvs.aula.dk/",
+   "osm": "way/715028316",
+   "tags": {},
+   "web": {
+    "url": "https://gvs.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    160
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Ravnholm Skole",
@@ -2355,6 +5775,17 @@
    ]
   },
   {
+   "name": "Kernehuset",
+   "lat": 55.5989084,
+   "lon": 12.3380851,
+   "public": true,
+   "website": null,
+   "osm": "way/721757000",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Blovstrød Skole",
    "lat": 55.8666274,
    "lon": 12.38527,
@@ -2375,10 +5806,21 @@
    },
    "facilities": [],
    "district_ids": [
-    10
+    192
    ],
    "municipality": "Allerød",
    "photos": []
+  },
+  {
+   "name": "Det Kongelige Vajsenhus",
+   "lat": 55.6840574,
+   "lon": 12.5665769,
+   "public": true,
+   "website": null,
+   "osm": "way/746984486",
+   "tags": {},
+   "web": {},
+   "facilities": []
   },
   {
    "name": "Trørødskolen",
@@ -2412,7 +5854,7 @@
     }
    ],
    "district_ids": [
-    15
+    35
    ],
    "municipality": "Rudersdal",
    "photos": []
@@ -2461,6 +5903,39 @@
    ]
   },
   {
+   "name": "Skolen ved Bülowsvej",
+   "lat": 55.6821395,
+   "lon": 12.546047,
+   "public": true,
+   "website": "https://skolenbulowsvej.aula.dk",
+   "osm": "way/796364592",
+   "tags": {},
+   "web": {
+    "url": "https://skolenbulowsvej.aula.dk/",
+    "image": null,
+    "description": "Velkommen til hjemmesiden for Frederiksbergs største skole. Her kan du læse om vores skolehverdag, om optag, fritidstilbud, politikker og meget mere.",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
+   "name": "Vejlebroskolen",
+   "lat": 55.6164555,
+   "lon": 12.3665745,
+   "public": true,
+   "website": null,
+   "osm": "way/809091937",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    187
+   ],
+   "municipality": "Ishøj",
+   "photos": []
+  },
+  {
    "name": "Tjørnegårdsskolen",
    "lat": 55.7551804,
    "lon": 12.5306743,
@@ -2469,7 +5944,12 @@
    "osm": "way/820510896",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "LIFE campus",
@@ -2504,12 +5984,66 @@
    "facilities": []
   },
   {
+   "name": "Vesterbro Ny Skole",
+   "lat": 55.665678,
+   "lon": 12.5403798,
+   "public": true,
+   "website": "https://vesterbronyskole.aula.dk",
+   "osm": "way/833822996",
+   "tags": {},
+   "web": {
+    "url": "https://vesterbronyskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    171
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Pilegårdsskolen",
+   "lat": 55.6206497,
+   "lon": 12.5948917,
+   "public": true,
+   "website": null,
+   "osm": "way/837503814",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    166
+   ],
+   "municipality": "Tårnby",
+   "photos": []
+  },
+  {
    "name": "Tagensbo Skole",
    "lat": 55.7093309,
    "lon": 12.5342848,
    "public": true,
    "website": null,
    "osm": "way/844830259",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    163
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Skolen ved Nordens Plads",
+   "lat": 55.6700181,
+   "lon": 12.5033292,
+   "public": true,
+   "website": "http://www.skolenvednordensplads.skoleintra.dk",
+   "osm": "way/848809625",
    "tags": {},
    "web": {},
    "facilities": []
@@ -2551,6 +6085,23 @@
    ]
   },
   {
+   "name": "Harløse Skole",
+   "lat": 55.9267935,
+   "lon": 12.2381933,
+   "public": true,
+   "website": "https://harloese.aula.dk/",
+   "osm": "way/858206202",
+   "tags": {},
+   "web": {
+    "url": "https://harloese.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
    "name": "Lyngby Private Skole",
    "lat": 55.770728,
    "lon": 12.5009252,
@@ -2578,6 +6129,97 @@
    "facilities": []
   },
   {
+   "name": "Stenløse Privatskole",
+   "lat": 55.775122,
+   "lon": 12.1977879,
+   "public": false,
+   "website": null,
+   "osm": "way/893749186",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Christianshavns Skole - filialen",
+   "lat": 55.6725564,
+   "lon": 12.5957469,
+   "public": true,
+   "website": null,
+   "osm": "way/896019951",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Frederiksberg Friskole",
+   "lat": 55.6773949,
+   "lon": 12.5198937,
+   "public": false,
+   "website": null,
+   "osm": "way/913420453",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Sølvgades Skole",
+   "lat": 55.6865128,
+   "lon": 12.5833378,
+   "public": true,
+   "website": "http://www.soel.kk.dk/",
+   "osm": "way/913425816",
+   "tags": {},
+   "web": {
+    "url": "https://www.kk.dk:443/",
+    "image": "https://www.kk.dk/sites/default/files/kk_open_graph_image/kk-logo_blue.jpg",
+    "description": "Her kan du finde information om borgerservice, pasning og skole, jobsøgning og ledighed, byggeri og bolig, parkering, sundhed og sygdom og meget mere...",
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    137,
+    140
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Sankt Annæ Skole",
+   "lat": 55.6538305,
+   "lon": 12.6076349,
+   "public": false,
+   "website": null,
+   "osm": "way/913465969",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Lindebjergskolen",
+   "lat": 55.7063648,
+   "lon": 12.157399,
+   "public": true,
+   "website": null,
+   "osm": "way/922340153",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Bækkegårdsskolen",
+   "lat": 55.7778635,
+   "lon": 12.1805481,
+   "public": true,
+   "website": null,
+   "osm": "way/922448628",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    27
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
    "name": "Hillerød Lilleskole",
    "lat": 55.8994051,
    "lon": 12.3373118,
@@ -2596,7 +6238,12 @@
    "osm": "way/925515263",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    195
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
   },
   {
    "name": "Strandvejsskolen",
@@ -2607,7 +6254,12 @@
    "osm": "way/928230444",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    107
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Ullerød Skole",
@@ -2629,7 +6281,12 @@
    "osm": "way/930597442",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Johannesskolen",
@@ -2643,6 +6300,70 @@
    "facilities": []
   },
   {
+   "name": "Borgerskolen",
+   "lat": 55.6442809,
+   "lon": 12.2980982,
+   "public": true,
+   "website": "https://borgerskolen.htk.dk",
+   "osm": "way/931301370",
+   "tags": {},
+   "web": {
+    "url": "https://borgerskolen.htk.dk/",
+    "image": "https://cdn.moliri.dk/image/moliri-public/hojetaastrupkommune/thumbnail?filename=Borgerskolen-06-2024.jpg&folderPath=Billeder+HTK.dk%2fA+-+coverbilleder%2fSkoler&width=1200&amp;height=630&amp;ResizeMode=0&amp;ConvertToWebP=false",
+    "description": "Skolen er beliggende i et roligt og gr&#xF8;nt omr&#xE5;de i Taastrup, og er en 3-sporet skole",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    212
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Johannesskolen",
+   "lat": 55.6747267,
+   "lon": 12.5015189,
+   "public": true,
+   "website": "https://johannesskolen.dk/",
+   "osm": "way/932349510",
+   "tags": {},
+   "web": {
+    "url": "https://www.johannesskolen.dk/",
+    "image": null,
+    "description": "Johannesskolen er en privatskole på Frederiksberg i København nær Valby, Rødovre &amp; Hvidovre. Skolen tilbyder undervisning af høj faglig kvalitet.",
+    "sfo": true,
+    "highlights": [
+     "Music",
+     "Science & tech",
+     "Arts"
+    ]
+   },
+   "facilities": []
+  },
+  {
+   "name": "Park Allé Privatskole",
+   "lat": 55.6552415,
+   "lon": 12.3989849,
+   "public": false,
+   "website": "https://parkalleprivatskole.dk/",
+   "osm": "way/932700506",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Byens Skole",
+   "lat": 55.6582322,
+   "lon": 12.5061753,
+   "public": true,
+   "website": null,
+   "osm": "way/933139695",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Husum Skole",
    "lat": 55.705647,
    "lon": 12.4734997,
@@ -2651,7 +6372,12 @@
    "osm": "way/933199112",
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    44
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Birkerød Skole",
@@ -2675,7 +6401,7 @@
     }
    ],
    "district_ids": [
-    14
+    34
    ],
    "municipality": "Rudersdal",
    "photos": []
@@ -2705,7 +6431,12 @@
     "sfo": false,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    108
+   ],
+   "municipality": "København",
+   "photos": []
   },
   {
    "name": "Mørkhøj Skole",
@@ -2718,15 +6449,195 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    17
+    37
    ],
    "municipality": "Gladsaxe",
    "photos": []
   },
   {
+   "name": "Skolen i Peter Vedels Gade",
+   "lat": 55.6658728,
+   "lon": 12.5933947,
+   "public": true,
+   "website": "https://petervedelsgade.aula.dk/",
+   "osm": "way/971315368",
+   "tags": {},
+   "web": {
+    "url": "https://petervedelsgade.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    119,
+    124
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Sundholm Skole",
+   "lat": 55.6600288,
+   "lon": 12.5977979,
+   "public": true,
+   "website": null,
+   "osm": "way/971315373",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    119,
+    124
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Grevehaven",
+   "lat": 55.5882847,
+   "lon": 12.2929387,
+   "public": true,
+   "website": null,
+   "osm": "way/972851735",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Hundige Musikbørnehus - Sanglærkerne",
+   "lat": 55.5936466,
+   "lon": 12.3370134,
+   "public": true,
+   "website": null,
+   "osm": "way/972871941",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Skattekisten",
+   "lat": 55.5877984,
+   "lon": 12.3002362,
+   "public": true,
+   "website": null,
+   "osm": "way/972877530",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Troldebo",
+   "lat": 55.5922373,
+   "lon": 12.3320447,
+   "public": true,
+   "website": null,
+   "osm": "way/972883587",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Børnehaven Abels Hus",
+   "lat": 55.5912384,
+   "lon": 12.3203136,
+   "public": true,
+   "website": null,
+   "osm": "way/972886058",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Tune Skole Højen",
+   "lat": 55.5957706,
+   "lon": 12.1711936,
+   "public": true,
+   "website": "https://tuneskole.aula.dk/",
+   "osm": "way/973529393",
+   "tags": {},
+   "web": {
+    "url": "https://tuneskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    202
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "Tune Skole Lunden",
+   "lat": 55.5946091,
+   "lon": 12.194376,
+   "public": true,
+   "website": "https://tuneskole.aula.dk/",
+   "osm": "way/973531258",
+   "tags": {},
+   "web": {
+    "url": "https://tuneskole.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    202
+   ],
+   "municipality": "Greve",
+   "photos": []
+  },
+  {
+   "name": "Greve 10. klasse",
+   "lat": 55.5822453,
+   "lon": 12.2887514,
+   "public": true,
+   "website": "https://www.greve.dk/borger/familie-unge-og-boern/skoler/i-skole/greve-10-klasse/",
+   "osm": "way/973533133",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Bugtskolen",
+   "lat": 55.6015706,
+   "lon": 12.3329034,
+   "public": true,
+   "website": "https://www.bugtskolen.aula.dk/om-skolen/vores-malgruppe",
+   "osm": "way/973536988",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Kirkemosegaard",
+   "lat": 55.5954754,
+   "lon": 12.2538167,
+   "public": true,
+   "website": "https://kirkemosegaard.aula.dk/",
+   "osm": "way/973538489",
+   "tags": {},
+   "web": {
+    "url": "https://kirkemosegaard.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
+   "facilities": []
+  },
+  {
    "name": "Per Gyrum Skolen",
    "lat": 55.9371885,
-   "lon": 12.4901817,
+   "lon": 12.4901812,
    "public": true,
    "website": "https://pergyrumskolen.dk/",
    "osm": "way/1042349726",
@@ -2741,9 +6652,49 @@
    "facilities": []
   },
   {
+   "name": "Bavnehøj Skole",
+   "lat": 55.6573871,
+   "lon": 12.5358862,
+   "public": true,
+   "website": null,
+   "osm": "way/1113288081",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    174
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Egelundskolen",
+   "lat": 55.669965,
+   "lon": 12.3297059,
+   "public": true,
+   "website": "https://egelundskolen.aula.dk/",
+   "osm": "way/1145449380",
+   "tags": {},
+   "web": {
+    "url": "https://egelundskolen.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": [
+     "Science & tech"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    226
+   ],
+   "municipality": "Albertslund",
+   "photos": []
+  },
+  {
    "name": "Lundehusskolen",
-   "lat": 55.7180327,
-   "lon": 12.5455534,
+   "lat": 55.7180429,
+   "lon": 12.545546,
    "public": true,
    "website": "https://lundehus.aula.dk/",
    "osm": "way/1162548939",
@@ -2757,6 +6708,32 @@
      "Science & tech"
     ]
    },
+   "facilities": [],
+   "district_ids": [
+    105
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Institut Sankt Joseph",
+   "lat": 55.6940385,
+   "lon": 12.5820046,
+   "public": false,
+   "website": "https://sanktjoseph.dk/",
+   "osm": "way/1181092064",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Engskolen",
+   "lat": 55.6684607,
+   "lon": 12.5452305,
+   "public": true,
+   "website": null,
+   "osm": "way/1189093372",
+   "tags": {},
+   "web": {},
    "facilities": []
   },
   {
@@ -2770,6 +6747,73 @@
    "facilities": []
   },
   {
+   "name": "Hvidovre Privatskole",
+   "lat": 55.6431085,
+   "lon": 12.4657113,
+   "public": false,
+   "website": "https://hvidovre-privatskole.dk/",
+   "osm": "way/1222444806",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Nordøstamager Skole",
+   "lat": 55.6678318,
+   "lon": 12.617532,
+   "public": true,
+   "website": "https://nordoestamager.aula.dk/",
+   "osm": "way/1223607361",
+   "tags": {},
+   "web": {
+    "url": "https://nordoestamager.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": [
+     "Outdoor"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    124,
+    138
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Pilehaveskolen",
+   "lat": 55.6506896,
+   "lon": 12.3585977,
+   "public": true,
+   "website": null,
+   "osm": "way/1272150406",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    217
+   ],
+   "municipality": "Vallensbæk",
+   "photos": []
+  },
+  {
+   "name": "Sluseholmen Skole",
+   "lat": 55.6434285,
+   "lon": 12.5477726,
+   "public": true,
+   "website": null,
+   "osm": "way/1306286359",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    176
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
    "name": "Enghavegård Skole",
    "lat": 55.7235063,
    "lon": 12.4782975,
@@ -2780,10 +6824,43 @@
    "web": {},
    "facilities": [],
    "district_ids": [
-    18
+    38
    ],
    "municipality": "Gladsaxe",
    "photos": []
+  },
+  {
+   "name": "Herstedlundskole",
+   "lat": 55.659874,
+   "lon": 12.3416838,
+   "public": true,
+   "website": null,
+   "osm": "way/1356119748",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    227
+   ],
+   "municipality": "Albertslund",
+   "photos": []
+  },
+  {
+   "name": "Freinetskolen",
+   "lat": 55.6658968,
+   "lon": 12.5060399,
+   "public": true,
+   "website": "https://www.freinetskolen.dk/",
+   "osm": "way/1414320611",
+   "tags": {},
+   "web": {
+    "url": "https://www.freinetskolen.dk/",
+    "image": "http://static1.squarespace.com/static/5f6cfb951e2dfc5b28e8e553/t/6af980ee6c6f03054cebdc43/1794736366087/Social+Image.jpg?format=1500w",
+    "description": "Freinetskolen er en lilleskole på Valby Langgade med 200 elever, økologisk frokost og en pædagogik, der bygger på fællesskab og nysgerrighed.",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": []
   },
   {
    "name": "Skolen ved Radiomarken",
@@ -2803,6 +6880,55 @@
    "facilities": []
   },
   {
+   "name": "Den Classenske Legatskole",
+   "lat": 55.6727979,
+   "lon": 12.5755799,
+   "public": true,
+   "website": null,
+   "osm": "way/1421539225",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    141
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Fritidshjemmet Ærtebjerg",
+   "lat": 55.6348306,
+   "lon": 12.4629414,
+   "public": true,
+   "website": null,
+   "osm": "way/1467536834",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Parkskolen",
+   "lat": 55.6513864,
+   "lon": 12.3131455,
+   "public": true,
+   "website": null,
+   "osm": "way/1501078450",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Humlebæk Skole Udskoling",
+   "lat": 55.9593324,
+   "lon": 12.5194868,
+   "public": true,
+   "website": null,
+   "osm": "way/1513177837",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
    "name": "Ordrup Skole",
    "lat": 55.7573754,
    "lon": 12.5736988,
@@ -2817,7 +6943,12 @@
     "sfo": true,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "district_ids": [
+    92
+   ],
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Usserød Skole",
@@ -2836,10 +6967,53 @@
    },
    "facilities": [],
    "district_ids": [
-    11
+    199
    ],
    "municipality": "Hørsholm",
    "photos": []
+  },
+  {
+   "name": "Ølstykke Skole - Søhøj",
+   "lat": 55.7886163,
+   "lon": 12.1707884,
+   "public": true,
+   "website": "https://oelstykke-skole.aula.dk/afdelinger/soehoejskolen/velkommen#nolink",
+   "osm": "way/1514068699",
+   "tags": {},
+   "web": {
+    "url": "https://oelstykke-skole.aula.dk/afdelinger/soehoejskolen/velkommen#nolink",
+    "image": null,
+    "description": "Hampelandvej 7A, 3650 Ølstykke",
+    "sfo": true,
+    "highlights": []
+   },
+   "facilities": [],
+   "district_ids": [
+    26
+   ],
+   "municipality": "Egedal",
+   "photos": []
+  },
+  {
+   "name": "Egedal 10. klassecenter",
+   "lat": 55.8147555,
+   "lon": 12.1648391,
+   "public": true,
+   "website": null,
+   "osm": "way/1514069546",
+   "tags": {},
+   "web": {},
+   "facilities": []
+  },
+  {
+   "name": "Unity Skolen",
+   "lat": 55.6607501,
+   "lon": 12.3713249,
+   "public": false,
+   "website": "https://unityskolen.dk",
+   "osm": "way/1517558647",
+   "tags": {},
+   "facilities": []
   },
   {
    "name": "Michael Skolen",
@@ -2879,40 +7053,66 @@
    "facilities": []
   },
   {
-   "name": "Hellerup Skole",
-   "lat": 55.7233641,
-   "lon": 12.5805755,
+   "name": "Humlebæk Lille Skole",
+   "lat": 55.9650518,
+   "lon": 12.5184207,
+   "public": false,
+   "website": "https://xn--humlebklilleskole-wrb.dk/",
+   "osm": "way/1537787907",
+   "tags": {},
+   "facilities": []
+  },
+  {
+   "name": "Rødovre Skole",
+   "lat": 55.6823342,
+   "lon": 12.4631759,
    "public": true,
    "website": null,
-   "osm": "way/1564373561",
+   "osm": "relation/1443857",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    50
+   ],
+   "municipality": "Rødovre",
+   "photos": []
+  },
+  {
+   "name": "Dyvekeskolen",
+   "lat": 55.6481361,
+   "lon": 12.5961853,
+   "public": true,
+   "website": null,
+   "osm": "relation/1614047",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    119,
+    122
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Egelundskolen",
+   "lat": 55.6701513,
+   "lon": 12.329664,
+   "public": true,
+   "website": null,
+   "osm": "relation/2032968",
    "tags": {},
    "web": {},
    "facilities": []
   },
   {
-   "name": "Fensmarkskolen",
-   "lat": 55.716333,
-   "lon": 12.5635431,
-   "public": true,
-   "website": "https://fensmarkskolen.aula.dk/",
-   "osm": "way/1569443159",
-   "tags": {},
-   "web": {
-    "url": "https://fensmarkskolen.aula.dk/",
-    "image": null,
-    "description": null,
-    "sfo": false,
-    "highlights": []
-   },
-   "facilities": []
-  },
-  {
-   "name": "Heibergskolen",
-   "lat": 55.7031597,
-   "lon": 12.582112,
+   "name": "Sengeløse Skole",
+   "lat": 55.6817349,
+   "lon": 12.2475458,
    "public": true,
    "website": null,
-   "osm": "way/1574708389",
+   "osm": "relation/2175144",
    "tags": {},
    "web": {},
    "facilities": []
@@ -2950,6 +7150,25 @@
    "facilities": []
   },
   {
+   "name": "Frydenhøjskolen",
+   "lat": 55.6255144,
+   "lon": 12.4639452,
+   "public": true,
+   "website": null,
+   "osm": "relation/10781459",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    60,
+    65,
+    81,
+    90
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
    "name": "Marie Mørks Skole",
    "lat": 55.9256659,
    "lon": 12.3081844,
@@ -2959,6 +7178,145 @@
    "tags": {},
    "web": {},
    "facilities": []
+  },
+  {
+   "name": "Guldberg Skole",
+   "lat": 55.6947612,
+   "lon": 12.553139,
+   "public": true,
+   "website": null,
+   "osm": "relation/12671081",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    156
+   ],
+   "municipality": "København",
+   "photos": []
+  },
+  {
+   "name": "Skolen ved Søerne",
+   "lat": 55.6782582,
+   "lon": 12.5537921,
+   "public": true,
+   "website": "https://skolenvedsoerne.aula.dk/",
+   "osm": "relation/12734639",
+   "tags": {},
+   "web": {
+    "url": "https://skolenvedsoerne.aula.dk/",
+    "image": null,
+    "description": null,
+    "sfo": true,
+    "highlights": [
+     "Music",
+     "Science & tech"
+    ]
+   },
+   "facilities": [],
+   "district_ids": [
+    154
+   ],
+   "municipality": "Frederiksberg",
+   "photos": []
+  },
+  {
+   "name": "Læringshus Nærheden",
+   "lat": 55.6455703,
+   "lon": 12.2043549,
+   "public": true,
+   "website": null,
+   "osm": "relation/13758172",
+   "tags": {},
+   "web": {},
+   "facilities": [],
+   "district_ids": [
+    203
+   ],
+   "municipality": "Høje-Taastrup",
+   "photos": []
+  },
+  {
+   "name": "Holmegårdsskolen",
+   "lat": 55.6615122,
+   "lon": 12.4708764,
+   "public": true,
+   "website": null,
+   "osm": "way/367167735",
+   "tags": {},
+   "facilities": [],
+   "located_by": "address search",
+   "web": {},
+   "district_ids": [
+    55,
+    69,
+    80,
+    89
+   ],
+   "municipality": "Hvidovre",
+   "photos": []
+  },
+  {
+   "name": "Hørsholm Skole",
+   "lat": 55.8797596,
+   "lon": 12.5060684,
+   "public": true,
+   "website": null,
+   "osm": "node/5519980210",
+   "tags": {},
+   "facilities": [],
+   "located_by": "address search",
+   "web": {},
+   "district_ids": [
+    100
+   ],
+   "municipality": "Hørsholm",
+   "photos": []
+  },
+  {
+   "name": "Hummeltofteskolen",
+   "lat": 55.7859176,
+   "lon": 12.4743165,
+   "public": true,
+   "website": null,
+   "osm": "way/198420187",
+   "tags": {},
+   "facilities": [
+    {
+     "type": "Tennis/padel",
+     "name": "Tennisbaner",
+     "m": 87
+    },
+    {
+     "type": "Football pitch",
+     "name": "Fodboldbaner ved Hummeltofteskolen",
+     "m": 174
+    }
+   ],
+   "located_by": "address search",
+   "web": {},
+   "district_ids": [
+    132
+   ],
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
+  },
+  {
+   "name": "Endrupskolen",
+   "lat": 55.9853786,
+   "lon": 12.4073877,
+   "public": true,
+   "website": null,
+   "osm": "way/1513510660",
+   "tags": {},
+   "facilities": [],
+   "located_by": "address search",
+   "web": {},
+   "district_ids": [
+    197
+   ],
+   "municipality": "Fredensborg",
+   "photos": []
   }
  ]
 }
