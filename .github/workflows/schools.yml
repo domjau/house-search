@@ -1,0 +1,32 @@
+name: Build school data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 4 1 * *"   # monthly; school data changes slowly
+
+permissions:
+  contents: write
+
+concurrency: schools
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python scripts/build_schools.py
+        env:
+          UDDANNELSESSTATISTIK_API_KEY: ${{ secrets.UDDANNELSESSTATISTIK_API_KEY }}
+      - name: Commit updated data
+        run: |
+          git config user.name "house-search bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/schools.json data/school_districts.geojson
+          git diff --cached --quiet || (git commit -m "Update school data" && git push)

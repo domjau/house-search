@@ -101,6 +101,49 @@ def facilities():
     return out
 
 
+HIGHLIGHTS = {
+    "Swimming": ["svømmehal", "svømning", "svømmebad"],
+    "Music": ["musikklasse", "musiklinje", "musikprofil", "kor ", "skolekor", "band", "musikskole"],
+    "Sports": ["idrætsklasse", "idrætsprofil", "sportsklasse", "talentklasse", "idrætsskole", "eliteidræt"],
+    "Science & tech": ["science", "naturfag", "stem", "teknologi", "kodning", "makerspace", "fablab"],
+    "International": ["international", "engelsksproget", "bilingual", "tosproget linje"],
+    "Outdoor": ["udeskole", "naturskole", "skoleskov", "skolehave"],
+    "Arts": ["billedkunst", "drama", "teaterklasse", "kreativ linje"],
+}
+
+
+def website_info(url):
+    """Photo, short description, SFO and highlight keywords from a school's own website."""
+    if not url:
+        return {}
+    if not url.startswith("http"):
+        url = "https://" + url
+    try:
+        r = requests.get(url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (house-search; private)"})
+        r.raise_for_status()
+    except Exception as ex:  # noqa: BLE001
+        print("  website failed", url, ex)
+        return {}
+    page = r.text
+    def meta(prop):
+        m = re.search(r'<meta[^>]+(?:property|name)=["\']%s["\'][^>]+content=["\']([^"\']+)' % re.escape(prop), page, re.I) or \
+            re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']%s["\']' % re.escape(prop), page, re.I)
+        return m.group(1).strip() if m else None
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", " ", page, flags=re.S | re.I)
+    text = re.sub(r"<[^>]+>", " ", text)
+    low = " " + re.sub(r"\s+", " ", text).lower() + " "
+    image = meta("og:image")
+    if image and image.startswith("/"):
+        image = requests.compat.urljoin(r.url, image)
+    return {
+        "url": r.url,
+        "image": image,
+        "description": meta("og:description") or meta("description"),
+        "sfo": any(w in low for w in (" sfo", "skolefritidsordning", "fritidsordning", "fritidshjem")),
+        "highlights": [k for k, words in HIGHLIGHTS.items() if any(w in low for w in words)],
+    }
+
+
 def match_district(d, schools):
     """Find the public school a district belongs to: by name, and it should be inside or near the district."""
     target = norm(d["name"])
@@ -160,6 +203,8 @@ def main():
     grade = grades(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
 
     for s in schools:
+        if s["public"]:
+            s["web"] = website_info(s.get("website"))
         near = [dict(f, m=round(meters(s["lat"], s["lon"], f["lat"], f["lon"]))) for f in facs]
         near = sorted((f for f in near if f["m"] <= 600), key=lambda f: f["m"])
         seen, s["facilities"] = set(), []
