@@ -85,18 +85,29 @@
    "district_ids": [
     33
    ],
-   "municipality": "Lyngby-Taarbæk"
-  },
-  {
-   "name": "DTU Diplom",
-   "lat": 55.73107,
-   "lon": 12.39702,
-   "public": true,
-   "website": "http://www.diplom.dtu.dk/",
-   "osm": "node/3404320546",
-   "tags": {},
-   "web": {},
-   "facilities": []
+   "municipality": "Lyngby-Taarbæk",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Taarb%C3%A6k_Havn.jpg/960px-Taarb%C3%A6k_Havn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Havn.jpg",
+     "credit": "Thomas Rousing from Copenhagen, Denmark"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg/960px-%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:%C3%98resund_coast_-_north_of_Taarb%C3%A6k.jpg",
+     "credit": "Lars Plougmann from United States"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Taarb%C3%A6k_Skole_01.jpg/960px-Taarb%C3%A6k_Skole_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Skole_01.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Taarb%C3%A6k_Havn_2014.jpg/960px-Taarb%C3%A6k_Havn_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Taarb%C3%A6k_Havn_2014.jpg",
+     "credit": "Guillaume Baviere from Copenhagen, Denmark"
+    }
+   ]
   },
   {
    "name": "Forsikringsakademiet - Rungstedgaard",
@@ -117,25 +128,6 @@
    "osm": "node/3569883297",
    "tags": {},
    "web": {},
-   "facilities": []
-  },
-  {
-   "name": "DTU Biosustain Novo Nordisk Foundation Center for Biosustain",
-   "lat": 55.8706123,
-   "lon": 12.4954508,
-   "public": true,
-   "website": "http://www.biosustain.dtu.dk/english",
-   "osm": "node/3932339699",
-   "tags": {},
-   "web": {
-    "url": "https://www.biosustain.dtu.dk/",
-    "image": null,
-    "description": null,
-    "sfo": false,
-    "highlights": [
-     "Science & tech"
-    ]
-   },
    "facilities": []
   },
   {
@@ -169,7 +161,7 @@
    "osm": "node/4432470658",
    "tags": {},
    "web": {
-    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=DnumYAJY0DzX4jbsCZ5tv%2BNpOM00sfJiqqlC9dFz90n8bXmy3ftwvce%2FGYcQxJ81b7OsEM4GWmtV5P32ASh8C4%2FZyNS36dL2vE71gcc5Qbu%2F2L0zv1SvUTdv4MdfwqmYGmJK3yep4Ah03o6BRvbGiWa0jmTxihO%2FuJlyKmh1sB%2Bt5Jd7LVnoZT2t%2F8ohQrzc3Gs4lPporRXJdqp8%2B7qXU%2BAucTTcCkOTA2A4g33%2FeaMIgJX2xj9XyjzG7Or8voDD8CmrCxtgQeee8jW699DHO0F6O64j1srD9v5l4igIu8jnA569tDf3v0RRjPtzECcYKSVsfWPw8kZnn17Ig0wB3ZT4m0nb17oKAAAAAQ%3D%3D",
+    "url": "https://security-check.regionh.dk/NDBD/validate?config=CMS&data=hEo%2Bjvrf1ZFYxw3sCZ5tv%2BNpOM00sVCzJ8nCja6WNxJ%2BWnVC8%2FnCHIGZzbibaD5byo9%2FcoaPA0axtLmNoxsk2VUVWwJsF3H96cg%2BJenJbeKWgPo%2Fowik3u4XZcIgorrAzPrlq2SZ8maLSoGeAHt5uJh9DBTc19kwF%2Binlu0yH40F9O929NgMcFkDIh1%2Bad2XlLo42JlRQv0NOXo%2Bkxs7cs75ta2BclPV7WlfM9fkL13QaC66LHZfkkovIa4K%2FDm5qk3FwBxIqIj07to1zqT3i8biU%2BovsUilWQoEWFBeynU8eIBiEQwfxs2tRlp6cn9vwrFgj6TUqBsFgBalaqrtnIdM83GloH6uAAAAAQ%3D%3D",
     "image": null,
     "description": null,
     "sfo": false,
@@ -182,17 +174,6 @@
      "m": 394
     }
    ]
-  },
-  {
-   "name": "Kriminalforsorgens Uddannelsescenter",
-   "lat": 55.8474631,
-   "lon": 12.4615322,
-   "public": true,
-   "website": null,
-   "osm": "node/4581618605",
-   "tags": {},
-   "web": {},
-   "facilities": []
   },
   {
    "name": "Uddannelsescentret for Kollektiv Trafik",
@@ -295,7 +276,13 @@
    "website": "https://www.kurserforledige.com/uddannelser/unord/",
    "osm": "node/6752648843",
    "tags": {},
-   "web": {},
+   "web": {
+    "url": "https://www.kurserforledige.com/uddannelser/unord/",
+    "image": null,
+    "description": null,
+    "sfo": false,
+    "highlights": []
+   },
    "facilities": []
   },
   {
@@ -452,28 +439,6 @@
    "facilities": []
   },
   {
-   "name": "Rude Skov Naturskole",
-   "lat": 55.8442024,
-   "lon": 12.454282,
-   "public": true,
-   "website": null,
-   "osm": "node/13810866775",
-   "tags": {},
-   "web": {},
-   "facilities": []
-  },
-  {
-   "name": "DOF Smørum Naturskole",
-   "lat": 55.7383387,
-   "lon": 12.3172281,
-   "public": true,
-   "website": null,
-   "osm": "node/13810931945",
-   "tags": {},
-   "web": {},
-   "facilities": []
-  },
-  {
    "name": "10. Klasseskolen Hillerød",
    "lat": 55.9305657,
    "lon": 12.3073736,
@@ -573,7 +538,8 @@
    "district_ids": [
     19
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Korsager Skole",
@@ -599,7 +565,8 @@
    "district_ids": [
     27
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Måløvhøj Skole",
@@ -650,7 +617,29 @@
    "district_ids": [
     26
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Steng%C3%A5rden_Station_05.jpg/960px-Steng%C3%A5rden_Station_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_05.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Steng%C3%A5rden_Station_04.jpg/960px-Steng%C3%A5rden_Station_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_04.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Steng%C3%A5rden_Station_06.jpg/960px-Steng%C3%A5rden_Station_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_06.jpg",
+     "credit": "Leif Jørgensen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Steng%C3%A5rden_Station_08.jpg/960px-Steng%C3%A5rden_Station_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_08.jpg",
+     "credit": "Leif Jørgensen"
+    }
+   ]
   },
   {
    "name": "Frederiksborg Byskole",
@@ -757,13 +746,7 @@
    "website": "https://grundtvigs.dk/",
    "osm": "way/27021039",
    "tags": {},
-   "web": {
-    "url": "https://grundtvigs.dk/",
-    "image": "https://grundtvigs.dk/wp-content/uploads/2024/07/Grundtvigs.jpg",
-    "description": "Velkommen til Grundtvigs Højskole - En almen højskole 40 km nord for København - Slår i sjælen som lyn",
-    "sfo": false,
-    "highlights": []
-   },
+   "web": {},
    "facilities": []
   },
   {
@@ -779,7 +762,8 @@
    "district_ids": [
     7
    ],
-   "municipality": "Allerød"
+   "municipality": "Allerød",
+   "photos": []
   },
   {
    "name": "Ganløse Skole",
@@ -821,7 +805,14 @@
    "district_ids": [
     39
    ],
-   "municipality": "Rudersdal"
+   "municipality": "Rudersdal",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg/960px-DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg",
+     "credit": "Kurt Rasmussen"
+    }
+   ]
   },
   {
    "name": "Bakkegårdsskolen",
@@ -858,7 +849,29 @@
    "district_ids": [
     35
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Movia_bus_line_400_at_Engelsborgvej.jpg/960px-Movia_bus_line_400_at_Engelsborgvej.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_400_at_Engelsborgvej.jpg",
+     "credit": "Christian Giersing"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Engelsborgskolen_01.jpg/960px-Engelsborgskolen_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_01.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Engelsborgskolen_05.jpg/960px-Engelsborgskolen_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_05.jpg",
+     "credit": "Ramblersen"
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Engelsborgskolen_02.jpg/960px-Engelsborgskolen_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_02.jpg",
+     "credit": "Ramblersen"
+    }
+   ]
   },
   {
    "name": "Rude Skov Skole",
@@ -885,6 +898,17 @@
      "name": "Asyldammen",
      "m": 136
     }
+   ],
+   "district_ids": [
+    14
+   ],
+   "municipality": "Rudersdal",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/H%C3%B8sterk%C3%B8b_Skole.JPG/960px-H%C3%B8sterk%C3%B8b_Skole.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:H%C3%B8sterk%C3%B8b_Skole.JPG",
+     "credit": "Niels Orbesen"
+    }
    ]
   },
   {
@@ -900,7 +924,14 @@
    "district_ids": [
     23
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Skovbrynet_skole.jpg/960px-Skovbrynet_skole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
+     "credit": "Kjeld Johansen"
+    }
+   ]
   },
   {
    "name": "Engskolen",
@@ -943,7 +974,8 @@
    "district_ids": [
     16
    ],
-   "municipality": "Rudersdal"
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "Utterslev Skole",
@@ -977,7 +1009,8 @@
    "district_ids": [
     22
    ],
-   "municipality": "Allerød"
+   "municipality": "Allerød",
+   "photos": []
   },
   {
    "name": "Engholmskolen",
@@ -992,7 +1025,8 @@
    "district_ids": [
     6
    ],
-   "municipality": "Allerød"
+   "municipality": "Allerød",
+   "photos": []
   },
   {
    "name": "Skovvangskolen",
@@ -1153,7 +1187,8 @@
    "district_ids": [
     24
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Gladsaxe Ungdomsskole",
@@ -1179,7 +1214,8 @@
    "district_ids": [
     20
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Grønnemose Skole",
@@ -1207,20 +1243,10 @@
    "name": "Den Lille Skole",
    "lat": 55.7563746,
    "lon": 12.4790976,
-   "public": true,
+   "public": false,
    "website": "https://denlilleskole.dk/",
    "osm": "way/165771584",
    "tags": {},
-   "web": {
-    "url": "https://denlilleskole.dk/",
-    "image": null,
-    "description": null,
-    "sfo": true,
-    "highlights": [
-     "Science & tech",
-     "Arts"
-    ]
-   },
    "facilities": []
   },
   {
@@ -1231,17 +1257,6 @@
    "website": "https://gladsaxeprivatskole.skoleporten.dk/sp",
    "osm": "way/165771793",
    "tags": {},
-   "facilities": []
-  },
-  {
-   "name": "S/I FGU Nord",
-   "lat": 55.7295974,
-   "lon": 12.3948111,
-   "public": true,
-   "website": "https://fgunord.dk/kontakt-fgu-nord/",
-   "osm": "way/173965859",
-   "tags": {},
-   "web": {},
    "facilities": []
   },
   {
@@ -1258,30 +1273,20 @@
    "name": "Ryparken Lille Skole",
    "lat": 55.7215755,
    "lon": 12.5582415,
-   "public": true,
+   "public": false,
    "website": "https://ryparkenskole.dk/",
    "osm": "way/178429952",
    "tags": {},
-   "web": {
-    "url": "https://ryparkenskole.dk/",
-    "image": null,
-    "description": null,
-    "sfo": true,
-    "highlights": [
-     "Music"
-    ]
-   },
    "facilities": []
   },
   {
    "name": "Rygaards Skole",
    "lat": 55.7302076,
    "lon": 12.556848,
-   "public": true,
+   "public": false,
    "website": null,
    "osm": "way/215648964",
    "tags": {},
-   "web": {},
    "facilities": []
   },
   {
@@ -1325,7 +1330,8 @@
    "district_ids": [
     41
    ],
-   "municipality": "Hørsholm"
+   "municipality": "Hørsholm",
+   "photos": []
   },
   {
    "name": "Syvstjerneskolen",
@@ -1340,7 +1346,8 @@
    "district_ids": [
     5
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Baltorpskolen - Rugvænget",
@@ -1447,19 +1454,10 @@
    "name": "Vidar Skolen",
    "lat": 55.7537653,
    "lon": 12.5316922,
-   "public": true,
+   "public": false,
    "website": "https://vidarskolen.dk/",
    "osm": "way/300716193",
    "tags": {},
-   "web": {
-    "url": "https://vidarskolen.dk/",
-    "image": "https://vidarskolen.dk/wp-content/uploads/2026/11/julebasar-vidarskolen-2026.png",
-    "description": "Ønsker du at dit barn skal have en skoledag hvor kærlighed, kunst og håndværk også har høj prioritet? Vidar Skolen – en friskole der tager dit barns indlæring alvorlig.",
-    "sfo": true,
-    "highlights": [
-     "Science & tech"
-    ]
-   },
    "facilities": []
   },
   {
@@ -1499,7 +1497,8 @@
    "district_ids": [
     34
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Solvangskolen",
@@ -1514,7 +1513,8 @@
    "district_ids": [
     9
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Bagsværd Skole",
@@ -1529,7 +1529,8 @@
    "district_ids": [
     25
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Lyngholmskolen",
@@ -1544,7 +1545,8 @@
    "district_ids": [
     0
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Stavnsholtskolen",
@@ -1559,7 +1561,8 @@
    "district_ids": [
     8
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Boesagerskolen",
@@ -1595,7 +1598,8 @@
    "district_ids": [
     4
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Syvstjerneskolen",
@@ -1621,7 +1625,8 @@
    "district_ids": [
     2
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Holbergskolen",
@@ -1658,7 +1663,8 @@
    "district_ids": [
     3
    ],
-   "municipality": "Allerød"
+   "municipality": "Allerød",
+   "photos": []
   },
   {
    "name": "Lundtofte Skole",
@@ -1699,7 +1705,8 @@
    "district_ids": [
     28
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Tingbjerg Skole",
@@ -1731,7 +1738,8 @@
    "district_ids": [
     30
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Sofieskolen",
@@ -1815,7 +1823,12 @@
      "name": "Birkerød Sø",
      "m": 408
     }
-   ]
+   ],
+   "district_ids": [
+    14
+   ],
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "Kildevældsskolen",
@@ -1824,17 +1837,6 @@
    "public": true,
    "website": null,
    "osm": "way/427176903",
-   "tags": {},
-   "web": {},
-   "facilities": []
-  },
-  {
-   "name": "Fiskebæk Naturskole",
-   "lat": 55.8017697,
-   "lon": 12.3874599,
-   "public": true,
-   "website": "http://www.fiskebaeknaturskole.dk/",
-   "osm": "way/435606382",
    "tags": {},
    "web": {},
    "facilities": []
@@ -1882,7 +1884,8 @@
    "district_ids": [
     12
    ],
-   "municipality": "Hørsholm"
+   "municipality": "Hørsholm",
+   "photos": []
   },
   {
    "name": "NEXT Uddannelse København",
@@ -1916,7 +1919,8 @@
    "district_ids": [
     1
    ],
-   "municipality": "Furesø"
+   "municipality": "Furesø",
+   "photos": []
   },
   {
    "name": "Måløvhøj Skole",
@@ -1958,7 +1962,8 @@
    "district_ids": [
     31
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Kongevejens Skole",
@@ -1979,7 +1984,8 @@
    "district_ids": [
     36
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Balsmoseskolen",
@@ -2092,7 +2098,8 @@
    "district_ids": [
     21
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Skovvejens Skole",
@@ -2118,24 +2125,8 @@
    "district_ids": [
     32
    ],
-   "municipality": "Gentofte"
-  },
-  {
-   "name": "Uddannelsescenter UiU",
-   "lat": 55.7114052,
-   "lon": 12.5131688,
-   "public": true,
-   "website": "http://www.uiu.dk/",
-   "osm": "way/633954284",
-   "tags": {},
-   "web": {
-    "url": "http://www.uiu.dk/",
-    "image": null,
-    "description": null,
-    "sfo": false,
-    "highlights": []
-   },
-   "facilities": []
+   "municipality": "Gentofte",
+   "photos": []
   },
   {
    "name": "Munkegårdsskolen",
@@ -2178,7 +2169,8 @@
    "district_ids": [
     37
    ],
-   "municipality": "Lyngby-Taarbæk"
+   "municipality": "Lyngby-Taarbæk",
+   "photos": []
   },
   {
    "name": "Hedegårdsskolen",
@@ -2195,11 +2187,10 @@
    "name": "Birkerød Private Skole",
    "lat": 55.8432203,
    "lon": 12.4291675,
-   "public": true,
+   "public": false,
    "website": null,
    "osm": "way/664084733",
    "tags": {},
-   "web": {},
    "facilities": [
     {
      "type": "Theatre",
@@ -2226,11 +2217,7 @@
      "name": "Birkerød Svømmehal",
      "m": 597
     }
-   ],
-   "district_ids": [
-    14
-   ],
-   "municipality": "Rudersdal"
+   ]
   },
   {
    "name": "Skovlyskolen",
@@ -2256,7 +2243,8 @@
    "district_ids": [
     38
    ],
-   "municipality": "Rudersdal"
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "Holte Skole",
@@ -2282,7 +2270,8 @@
    "district_ids": [
     13
    ],
-   "municipality": "Rudersdal"
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "NEXT - Handelsskole",
@@ -2388,7 +2377,8 @@
    "district_ids": [
     10
    ],
-   "municipality": "Allerød"
+   "municipality": "Allerød",
+   "photos": []
   },
   {
    "name": "Trørødskolen",
@@ -2424,7 +2414,8 @@
    "district_ids": [
     15
    ],
-   "municipality": "Rudersdal"
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "Holte Skole",
@@ -2452,11 +2443,10 @@
    "name": "Sankt Knud Lavard Skole",
    "lat": 55.7753647,
    "lon": 12.5064404,
-   "public": true,
+   "public": false,
    "website": null,
    "osm": "way/785401642",
    "tags": {},
-   "web": {},
    "facilities": [
     {
      "type": "Football pitch",
@@ -2561,25 +2551,13 @@
    ]
   },
   {
-   "name": "Raadvad Naturskole",
-   "lat": 55.8061171,
-   "lon": 12.5601984,
-   "public": true,
-   "website": null,
-   "osm": "way/858446777",
-   "tags": {},
-   "web": {},
-   "facilities": []
-  },
-  {
    "name": "Lyngby Private Skole",
    "lat": 55.770728,
    "lon": 12.5009252,
-   "public": true,
+   "public": false,
    "website": null,
    "osm": "way/863023128",
    "tags": {},
-   "web": {},
    "facilities": []
   },
   {
@@ -2695,7 +2673,12 @@
      "name": "Birkerød Skoles idrætshal",
      "m": 50
     }
-   ]
+   ],
+   "district_ids": [
+    14
+   ],
+   "municipality": "Rudersdal",
+   "photos": []
   },
   {
    "name": "Herlev Privatskole",
@@ -2737,7 +2720,8 @@
    "district_ids": [
     17
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Per Gyrum Skolen",
@@ -2798,7 +2782,8 @@
    "district_ids": [
     18
    ],
-   "municipality": "Gladsaxe"
+   "municipality": "Gladsaxe",
+   "photos": []
   },
   {
    "name": "Skolen ved Radiomarken",
@@ -2853,7 +2838,8 @@
    "district_ids": [
     11
    ],
-   "municipality": "Hørsholm"
+   "municipality": "Hørsholm",
+   "photos": []
   },
   {
    "name": "Michael Skolen",
@@ -2957,11 +2943,10 @@
    "name": "Busses Skole",
    "lat": 55.7451923,
    "lon": 12.5223965,
-   "public": true,
+   "public": false,
    "website": null,
    "osm": "relation/7158500",
    "tags": {},
-   "web": {},
    "facilities": []
   },
   {
