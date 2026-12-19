@@ -302,7 +302,7 @@ function filterBar() {
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
   const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);
-  renderSchools(document.getElementById("schools"), live, { esc, kr, km }, () => state.mode === "schools" && render());
+  renderSchools(document.getElementById("schools"), live, { esc, kr, km, all: state.listings }, () => state.mode === "schools" && render());
 }
 
 function renderAccess() {

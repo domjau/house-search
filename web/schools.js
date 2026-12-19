@@ -266,6 +266,16 @@ export function renderSchools(target, listings, h, rerender) {
     Promise.all([loadSchools(), loadLeaflet()]).then(rerender, () => { S.err = "Could not load the map."; rerender(); });
     return;
   }
+  if (!S.areasDone && h.all?.length) {
+    // Area names people use (Valby, Værløse, Kongens Lyngby...): the post town of the nearest house we know of.
+    for (const sc of S.schools) {
+      if (sc.area) continue;
+      let best = null;
+      for (const x of h.all) { if (!x.lat) continue; const m = metres(sc.lat, sc.lon, x.lat, x.lon); if (!best || m < best.m) best = { m, city: x.city }; }
+      if (best && best.m < 2000) sc.areaName = best.city;
+    }
+    S.areasDone = true;
+  }
   const rows = ranked(listings);
   const sel = S.selected && S.byId[S.selected];
   const hasGrades = S.schools.some((s) => s.grades);
