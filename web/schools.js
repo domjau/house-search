@@ -196,7 +196,22 @@ function schoolCard(r, rank, h, open) {
   // One row per measure: a 0-100 track of where the school sits among all Danish public schools (right = better).
   // One block per measure: two bars on the same scale, "This school" and "Denmark average", plus a plain verdict.
   const SCALE = { exams: [0, 12], wellbeing: [1, 5], calm: [1, 5], social: [1, 5], learning: [1, 5] };
+  const STYLE = "tiles"; // "bars" or "tiles"
+  const LOWER_BETTER = { absence: true, ppt: true };
+  const tileRow = (label, key, raw, unit, hint, digits = 1) => {
+    if (raw == null) return "";
+    const avg = N[key]?.avg;
+    const diff = avg == null ? null : raw - avg;
+    const good = diff == null ? null : LOWER_BETTER[key] ? diff < 0 : diff > 0;
+    const even = diff != null && Math.abs(diff) < (digits ? 0.05 : 0.5);
+    const tip = `${label}: this school ${dk(raw, digits)}${unit}, Danish average ${dk(avg, digits)}${unit}`;
+    return `<div class="stile" title="${esc(tip)}"><span class="sl">${label}</span><b class="sn">${dk(raw, digits)}${unit}</b>
+      ${avg != null ? `<span class="sv">Denmark avg ${dk(avg, digits)}${unit}</span>` : ""}
+      ${diff != null ? `<span class="schip ${even ? "even" : good ? "good" : "bad"}">${even ? "same as average" : `${diff > 0 ? "+" : "−"}${dk(Math.abs(diff), digits)} · ${good ? "better" : "worse"}`}</span>` : ""}
+      ${hint ? `<small class="sh">${hint}</small>` : ""}</div>`;
+  };
   const row = (label, key, raw, unit, hint, digits = 1) => {
+    if (STYLE === "tiles") return tileRow(label, key, raw, unit, hint, digits);
     if (P[key] == null || raw == null) return "";
     const [verdict, cls] = tier(P[key], N[key]?.avg_pct ?? 50);
     const avg = N[key]?.avg;
@@ -229,8 +244,8 @@ function schoolCard(r, rank, h, open) {
   }
   const facts = `
     ${g?.score_rank ? `<div class="hero"><div class="big">#${g.score_rank}</div><div><b>in Denmark overall</b><small>of ${g.of} public schools · exams count 70%, well-being 30%</small></div></div>` : '<p class="muted">No published exam results for this school.</p>'}
-    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>dark bar = this school · grey bar = average of all Danish public schools</small></div>
-    <div class="cmps">
+    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>big number = this school · small line = average of all Danish public schools</small></div>
+    <div class="${STYLE === "tiles" ? "stiles" : "cmps"}">
       ${row("Exam average", "exams", g?.avg, "", `9th grade ${esc(g?.year || "")} · scale up to 12`)}
       ${row("Well-being", "wellbeing", wb["Generel trivsel"], "/5", "pupil survey, 1–5")}
       ${row("Calm in class", "calm", wb["Ro og orden"], "/5", "")}
