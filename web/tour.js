@@ -125,6 +125,11 @@ const CHAPTERS = [
     ["School vs Danish average", "Each measure is a dot against a grey tick for the Danish average. Green is better, orange is worse."],
     ["Filter schools", "By town or bydel, S-train station, rank, well-being, SFO, pools, and whether you can both bike to work."],
   ] },
+  { id: "data", n: "—", t: "Where the numbers come from", s: "Open data, credited", items: [
+    ["Bike times", "Real bike routes on OpenStreetMap roads and cycle paths, calculated with the open-source OSRM router (FOSSGIS server), at 16 km/h. Map data © OpenStreetMap contributors."],
+    ["Schools", "Exam results, well-being, absence and teachers from uddannelsesstatistik.dk (Ministry of Children and Education). Districts from GeoFA."],
+    ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap."],
+  ] },
   { id: "email", n: "06", t: "Morning email", s: "Only the houses worth your coffee", items: [
     ["Every day at 06:00", "New houses, price drops and sold prices, but only where the district school is in Denmark's top 100."],
     ["Everything on the card", "School rank, S-train, noise and both bike times are in the email too."],

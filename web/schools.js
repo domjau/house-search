@@ -284,7 +284,7 @@ function schoolCard(r, rank, h, open) {
     <div class="tiles">
       <div class="tile"><span>Pupils</span><b>${s.pupils ? s.pupils.toLocaleString("da-DK") : "–"}</b>${N.pupils ? `<small>DK avg ${N.pupils.avg.toLocaleString("da-DK")}</small>` : ""}</div>
       <div class="tile"><span>SFO</span><b>${s.web?.sfo ? "Yes" : "?"}</b><small>${s.web?.sfo ? "after-school care" : "not on website"}</small></div>
-      ${schoolBike(s) ? `<div class="tile"><span>Bike to work</span><b>${schoolBike(s).map((m) => `<span class="bk ${S.help.bikeTier(m)}">${m} min</span>`).join(" · ")}</b><small>${S.help.WORK.map((w) => esc(w.place)).join(" · ")} from the school</small></div>` : ""}
+      ${schoolBike(s) ? `<div class="tile"><span>Bike to work</span><b>${schoolBike(s).map((m) => `<span class="bk ${S.help.bikeTier(m)}">${m} min</span>`).join(" · ")}</b><small>≈ ${S.help.WORK.map((w) => esc(w.place)).join(" · ")} from the school</small></div>` : ""}
       ${s.station ? `<div class="tile"><span>S-train</span><b>${esc(s.station.name)}</b><small>${Math.max(1, Math.round((s.station.m * 1.3) / 80))} min walk</small></div>` : ""}
     </div>`;
   const pills = [...(s.web?.highlights || []).map((x) => `<span class="pill hi">${esc(x)}</span>`),

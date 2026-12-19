@@ -9,7 +9,7 @@ import json
 import os
 import sys
 
-from . import boligsiden, config, geo, notify
+from . import boligsiden, config, geo, notify, route
 
 
 def matches(row):
@@ -44,6 +44,7 @@ def fetch_all():
             rows[row["id"]] = row
             n += 1
         print(f"{m}{' ' + ','.join(zips) if zips else ''}: {n} listings")
+    route.bike_all(list(rows.values()))
     return rows
 
 

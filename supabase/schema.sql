@@ -61,3 +61,6 @@ grant update (display_name) on public.members to authenticated;
 alter table public.votes replica identity full;
 alter table public.comments replica identity full;
 alter publication supabase_realtime add table public.comments, public.votes;
+
+-- Real bike routes to the workplaces (OSRM bicycle profile), filled by the scanner.
+alter table public.listings add column if not exists bike jsonb;  -- [{"who","place","m","min"}]

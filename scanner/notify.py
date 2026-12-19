@@ -125,6 +125,8 @@ def top_label(rank):
 
 def bike_times(h):
     """Estimated bike minutes to each workplace: straight line x 1.3, at config.BIKE_KMH."""
+    if h.get("bike"):
+        return [(b["who"], b["min"]) for b in h["bike"]]
     if h.get("lat") is None or h.get("lon") is None:
         return []
     out = []

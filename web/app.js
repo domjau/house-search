@@ -32,7 +32,12 @@ const BIKE_KMH = 16, BIKEABLE = 25, BIKE_PERFECT = 15;
 // Bike tiers: up to 15 min perfect (green), up to 25 min ok (amber), longer is red.
 const bikeTier = (m) => (m <= BIKE_PERFECT ? "perfect" : m <= BIKEABLE ? "okish" : "far");
 function crowM(a, b, c, d) { const R = 6371e3, r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r; return Math.hypot(x, y) * R; }
-const bikeTimes = (h) => (h.lat == null ? null : WORK.map((w) => Math.max(1, Math.round((crowM(h.lat, h.lon, w.lat, w.lon) * 1.3) / 1000 / BIKE_KMH * 60))));
+// Real bike route from the scanner (OSRM bicycle profile on OpenStreetMap) when we have it; otherwise straight line x 1.3.
+const bikeTimes = (h) => {
+  if (Array.isArray(h.bike) && h.bike.length) return WORK.map((w) => h.bike.find((b) => b.who === w.who)?.min ?? null).map((m, i) => m ?? Math.max(1, Math.round((crowM(h.lat, h.lon, WORK[i].lat, WORK[i].lon) * 1.3) / 1000 / BIKE_KMH * 60)));
+  return h.lat == null ? null : WORK.map((w) => Math.max(1, Math.round((crowM(h.lat, h.lon, w.lat, w.lon) * 1.3) / 1000 / BIKE_KMH * 60)));
+};
+const bikeKm = (h, i) => (Array.isArray(h.bike) ? h.bike.find((b) => b.who === WORK[i].who)?.m : null);
 const bikeWorst = (h) => { const t = bikeTimes(h); return t ? Math.max(...t) : null; };
 const PERFECT = { bikeMax: BIKEABLE, schoolTop: 25, stationMax: 1500 };
 const isPerfect = (f) => Object.entries(PERFECT).every(([k, v]) => f[k] === v);
@@ -352,7 +357,7 @@ function infoRows(h) {
     rows.push(zrow({ label: "S-train", sub: `${esc(h.station_name)} St. · ${km(h.station_m)}`, value: `${w} min<small>walk</small>`, v: w, lo: 0, hi: 30, zones: [[10, "perfect"], [20, "okish"], [30, "far"]] }));
   }
   const t = bikeTimes(h);
-  if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: `to ${esc(wk.place)}`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]] })));
+  if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: bikeKm(h, i) ? `to ${esc(wk.place)} · ${km(bikeKm(h, i))} route` : `to ${esc(wk.place)} · estimate`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]] })));
   if (h.noise_db != null) {
     const db = h.noise_db === 0 ? 50 : h.noise_db + 2;
     rows.push(zrow({ label: "Road noise", sub: h.noise_db === 0 ? "quiet street" : "Lden at the address", value: h.noise_db === 0 ? "< 55<small>dB</small>" : `${h.noise_db}–${h.noise_db + 4}<small>dB</small>`, v: db, lo: 45, hi: 75, zones: [[55, "perfect"], [60, "okish"], [75, "far"]] }));
