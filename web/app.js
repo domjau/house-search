@@ -36,6 +36,7 @@ function passes(h) {
   return true;
 }
 function changedFilters() { return Object.keys(DEFAULT_FILTERS).filter((k) => JSON.stringify(state.f[k]) !== JSON.stringify(DEFAULT_FILTERS[k])).length; }
+const dk1 = (v) => Number(v).toFixed(1).replace(".", ",");
 function topLabel(rank) { for (const n of [10, 25, 50, 100, 200]) if (rank <= n) return "Top " + n; return null; }
 
 // ---------- helpers ----------
@@ -209,7 +210,7 @@ function post(h) {
   const noiseCls = h.noise_db >= 60 ? "warn" : "";
   const sc = schoolOf(h)?.grades;
   const school = h.school_name
-    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${rankOf(h) ? ` · <b>#${rankOf(h)}</b> in Denmark${topLabel(rankOf(h)) ? ` <span class="toprank">${topLabel(rankOf(h))}</span>` : ""}` : ""}${sc?.avg ? " · exams " + sc.avg.toFixed(1) : ""}${schoolOf(h)?.wellbeing?.["Generel trivsel"] ? " · well-being " + schoolOf(h).wellbeing["Generel trivsel"].toFixed(1) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)}, ${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
+    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${topLabel(rankOf(h)) ? ` <span class="toprank">${topLabel(rankOf(h))} in DK</span>` : ""}${rankOf(h) ? `<br><span class="sline"><b>#${rankOf(h)}</b> of ${sc?.of || "?"} public schools${sc?.avg ? " · exams " + dk1(sc.avg) : ""}${schoolOf(h)?.wellbeing?.["Generel trivsel"] ? " · well-being " + dk1(schoolOf(h).wellbeing["Generel trivsel"]) + "/5" : ""}</span>` : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)}, ${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
     : '<span class="muted">not found</span>';
   const sold = isSold(h);
   const no = noes(h.id);

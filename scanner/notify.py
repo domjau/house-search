@@ -67,6 +67,7 @@ def _card(h, kind, extra=None):
     else:
         price = f'<div style="font:600 22px/1.25 {FONT};color:{INK};letter-spacing:-.01em">{kr(h.get("price"))}</div>'
 
+    school = school_block(h)
     facts = " · ".join(x for x in [
         f"{h['living_area']} m²" if h.get("living_area") else None,
         f"{h['rooms']} rooms" if h.get("rooms") else None,
@@ -99,12 +100,38 @@ def _card(h, kind, extra=None):
       <div style="height:12px;line-height:12px">&nbsp;</div>
       {price}
       <div style="font:400 13px/1.5 {FONT};color:{INK2};padding:4px 0 10px">{e(facts)}</div>
+      {school}
       <div>{pills}</div>
       <div style="height:8px;line-height:8px">&nbsp;</div>
       <a href="{e(h['url'])}" style="font:600 13px/1.4 {FONT};color:{INK};text-decoration:underline">Open listing →</a>
     </td></tr>
   </table>
 </td></tr>"""
+
+
+def top_label(rank):
+    for n in (10, 25, 50, 100, 200):
+        if rank and rank <= n:
+            return f"Top {n} in Denmark"
+    return None
+
+
+def school_block(h):
+    """How good the district school is, in one glance."""
+    if not h.get("school_name"):
+        return ""
+    rank, of = h.get("school_rank"), h.get("school_rank_of")
+    dk = lambda v: f"{float(v):.1f}".replace(".", ",")
+    bits = [f"#{rank} of {of} public schools" if rank and of else None,
+            f"exams {dk(h['school_grade'])}" if h.get("school_grade") else None,
+            f"well-being {dk(h['school_wellbeing'])}/5" if h.get("school_wellbeing") else None,
+            f"{max(1, round(h['school_walk_m'] / 80))} min walk" if h.get("school_walk_m") else None]
+    label = top_label(rank)
+    tag = (f'<span style="display:inline-block;font:600 11px/1 {FONT};color:#ffffff;background:{OK};border-radius:6px;padding:4px 7px;margin-left:6px;vertical-align:1px">{e(label.upper())}</span>'
+           if label else "")
+    return (f'<div style="background:{BG};border-radius:10px;padding:10px 12px;margin:0 0 10px">'
+            f'<div style="font:600 13px/1.4 {FONT};color:{INK}">School: {e(h["school_name"])}{tag}</div>'
+            f'<div style="font:400 12px/1.5 {FONT};color:{MUTE}">{e(" · ".join(b for b in bits if b))}</div></div>')
 
 
 def _section(title, count_text, cards):
@@ -167,7 +194,7 @@ def build(new, drops, sold, site_url, today=None):
   </td></tr>
   <tr><td style="padding:26px 0 8px">
     <div style="font:600 26px/1.25 {FONT};color:{INK};letter-spacing:-.02em">{e(summary[0].upper() + summary[1:])}</div>
-    <div style="font:400 14px/1.55 {FONT};color:{MUTE};padding-top:6px">Matching your search: up to 8 million kr, 100 m²+, 3+ bedrooms, within 1,5 km of an S-train station.</div>
+    <div style="font:400 14px/1.55 {FONT};color:{MUTE};padding-top:6px">Matching your search: up to 8 million kr, 100 m²+, 3+ bedrooms, within 1,5 km of an S-train station, and the district school is in Denmark's top 100.</div>
     <div style="height:18px;line-height:18px">&nbsp;</div>{button}
     <div style="height:18px;line-height:18px">&nbsp;</div>
   </td></tr>

@@ -35,7 +35,11 @@ def fetch_all():
             school, row["school_walk_m"] = geo.district_school(row["lat"], row["lon"])
             row["school_name"] = school and school["name"]
             row["school_id"] = school and school["osm"]
-            row["school_grade"] = school and (school.get("grades") or {}).get("avg")
+            g = (school or {}).get("grades") or {}
+            row["school_grade"] = g.get("avg")
+            row["school_rank"] = g.get("score_rank") or g.get("rank")
+            row["school_rank_of"] = g.get("of")
+            row["school_wellbeing"] = ((school or {}).get("wellbeing") or {}).get("Generel trivsel")
             row["matches"] = matches(row)
             rows[row["id"]] = row
             n += 1
@@ -53,7 +57,7 @@ def main(argv=None):
     if args.test_email:
         from .supa import Supa
         db = Supa()
-        sample = db.select("listings", select="*", matches="eq.true", gone_at="is.null", order="first_seen.desc", limit="3")
+        sample = db.select("listings", select="*", matches="eq.true", gone_at="is.null", school_rank=f"lte.{config.EMAIL_SCHOOL_TOP}", order="school_rank.asc", limit="3")
         to = [m["email"] for m in db.select("members", select="email")]
         notify.send(to, "Sample: " + notify.subject(sample, [], []), notify.build(sample, [], [], os.environ.get("SITE_URL", "")))
         return 0
@@ -71,7 +75,7 @@ def main(argv=None):
     run = db.insert("scan_runs", {})
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     try:
-        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m,matches")}
+        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m,matches,school_name,school_rank,school_rank_of,school_grade,school_wellbeing,school_walk_m")}
         new, drops, upserts = [], [], []
         for r in rows.values():
             old = existing.get(r["id"])
@@ -111,8 +115,11 @@ def main(argv=None):
 
         first_run = not existing
         new_matching = [r for r in new if r["matches"] and (r.get("days_on_market") or 0) <= 14]
-        drops = [(r, d) for r, d in drops if r["matches"]]
-        sold = [o for o in sold if o.get("matches", True)]
+        # The email only carries houses whose district school is a top school (see config.EMAIL_SCHOOL_TOP).
+        top = lambda h: (h.get("school_rank") or 10**6) <= config.EMAIL_SCHOOL_TOP
+        new_matching = [r for r in new_matching if top(r)]
+        drops = [(r, d) for r, d in drops if r["matches"] and top(r)]
+        sold = [o for o in sold if o.get("matches", True) and top(o)]
         print(f"new: {len(new_matching)}, price drops: {len(drops)}, gone: {len(gone_now)}, sold: {len(sold)}")
 
         if first_run:
