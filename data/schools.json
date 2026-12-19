@@ -66,6 +66,8 @@
     },
     "rank": 56,
     "of": 817,
+    "score": 93,
+    "score_rank": 48,
     "official_name": "Skolen på Nyelandsvej"
    },
    "pupils": 829,
@@ -86,7 +88,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Business_School,_Solbjerg_Plads.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Trekronergade Freinetskole",
@@ -260,6 +282,8 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 91,
+    "score_rank": 57,
     "official_name": "Christianshavns Skole"
    },
    "pupils": 796,
@@ -270,7 +294,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Christianshavn,_Copenhagen,_Denmark_-_panoramio_(6).jpg",
      "credit": "L-BBE"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Fabrikken",
@@ -522,6 +566,8 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Skolen ved Bulowsvej"
    },
    "pupils": 950,
@@ -547,7 +593,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_(43624717004).jpg",
      "credit": "Jorge Franganillo"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Det musiske kompagni",
@@ -596,10 +662,32 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Kirkebakkeskolen"
    },
    "pupils": 758,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hjuldamperen",
@@ -950,6 +1038,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Skolen på Strandboulevarden"
    },
    "pupils": 534,
@@ -975,7 +1065,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Togbus_on_Strandboulevarden_02.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Unord",
@@ -1018,10 +1128,32 @@
     },
     "rank": 516,
     "of": 817,
+    "score": 34,
+    "score_rank": 619,
     "official_name": "Nordskolen"
    },
    "pupils": 951,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Københavns Professionshøjskole",
@@ -1195,10 +1327,32 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 64,
+    "score_rank": 306,
     "official_name": "Jetsmark Skole"
    },
    "pupils": 539,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Østerbro Lilleskole",
@@ -1296,10 +1450,32 @@
     },
     "rank": 56,
     "of": 817,
+    "score": 93,
+    "score_rank": 48,
     "official_name": "Frederiksberg Skole"
    },
    "pupils": 690,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "European School Copenhagen",
@@ -1447,10 +1623,32 @@
     },
     "rank": 516,
     "of": 817,
+    "score": 34,
+    "score_rank": 619,
     "official_name": "Nordskolen"
    },
    "pupils": 951,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bagsværd Kostskole",
@@ -1510,11 +1708,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 77,
+    "score_rank": 188,
     "official_name": "Fredensborg Skole"
    },
    "pupils": 761,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ole Rømer Skolen Selsmosen",
@@ -1567,6 +1787,8 @@
     },
     "rank": 516,
     "of": 817,
+    "score": 45,
+    "score_rank": 504,
     "official_name": "Skolen ved Dybbølsbro"
    },
    "pupils": 579,
@@ -1592,7 +1814,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_stop_at_Dybb%C3%B8lsbro_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Niels Brock - EUX",
@@ -1897,10 +2139,32 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 41,
+    "score_rank": 547,
     "official_name": "Slangerup Skole"
    },
    "pupils": 728,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2021/2022"
+   }
   },
   {
    "name": "Ørestad Friskole",
@@ -1986,11 +2250,33 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 71,
+    "score_rank": 239,
     "official_name": "Kastrupgårdsskolen"
    },
    "pupils": 592,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Korsvejens Skole",
@@ -2047,6 +2333,8 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Korsvejens Skole"
    },
    "pupils": 391,
@@ -2057,7 +2345,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg",
      "credit": "Kim Bach"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 10.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skottegårdsskolen",
@@ -2104,11 +2412,33 @@
     },
     "rank": 348,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Skottegårdsskolen"
    },
    "pupils": 440,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 12.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 68.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Marie Kruses Skole",
@@ -2153,11 +2483,29 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 25,
+    "score_rank": 693,
     "official_name": "Kirsebærhavens Skole"
    },
    "pupils": 448,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.9,
+    "year": "2025/2026"
+   }
   },
   {
    "name": "Nørre Fælled Skole",
@@ -2197,6 +2545,8 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Nørre Fælled Skole"
    },
    "pupils": 382,
@@ -2207,7 +2557,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rre_F%C3%A6lled_Skole.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Risbjergskolen",
@@ -2252,11 +2622,33 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Risbjergskolen"
    },
    "pupils": 800,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen på Duevej",
@@ -2297,11 +2689,33 @@
     },
     "rank": 31,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Skolen på Duevej"
    },
    "pupils": 860,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lindevangskolen",
@@ -2348,6 +2762,8 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 77,
+    "score_rank": 188,
     "official_name": "Lindevangskolen"
    },
    "pupils": 733,
@@ -2363,7 +2779,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lindevangsskolen.jpg",
      "credit": "Erik Nicolaisen Høy"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ingrid Jespersens Gymnasieskole",
@@ -2454,11 +2890,33 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Dansborgskolen"
    },
    "pupils": 741,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Strandparkskolen",
@@ -2495,10 +2953,32 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 53,
+    "score_rank": 422,
     "official_name": "Strandskolen"
    },
    "pupils": 654,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Grønnemose Skole",
@@ -2545,11 +3025,33 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Grønnemose Skole"
    },
    "pupils": 780,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Stengårdsskolen",
@@ -2604,10 +3106,32 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 25,
+    "score_rank": 693,
     "official_name": "Tinderhøj Skole"
    },
    "pupils": 538,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.4,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 63.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ellebjerg Skole",
@@ -2648,11 +3172,33 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Ellebjerg Skole"
    },
    "pupils": 621,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Esajasskolen",
@@ -2705,9 +3251,31 @@
     },
     "rank": 709,
     "of": 817,
+    "score": 29,
+    "score_rank": 663,
     "official_name": "Brøndby Strand Skole"
    },
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Mølleholmskolen",
@@ -2754,11 +3322,33 @@
     },
     "rank": 746,
     "of": 817,
+    "score": 8,
+    "score_rank": 804,
     "official_name": "Mølleholmskolen"
    },
    "pupils": 653,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.7,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.4
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Korsager Skole",
@@ -2799,11 +3389,33 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 76,
+    "score_rank": 203,
     "official_name": "Korsager Skole"
    },
    "pupils": 794,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen på La Cours Vej",
@@ -2850,6 +3462,8 @@
     },
     "rank": 348,
     "of": 817,
+    "score": 70,
+    "score_rank": 251,
     "official_name": "Skolen på La Cours Vej"
    },
    "pupils": 734,
@@ -2860,7 +3474,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:NKT_headquarters_(La_Cours_Vej)_01.jpg",
      "credit": "Ramblersen2"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Holmeagerskolen",
@@ -2901,11 +3535,33 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Holmeagerskolen"
    },
    "pupils": 648,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Krogårdskolen",
@@ -2952,11 +3608,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Krogårdskolen"
    },
    "pupils": 648,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vadgård Skole",
@@ -3003,11 +3681,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 71,
+    "score_rank": 239,
     "official_name": "Vadgård Skole"
    },
    "pupils": 626,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Mosedeskolen",
@@ -3048,6 +3748,8 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 57,
+    "score_rank": 373,
     "official_name": "Mosedeskolen"
    },
    "pupils": 768,
@@ -3058,7 +3760,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Mosede_kirke_(Greve).JPG",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Måløvhøj Skole",
@@ -3153,6 +3875,8 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Stengård Skole"
    },
    "pupils": 548,
@@ -3178,7 +3902,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_08.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Brøndby Strand Skole",
@@ -3215,7 +3959,29 @@
     },
     "rank": 709,
     "of": 817,
+    "score": 29,
+    "score_rank": 663,
     "official_name": "Brøndby Strand Skole"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.8,
+    "year": "2022/2023"
    }
   },
   {
@@ -3258,11 +4024,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 60,
+    "score_rank": 340,
     "official_name": "Frederiksborg Byskole"
    },
    "pupils": 746,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kvikmarkens Privatskole",
@@ -3310,10 +4098,32 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Nordregårdsskolen"
    },
    "pupils": 354,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Albertslund lille skole",
@@ -3415,6 +4225,8 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 76,
+    "score_rank": 203,
     "official_name": "Nørrebro Park Skole"
    },
    "pupils": 714,
@@ -3440,7 +4252,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rrebro_Park_Skole_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Nyager Skole",
@@ -3483,10 +4315,32 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 45,
+    "score_rank": 504,
     "official_name": "Nyager Skole"
    },
    "pupils": 776,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 78.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sønderkærskolen",
@@ -3523,10 +4377,32 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Sønderbroskolen"
    },
    "pupils": 565,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Egholmskolen",
@@ -3567,11 +4443,33 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 44,
+    "score_rank": 526,
     "official_name": "Egholmskolen"
    },
    "pupils": 912,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hillerød Vest Skolen Afdeling Ålholm",
@@ -3612,11 +4510,33 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Hillerød Vest Skolen"
    },
    "pupils": 792,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Gildbroskolen",
@@ -3657,11 +4577,33 @@
     },
     "rank": 725,
     "of": 817,
+    "score": 28,
+    "score_rank": 670,
     "official_name": "Gildbroskolen"
    },
    "pupils": 474,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Dragør Skole Nord",
@@ -3731,6 +4673,8 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 65,
+    "score_rank": 290,
     "official_name": "St. Magleby Skole"
    },
    "pupils": 690,
@@ -3756,7 +4700,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:StoreMaglebyHoll%C3%A6nderhallen.jpg",
      "credit": "Beethoven9"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Dragør Skole",
@@ -3807,6 +4771,8 @@
     },
     "rank": 31,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Dragør Skole"
    },
    "pupils": 470,
@@ -3832,7 +4798,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_stop_Drag%C3%B8r_Stationsplads.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Løjtegårdsskolen",
@@ -3884,11 +4870,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Løjtegårdsskolen"
    },
    "pupils": 816,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Nordregårdsskolen",
@@ -3929,11 +4937,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Nordregårdsskolen"
    },
    "pupils": 354,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovlunde Skole",
@@ -4000,11 +5030,33 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 53,
+    "score_rank": 422,
     "official_name": "Herstedøster Skole"
    },
    "pupils": 872,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 4.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hillerødsholmskolen",
@@ -4046,11 +5098,33 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Hillerødsholmskolen"
    },
    "pupils": 687,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Brøndbyøster Skole",
@@ -4091,9 +5165,27 @@
     },
     "rank": 661,
     "of": 817,
+    "score": 22,
+    "score_rank": 724,
     "official_name": "Brøndbyøster Skole"
    },
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.7,
+    "year": "2025/2026"
+   }
   },
   {
    "name": "Grundtvigs Højskole",
@@ -4146,11 +5238,33 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Ravnsholtskolen"
    },
    "pupils": 506,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vibeholmskolen",
@@ -4192,11 +5306,33 @@
     },
     "rank": 768,
     "of": 817,
+    "score": 24,
+    "score_rank": 711,
     "official_name": "Vibeholmskolen"
    },
    "pupils": 526,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ganløse Skole",
@@ -4272,10 +5408,32 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 65,
+    "score_rank": 290,
     "official_name": "Parkvejens Skole"
    },
    "pupils": 628,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Heerup Skole",
@@ -4319,10 +5477,32 @@
     },
     "rank": 315,
     "of": 817,
+    "score": 70,
+    "score_rank": 251,
     "official_name": "Hellerup Skole"
    },
    "pupils": 440,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Rødkilde Skole",
@@ -4369,11 +5549,33 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Rødkilde Skole"
    },
    "pupils": 704,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Fløng Skole",
@@ -4420,6 +5622,8 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Fløng Skole"
    },
    "pupils": 704,
@@ -4445,7 +5649,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:06-02-26-d4_Fl%C3%B8ng_(H%C3%B8je_Taastrup).jpg",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hedehusene Skole",
@@ -4504,11 +5728,33 @@
     },
     "rank": 725,
     "of": 817,
+    "score": 16,
+    "score_rank": 763,
     "official_name": "Arenaskolen"
    },
    "pupils": 417,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 10.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vedbæk Skole",
@@ -4565,6 +5811,8 @@
     },
     "rank": 16,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Vedbæk Skole"
    },
    "pupils": 484,
@@ -4575,7 +5823,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:DSB-Kleinstadtbahnh%C3%B6fe_Bahnhof_Vedb%C3%A6k_am_2_843119.jpg",
      "credit": "Kurt Rasmussen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bakkegårdsskolen",
@@ -4616,6 +5884,8 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Bakkegårdsskolen"
    },
    "pupils": 732,
@@ -4631,7 +5901,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_2.jpg",
      "credit": "Henrik Johansen from Vangede, Denmark"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Katrinedals Skole",
@@ -4672,11 +5962,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Katrinedals Skole"
    },
    "pupils": 917,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Engelsborgskolen",
@@ -4728,6 +6040,8 @@
     },
     "rank": 5,
     "of": 817,
+    "score": 97,
+    "score_rank": 11,
     "official_name": "Engelsborgskolen"
    },
    "pupils": 912,
@@ -4753,7 +6067,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Engelsborgskolen_02.jpg",
      "credit": "Ramblersen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sengeløse Skole",
@@ -4794,11 +6128,33 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Sengeløse Skole"
    },
    "pupils": 463,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 97.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tre Falke Skolen",
@@ -4845,10 +6201,32 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Tre Falke Skolen"
    },
    "pupils": 318,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 10.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Rude Skov Skole",
@@ -4905,6 +6283,8 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 83,
+    "score_rank": 141,
     "official_name": "Rude Skov Skole"
    },
    "pupils": 647,
@@ -4915,7 +6295,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:H%C3%B8sterk%C3%B8b_Skole.JPG",
      "credit": "Niels Orbesen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovbrynet Skole",
@@ -4962,6 +6362,8 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 60,
+    "score_rank": 340,
     "official_name": "Skovbrynet skole"
    },
    "pupils": 400,
@@ -4972,7 +6374,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
      "credit": "Kjeld Johansen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 78.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 8.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Engskolen",
@@ -5030,11 +6452,29 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 45,
+    "score_rank": 504,
     "official_name": "Kildegårdskolen"
    },
    "pupils": 774,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "qualified_teachers": {
+    "value": 91.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ravnholm Skole",
@@ -5081,11 +6521,33 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Ravnholm Skole"
    },
    "pupils": 826,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 76.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Utterslev Skole",
@@ -5134,6 +6596,8 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 71,
+    "score_rank": 239,
     "official_name": "Utterslev Skole"
    },
    "pupils": 628,
@@ -5144,7 +6608,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skoleholdervej_i_Nordvestkvarteret.JPG",
      "credit": "Toxophilus"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ørestad Skole",
@@ -5214,7 +6698,27 @@
    },
    "pupils": 537,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.4,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 99.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Amager Lille Skole",
@@ -5266,11 +6770,33 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 91,
+    "score_rank": 57,
     "official_name": "Lillevang Skole"
    },
    "pupils": 726,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.4,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 3.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Engholmskolen",
@@ -5311,6 +6837,8 @@
     },
     "rank": 9,
     "of": 817,
+    "score": 99,
+    "score_rank": 5,
     "official_name": "Engholmskolerne"
    },
    "pupils": 715,
@@ -5321,7 +6849,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:EngholmkirkenAlleroed.jpg",
      "credit": "Storgaard"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 4.0,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 0.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovvangskolen",
@@ -5358,10 +6906,32 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 57,
+    "score_rank": 373,
     "official_name": "Skovvangskolen"
    },
    "pupils": 549,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kongevejsskolen",
@@ -5404,10 +6974,32 @@
     },
     "rank": 14,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Kongevejens Skole"
    },
    "pupils": 663,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Reerslev Skole",
@@ -5487,11 +7079,33 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 65,
+    "score_rank": 290,
     "official_name": "Skelgårdsskolen"
    },
    "pupils": 864,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 100.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "UCC",
@@ -5569,11 +7183,33 @@
     },
     "rank": 56,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Hanssted Skole"
    },
    "pupils": 522,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ålholm Skole",
@@ -5614,6 +7250,8 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 38,
+    "score_rank": 578,
     "official_name": "Ålholm Skole"
    },
    "pupils": 592,
@@ -5639,7 +7277,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%85lholm_Station_05.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Søndermarkskolen",
@@ -5680,6 +7338,8 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 60,
+    "score_rank": 340,
     "official_name": "Søndermarkskolen"
    },
    "pupils": 627,
@@ -5695,7 +7355,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Johannesskolen.jpg",
      "credit": "Lhademmor"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lykkebo Skole",
@@ -5722,6 +7402,8 @@
     },
     "rank": 791,
     "of": 817,
+    "score": 11,
+    "score_rank": 791,
     "official_name": "Lykkebo Skole"
    },
    "pupils": 572,
@@ -5737,7 +7419,23 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_02.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 99.3,
+    "year": "2025/2026"
+   }
   },
   {
    "name": "Damhusengens Skole",
@@ -5784,9 +7482,31 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Damhusengens Skole"
    },
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lindehøjskole",
@@ -5827,11 +7547,33 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 54,
+    "score_rank": 413,
     "official_name": "Lindehøjskolen"
    },
    "pupils": 887,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vanløse Privatskole",
@@ -5960,6 +7702,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Randersgades Skole"
    },
    "pupils": 284,
@@ -5970,7 +7714,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Randersgades_Skole.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Billedskolen i Tvillingehallen",
@@ -6031,11 +7795,33 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Blågård Skole"
    },
    "pupils": 455,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Avedøre Skole",
@@ -6085,11 +7871,33 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 36,
+    "score_rank": 594,
     "official_name": "Avedøre Skole"
    },
    "pupils": 595,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Torstorp Skole",
@@ -6136,11 +7944,33 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 53,
+    "score_rank": 422,
     "official_name": "Torstorp Skole"
    },
    "pupils": 558,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Charlotteskolen",
@@ -6227,6 +8057,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 82,
+    "score_rank": 144,
     "official_name": "Øster Farimagsgades Skole"
    },
    "pupils": 657,
@@ -6237,7 +8069,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%98ster_Farimagsgades_Skole_03.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Heibergskolen",
@@ -6278,6 +8130,8 @@
     },
     "rank": 4,
     "of": 817,
+    "score": 100,
+    "score_rank": 1,
     "official_name": "Heibergskolen"
    },
    "pupils": 530,
@@ -6293,7 +8147,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 4.2,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Brøndbyvester Skole, Krogagervej",
@@ -6388,10 +8262,32 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Valhøj Skole"
    },
    "pupils": 751,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Frederiksgård Skole",
@@ -6428,10 +8324,32 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 38,
+    "score_rank": 578,
     "official_name": "Frederiks Skole"
    },
    "pupils": 317,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen på Grundtvigsvej",
@@ -6463,6 +8381,8 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Skolen på Grundtvigsvej"
    },
    "pupils": 602,
@@ -6478,7 +8398,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg",
      "credit": "Jens Cederskjold"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Brønshøj Skole",
@@ -6519,6 +8459,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Brønshøj Skole"
    },
    "photos": [
@@ -6542,7 +8484,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Br%C3%B8nsh%C3%B8j_Gadek%C3%A6r.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 100.0,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 14.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Grantofteskolen",
@@ -6606,11 +8568,33 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Gladsaxe Skole"
    },
    "pupils": 692,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Gladsaxe Ungdomsskole",
@@ -6672,11 +8656,33 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Buddinge Skole"
    },
    "pupils": 628,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Grønnemose Skole",
@@ -6713,10 +8719,32 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Grønnemose Skole"
    },
    "pupils": 780,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Gl Hjortespring skole og Kildegårdskolen",
@@ -6840,11 +8868,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Gungehusskolen"
    },
    "pupils": 585,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 8.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Slangerup Skole afdeling Byvang",
@@ -6921,11 +8971,33 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 31,
+    "score_rank": 643,
     "official_name": "Vallensbæk Skole"
    },
    "pupils": 560,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Strandskolen",
@@ -6974,6 +9046,8 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 53,
+    "score_rank": 422,
     "official_name": "Strandskolen"
    },
    "pupils": 654,
@@ -6999,7 +9073,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandskolen_Playground_(254749311).jpeg",
      "credit": "\nOle Kirkeby"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Rygaards Skole",
@@ -7051,11 +9145,33 @@
     },
     "rank": 6,
     "of": 817,
+    "score": 100,
+    "score_rank": 1,
     "official_name": "Tranegårdskolen"
    },
    "pupils": 453,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 6.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Geelsgårdskolen",
@@ -7076,6 +9192,10 @@
      "2010/2011": 6.1
     },
     "official_name": "Egegård Skole"
+   },
+   "pupils_per_teacher": {
+    "value": 11.2,
+    "year": "2010/2011"
    }
   },
   {
@@ -7117,11 +9237,33 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Tove Ditlevsens Skole"
    },
    "pupils": 895,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tove Ditlevsens Skole",
@@ -7158,10 +9300,32 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Tove Ditlevsens Skole"
    },
    "pupils": 895,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Rungsted Skole",
@@ -7207,6 +9371,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 89,
+    "score_rank": 78,
     "official_name": "Rungsted Skole"
    },
    "pupils": 452,
@@ -7227,7 +9393,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rungsted_Kyst_Station,_1897.jpg",
      "credit": "Peter Elfelt"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 9.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 97.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Syvstjerneskolen",
@@ -7274,11 +9460,33 @@
     },
     "rank": 14,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Syvstjerneskolen"
    },
    "pupils": 762,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.7,
+    "year": "2021/2022"
+   }
   },
   {
    "name": "Baltorpskolen - Rugvænget",
@@ -7344,10 +9552,32 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 44,
+    "score_rank": 526,
     "official_name": "Holme Skole"
    },
    "pupils": 498,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovgårdsskolen",
@@ -7394,11 +9624,33 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 94,
+    "score_rank": 42,
     "official_name": "Skovgårdsskolen"
    },
    "pupils": 759,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Frederiksberg Privatskole",
@@ -7451,7 +9703,55 @@
     167
    ],
    "municipality": "København",
-   "photos": []
+   "photos": [],
+   "grades": {
+    "avg": 7.5,
+    "avg3": 7.77,
+    "year": "2025/2026",
+    "history": {
+     "2010/2011": 7.7,
+     "2011/2012": 6.2,
+     "2012/2013": 7.2,
+     "2013/2014": 6.7,
+     "2014/2015": 7.5,
+     "2015/2016": 7.5,
+     "2016/2017": 7.7,
+     "2017/2018": 7.5,
+     "2018/2019": 8.2,
+     "2019/2020": 7.7,
+     "2020/2021": 8.1,
+     "2021/2022": 7.7,
+     "2022/2023": 7.8,
+     "2023/2024": 7.7,
+     "2024/2025": 8.1,
+     "2025/2026": 7.5
+    },
+    "rank": 217,
+    "of": 817,
+    "score": 79,
+    "score_rank": 172,
+    "official_name": "Skolen på Islands Brygge"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Stenløse Fritids & Ungdomsklub",
@@ -7521,6 +9821,8 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 42,
+    "score_rank": 531,
     "official_name": "Valby Skole"
    },
    "pupils": 632,
@@ -7546,7 +9848,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_23_at_Valby_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vigerslev Allés Skole",
@@ -7587,11 +9909,33 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Vigerslev Allés Skole"
    },
    "pupils": 798,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 10.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hanebjerg Skole Afdeling Brødeskov",
@@ -7763,11 +10107,33 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Kirkebjerg Skole"
    },
    "pupils": 963,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vidar Skolen",
@@ -7849,6 +10215,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Lindegårdsskolen"
    },
    "pupils": 314,
@@ -7859,7 +10227,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sankt_Knud_Lavard_Skole.jpg",
      "credit": "Kortved"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 8.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Karlslunde Skole",
@@ -7906,11 +10294,33 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 41,
+    "score_rank": 547,
     "official_name": "Karlslunde Skole"
    },
    "pupils": 410,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Damagerskolen",
@@ -7950,11 +10360,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Damagerskolen"
    },
    "pupils": 468,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "AHI International School",
@@ -8012,11 +10444,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Solvangskolen"
    },
    "pupils": 712,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 68.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.7,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovvangskolen",
@@ -8068,11 +10522,33 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 57,
+    "score_rank": 373,
     "official_name": "Skovvangskolen"
    },
    "pupils": 549,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bagsværd Skole",
@@ -8121,6 +10597,8 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Bagsværd Skole"
    },
    "pupils": 755,
@@ -8131,7 +10609,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_skole.jpg",
      "credit": "Kjeld Johansen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Maglehøjskolen",
@@ -8165,6 +10663,18 @@
      "2023/2024": 7.0
     },
     "official_name": "Humlehøj-Skolen"
+   },
+   "absence": {
+    "value": 6.2,
+    "year": "2023/2024"
+   },
+   "qualified_teachers": {
+    "value": 78.5,
+    "year": "2023/2024"
+   },
+   "pupils_per_teacher": {
+    "value": 10.0,
+    "year": "2022/2023"
    }
   },
   {
@@ -8212,11 +10722,33 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 41,
+    "score_rank": 547,
     "official_name": "Lyngholmskolen"
    },
    "pupils": 523,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 74.6,
+    "year": "2023/2024"
+   },
+   "pupils_per_teacher": {
+    "value": 11.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Stavnsholtskolen",
@@ -8263,11 +10795,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 71,
+    "score_rank": 239,
     "official_name": "Stavnsholtskolen"
    },
    "pupils": 554,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Boesagerskolen",
@@ -8308,11 +10862,29 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Boesagerskolen"
    },
    "pupils": 906,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.5,
+    "year": "2025/2026"
+   }
   },
   {
    "name": "Slagslunde Skole",
@@ -8370,11 +10942,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Hedelyskolen"
    },
    "pupils": 711,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ishøj Skole",
@@ -8421,11 +11015,33 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Ishøj Skole"
    },
    "pupils": 309,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 97.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kornmarkskolen Afdeling Lille Lyngby",
@@ -8494,11 +11110,33 @@
     },
     "rank": 768,
     "of": 817,
+    "score": 24,
+    "score_rank": 711,
     "official_name": "Strandgårdskolen"
    },
    "pupils": 445,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 7.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hareskov Skole",
@@ -8545,6 +11183,8 @@
     },
     "rank": 6,
     "of": 817,
+    "score": 100,
+    "score_rank": 1,
     "official_name": "Hareskov Skole"
    },
    "pupils": 788,
@@ -8560,7 +11200,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hareskov_Station_08.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.3,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 5.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Syvstjerneskolen",
@@ -8597,10 +11257,32 @@
     },
     "rank": 14,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Syvstjerneskolen"
    },
    "pupils": 762,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.7,
+    "year": "2021/2022"
+   }
   },
   {
    "name": "Lille Værløse Skole",
@@ -8647,11 +11329,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 77,
+    "score_rank": 188,
     "official_name": "Lille Værløse Skole"
    },
    "pupils": 748,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2024/2025"
+   },
+   "qualified_teachers": {
+    "value": 80.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.7,
+    "year": "2021/2022"
+   }
   },
   {
    "name": "Amager Privatskole",
@@ -8712,11 +11416,33 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Engstrandskolen"
    },
    "pupils": 500,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lergravsparkens Skole",
@@ -8758,11 +11484,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 65,
+    "score_rank": 290,
     "official_name": "Lergravsparkens Skole"
    },
    "pupils": 811,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Holbergskolen",
@@ -8804,11 +11552,33 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Holbergskolen"
    },
    "pupils": 608,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Præstemoseskolen",
@@ -8860,11 +11630,33 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Præstemoseskolen"
    },
    "pupils": 527,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Holmegårdsskolen",
@@ -8914,11 +11706,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Holmegårdsskolen"
    },
    "pupils": 624,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen Ved Sundet",
@@ -8959,6 +11773,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 92,
+    "score_rank": 54,
     "official_name": "Skolen ved Sundet"
    },
    "pupils": 944,
@@ -8984,7 +11800,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skolen_ved_Sundet_-_Copenhagen_005.jpg",
      "credit": "Kim Bach"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bellahøj Skole",
@@ -9025,6 +11861,8 @@
     },
     "rank": 709,
     "of": 817,
+    "score": 29,
+    "score_rank": 663,
     "official_name": "Bellahøj Skole"
    },
    "pupils": 520,
@@ -9045,7 +11883,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g2-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Fredensborg Skole",
@@ -9086,11 +11944,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 77,
+    "score_rank": 188,
     "official_name": "Fredensborg Skole"
    },
    "pupils": 761,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lynge Skole",
@@ -9131,6 +12011,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 82,
+    "score_rank": 144,
     "official_name": "Lynge Skole"
    },
    "pupils": 583,
@@ -9151,7 +12033,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:LyngeSkole.jpg",
      "credit": "Beethoven9"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kornmarkskolen",
@@ -9192,11 +12094,33 @@
     },
     "rank": 315,
     "of": 817,
+    "score": 51,
+    "score_rank": 450,
     "official_name": "Kornmarkskolen"
    },
    "pupils": 531,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lundtofte Skole",
@@ -9263,11 +12187,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Lundtofte Skole"
    },
    "pupils": 475,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tingbjerg Skole",
@@ -9308,6 +12254,8 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 36,
+    "score_rank": 594,
     "official_name": "Tingbjerg Skole"
    },
    "pupils": 615,
@@ -9333,7 +12281,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tingbjerg_Bibliotek_Kulturhus_01.jpg",
      "credit": "Jasparbang"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Virum Skole",
@@ -9380,9 +12348,31 @@
     },
     "rank": 3,
     "of": 817,
+    "score": 100,
+    "score_rank": 1,
     "official_name": "Virum Skole"
    },
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.3,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.4,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 5.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 97.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Humlebæk Skole",
@@ -9429,6 +12419,8 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 60,
+    "score_rank": 340,
     "official_name": "Humlebæk Skole"
    },
    "pupils": 619,
@@ -9439,7 +12431,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Humle_Bio_in_Humleb%C3%A6k.JPG",
      "credit": "Urbandweller"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 4.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.5,
+    "year": "2021/2022"
+   }
   },
   {
    "name": "Damhusengens Skole",
@@ -9482,7 +12494,29 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Damhusengens Skole"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.7,
+    "year": "2022/2023"
    }
   },
   {
@@ -9520,10 +12554,32 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 36,
+    "score_rank": 594,
     "official_name": "Hendriksholm Skole"
    },
    "pupils": 574,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Naturcenter Amager Strand",
@@ -9572,10 +12628,32 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Højdevangens Skole"
    },
    "pupils": 659,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 10.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sofieskolen",
@@ -9723,11 +12801,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Søholmskolen"
    },
    "pupils": 851,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kildevældsskolen",
@@ -9768,6 +12868,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Kildevældsskolen"
    },
    "pupils": 507,
@@ -9793,7 +12895,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kildev%C3%A6ldsskolen_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 7.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovlunde Skole, afdeling Lundebjerg",
@@ -9848,6 +12970,8 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Amager Fælled Skole"
    },
    "pupils": 745,
@@ -9863,7 +12987,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:KU_-_Amager_-_panoramio.jpg",
      "credit": "Jens Cederskjold"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Gerbrandskolen",
@@ -9894,7 +13038,27 @@
    },
    "pupils": 691,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 77.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ådalens Privatskole",
@@ -9974,11 +13138,33 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Herstedvester Skole"
    },
    "pupils": 828,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Arena Skole og Fritid",
@@ -10045,11 +13231,33 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 83,
+    "score_rank": 141,
     "official_name": "Vallerødskolen"
    },
    "pupils": 533,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Oehlenschlægersgades Skole",
@@ -10095,6 +13303,8 @@
     },
     "rank": 16,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Oehlenschlægersgades Skole"
    },
    "pupils": 526,
@@ -10115,7 +13325,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Skole_(15911150032).jpg",
      "credit": "Tony Webster from Portland, Oregon, United States"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 78.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "NEXT Uddannelse København",
@@ -10182,11 +13412,33 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 89,
+    "score_rank": 78,
     "official_name": "Søndersøskolen"
    },
    "pupils": 821,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Måløvhøj Skole",
@@ -10255,11 +13507,33 @@
     },
     "rank": 1,
     "of": 817,
+    "score": 99,
+    "score_rank": 5,
     "official_name": "Fuglsanggårdsskolen"
    },
    "pupils": 746,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 5.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kongevejens Skole",
@@ -10306,11 +13580,33 @@
     },
     "rank": 14,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Kongevejens Skole"
    },
    "pupils": 663,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Balsmoseskolen",
@@ -10357,11 +13653,29 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 57,
+    "score_rank": 373,
     "official_name": "Balsmoseskolen"
    },
    "pupils": 601,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 59.6,
+    "year": "2025/2026"
+   }
   },
   {
    "name": "Maglegårdsskolen",
@@ -10402,11 +13716,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Maglegårdsskolen"
    },
    "pupils": 519,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 6.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Karlslunde Dagskole",
@@ -10443,10 +13779,32 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 41,
+    "score_rank": 547,
     "official_name": "Karlslunde Skole"
    },
    "pupils": 410,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tårnbygårdsskolen",
@@ -10489,10 +13847,32 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 98,
+    "score_rank": 10,
     "official_name": "Trongårdsskolen"
    },
    "pupils": 625,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Nordvangskolen",
@@ -10581,11 +13961,33 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 56,
+    "score_rank": 387,
     "official_name": "Langhøjskolen"
    },
    "pupils": 735,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Mosedeskolen",
@@ -10622,10 +14024,32 @@
     },
     "rank": 470,
     "of": 817,
+    "score": 57,
+    "score_rank": 373,
     "official_name": "Mosedeskolen"
    },
    "pupils": 768,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Carolineskolen",
@@ -10708,10 +14132,32 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 50,
+    "score_rank": 458,
     "official_name": "Ejby Skole"
    },
    "pupils": 345,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ole Rømer-Skolen Gadehaven",
@@ -10752,7 +14198,27 @@
     "official_name": "Egeskolen"
    },
    "pupils": 186,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.4,
+    "Ro og orden": 4.3,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.9,
+    "year": "2019/2020"
+   },
+   "pupils_per_teacher": {
+    "value": 14.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Dyssegårdsskolen",
@@ -10793,6 +14259,8 @@
     },
     "rank": 31,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Dyssegårdsskolen"
    },
    "pupils": 746,
@@ -10803,7 +14271,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kildegård Privatskole",
@@ -10861,6 +14349,8 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 87,
+    "score_rank": 95,
     "official_name": "Søborg Skole"
    },
    "pupils": 543,
@@ -10871,7 +14361,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8borg_kirke.jpg",
      "credit": "Hemmingsen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vestervangskolen",
@@ -10933,11 +14443,33 @@
     },
     "rank": 595,
     "of": 817,
+    "score": 39,
+    "score_rank": 558,
     "official_name": "Vestervangskolen"
    },
    "pupils": 314,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.7,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 7.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovvejens Skole",
@@ -10974,10 +14506,32 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Korsvejens Skole"
    },
    "pupils": 391,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 10.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Gentofte Skole",
@@ -11018,11 +14572,33 @@
     },
     "rank": 16,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Gentofte Skole"
    },
    "pupils": 730,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sophienborgskolen",
@@ -11062,6 +14638,8 @@
     },
     "rank": 248,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Sophienborgskolen"
    },
    "pupils": 538,
@@ -11072,7 +14650,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sophienborgskolen.jpg",
      "credit": "Allanth"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Fælledby Skole",
@@ -11131,6 +14729,8 @@
     },
     "rank": 31,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Munkegårdsskolen"
    },
    "pupils": 582,
@@ -11141,7 +14741,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg",
      "credit": "seier+seier"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Trongårdsskolen",
@@ -11199,11 +14819,33 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 98,
+    "score_rank": 10,
     "official_name": "Trongårdsskolen"
    },
    "pupils": 625,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hedegårdsskolen",
@@ -11245,6 +14887,8 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 50,
+    "score_rank": 458,
     "official_name": "Hedegårdsskolen"
    },
    "pupils": 650,
@@ -11260,7 +14904,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rds_kirke-Ballerup_2.JPG",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Birkerød Private Skole",
@@ -11334,10 +14998,32 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Langebjergskolen"
    },
    "pupils": 469,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovlyskolen",
@@ -11389,6 +15075,8 @@
     },
     "rank": 315,
     "of": 817,
+    "score": 63,
+    "score_rank": 315,
     "official_name": "Skovlyskolen"
    },
    "pupils": 509,
@@ -11409,7 +15097,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_3.jpg",
      "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Holte Skole",
@@ -11461,6 +15169,8 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Holte Skole"
    },
    "pupils": 959,
@@ -11476,7 +15186,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg",
      "credit": "Christian Giersing"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 4.0,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "NEXT - Handelsskole",
@@ -11540,11 +15270,33 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Langebjergskolen"
    },
    "pupils": 469,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hanebjerg Skole Afdeling Gørløse",
@@ -11714,11 +15466,33 @@
     },
     "rank": 624,
     "of": 817,
+    "score": 36,
+    "score_rank": 594,
     "official_name": "Søndervangskolen, hovedskole"
    },
    "pupils": 691,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bordings Friskole",
@@ -11793,6 +15567,8 @@
     },
     "rank": 217,
     "of": 817,
+    "score": 71,
+    "score_rank": 239,
     "official_name": "Rådmandsgades Skole"
    },
    "pupils": 789,
@@ -11818,7 +15594,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A5dmandsgade_Skole_02.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Grøndalsvængets Skole",
@@ -11865,11 +15661,33 @@
     },
     "rank": 791,
     "of": 817,
+    "score": 11,
+    "score_rank": 791,
     "official_name": "Grøndalsvængets Skole"
    },
    "pupils": 524,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 74.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ravnholm Skole",
@@ -11933,10 +15751,32 @@
     },
     "rank": 105,
     "of": 817,
+    "score": 88,
+    "score_rank": 81,
     "official_name": "Ravnholm Skole"
    },
    "pupils": 826,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 76.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Kernehuset",
@@ -11999,6 +15839,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 92,
+    "score_rank": 54,
     "official_name": "Blovstrød Skole"
    },
    "pupils": 490,
@@ -12024,7 +15866,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Blovstr%C3%B8d_Station_04.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Det Kongelige Vajsenhus",
@@ -12098,11 +15960,33 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 91,
+    "score_rank": 57,
     "official_name": "Trørødskolen"
    },
    "pupils": 956,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 68.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Holte Skole",
@@ -12150,10 +16034,32 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Holte Skole"
    },
    "pupils": 959,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 4.0,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sankt Knud Lavard Skole",
@@ -12218,10 +16124,32 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Skolen ved Bulowsvej"
    },
    "pupils": 950,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 5.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Vejlebroskolen",
@@ -12262,6 +16190,8 @@
     },
     "rank": 348,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Vejlebroskolen"
    },
    "pupils": 462,
@@ -12282,7 +16212,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.4,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 9.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tjørnegårdsskolen",
@@ -12323,11 +16273,33 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 81,
+    "score_rank": 150,
     "official_name": "Tjørnegårdsskolen"
    },
    "pupils": 508,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 83.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "LIFE campus",
@@ -12408,11 +16380,33 @@
     },
     "rank": 315,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Vesterbro Ny Skole"
    },
    "pupils": 826,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.4,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.5,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 13.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Pilegårdsskolen",
@@ -12453,9 +16447,31 @@
     },
     "rank": 126,
     "of": 817,
+    "score": 79,
+    "score_rank": 172,
     "official_name": "Pilegårdsskolen"
    },
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 78.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Tagensbo Skole",
@@ -12495,6 +16511,8 @@
     },
     "rank": 760,
     "of": 817,
+    "score": 7,
+    "score_rank": 807,
     "official_name": "Tagensbo Skole"
    },
    "pupils": 711,
@@ -12510,7 +16528,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Interior._hans_christian_hansen,_architect-_tagensbo_kirke_-_church,_copenhagen_1966-1970._(14664718136).jpg",
      "credit": "seier+seier"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.7,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.4
+   },
+   "absence": {
+    "value": 8.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.6,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 8.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen ved Nordens Plads",
@@ -12631,7 +16669,29 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Mølleskolen"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.2,
+    "year": "2022/2023"
    }
   },
   {
@@ -12680,10 +16740,32 @@
     },
     "rank": 70,
     "of": 817,
+    "score": 91,
+    "score_rank": 57,
     "official_name": "Christianshavns Skole"
    },
    "pupils": 796,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 86.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Frederiksberg Friskole",
@@ -12741,6 +16823,8 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Sølvgades Skole"
    },
    "pupils": 435,
@@ -12766,7 +16850,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8lvgades_Skole.jpg",
      "credit": "Ramblersen2"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sankt Annæ Skole",
@@ -12820,10 +16924,32 @@
     },
     "rank": 348,
     "of": 817,
+    "score": 49,
+    "score_rank": 468,
     "official_name": "Lindebjergskolen"
    },
    "pupils": 244,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 71.5,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 12.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Bækkegårdsskolen",
@@ -12898,11 +17024,33 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 31,
+    "score_rank": 643,
     "official_name": "Kokkedal Skole"
    },
    "pupils": 779,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 6.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Strandvejsskolen",
@@ -12943,6 +17091,8 @@
     },
     "rank": 315,
     "of": 817,
+    "score": 63,
+    "score_rank": 315,
     "official_name": "Strandvejsskolen"
    },
    "pupils": 553,
@@ -12953,7 +17103,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandvejsskolen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 2.9,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ullerød Skole",
@@ -12990,10 +17160,32 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 83,
+    "score_rank": 141,
     "official_name": "Vallerødskolen"
    },
    "pupils": 533,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skovshoved Skole",
@@ -13034,6 +17226,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 92,
+    "score_rank": 54,
     "official_name": "Skovshoved Skole"
    },
    "pupils": 617,
@@ -13044,7 +17238,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandvejen_i_Skovshoved.jpeg",
      "credit": "Pugilist"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 94.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Johannesskolen",
@@ -13103,11 +17317,33 @@
     },
     "rank": 432,
     "of": 817,
+    "score": 41,
+    "score_rank": 547,
     "official_name": "Borgerskolen"
    },
    "pupils": 741,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 88.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Johannesskolen",
@@ -13193,6 +17429,8 @@
     },
     "rank": 392,
     "of": 817,
+    "score": 64,
+    "score_rank": 306,
     "official_name": "Husum Skole"
    },
    "pupils": 605,
@@ -13218,7 +17456,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Husum_V%C3%A6nge_-_Festsalen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Birkerød Skole",
@@ -13270,11 +17528,33 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 73,
+    "score_rank": 221,
     "official_name": "Birkerød Skole"
    },
    "pupils": 740,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 77.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Herlev Privatskole",
@@ -13332,6 +17612,8 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 77,
+    "score_rank": 188,
     "official_name": "Vibenshus Skole"
    },
    "pupils": 512,
@@ -13347,7 +17629,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_02.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 9.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Mørkhøj Skole",
@@ -13394,6 +17696,8 @@
     },
     "rank": 595,
     "of": 817,
+    "score": 39,
+    "score_rank": 558,
     "official_name": "Mørkhøj Skole"
    },
    "pupils": 442,
@@ -13404,7 +17708,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:M%C3%B8rkh%C3%B8j_Kirke_2007.jpg",
      "credit": "Claus B. Storgaard"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen i Peter Vedels Gade",
@@ -13661,6 +17985,8 @@
     },
     "rank": 725,
     "of": 817,
+    "score": 35,
+    "score_rank": 613,
     "official_name": "Bavnehøj Skole"
    },
    "pupils": 494,
@@ -13686,7 +18012,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bavneh%C3%B8j_All%C3%A9.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 82.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Egelundskolen",
@@ -13735,11 +18081,33 @@
     },
     "rank": 785,
     "of": 817,
+    "score": 11,
+    "score_rank": 791,
     "official_name": "Egelundskolen"
    },
    "pupils": 391,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 4.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Lundehusskolen",
@@ -13787,11 +18155,33 @@
     },
     "rank": 804,
     "of": 817,
+    "score": 21,
+    "score_rank": 735,
     "official_name": "Lundehusskolen"
    },
    "pupils": 518,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 10.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 67.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.9,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Institut Sankt Joseph",
@@ -13903,11 +18293,33 @@
     },
     "rank": 553,
     "of": 817,
+    "score": 42,
+    "score_rank": 531,
     "official_name": "Pilehaveskolen"
    },
    "pupils": 752,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 91.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Sluseholmen Skole",
@@ -13977,11 +18389,33 @@
     },
     "rank": 746,
     "of": 817,
+    "score": 26,
+    "score_rank": 687,
     "official_name": "Enghavegård Skole"
    },
    "pupils": 706,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Herstedlund Skole",
@@ -14028,11 +18462,33 @@
     },
     "rank": 595,
     "of": 817,
+    "score": 39,
+    "score_rank": 558,
     "official_name": "Herstedlund Skole"
    },
    "pupils": 524,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.6,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 5.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.2,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Freinetskolen",
@@ -14109,6 +18565,8 @@
     },
     "rank": 9,
     "of": 817,
+    "score": 97,
+    "score_rank": 11,
     "official_name": "Den Classenske Legatskole"
    },
    "pupils": 511,
@@ -14124,7 +18582,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vester_Voldgade_-_Den_Classenske_Friskole.jpg",
      "credit": "Michael MacKenzie"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 87.4,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Fritidshjemmet Ærtebjerg",
@@ -14173,10 +18651,32 @@
     },
     "rank": 285,
     "of": 817,
+    "score": 54,
+    "score_rank": 413,
     "official_name": "Parkskolen"
    },
    "pupils": 417,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 7.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 90.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Taastrup Realskole",
@@ -14246,11 +18746,33 @@
     },
     "rank": 151,
     "of": 817,
+    "score": 84,
+    "score_rank": 121,
     "official_name": "Ordrup Skole"
    },
    "pupils": 599,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.5,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.8,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Usserød Skole",
@@ -14297,6 +18819,8 @@
     },
     "rank": 9,
     "of": 817,
+    "score": 97,
+    "score_rank": 11,
     "official_name": "Usserød Skole"
    },
    "pupils": 444,
@@ -14317,7 +18841,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg",
      "credit": "Quynhcholeva"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.7,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 92.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Ølstykke Skole - Søhøj",
@@ -14431,7 +18975,56 @@
     92
    ],
    "municipality": "Gentofte",
-   "photos": []
+   "photos": [],
+   "grades": {
+    "avg": 7.2,
+    "avg3": 7.53,
+    "year": "2025/2026",
+    "history": {
+     "2010/2011": 7.3,
+     "2012/2013": 8.2,
+     "2013/2014": 7.9,
+     "2014/2015": 8.4,
+     "2015/2016": 8.8,
+     "2016/2017": 8.4,
+     "2017/2018": 7.6,
+     "2018/2019": 8.4,
+     "2019/2020": 8.5,
+     "2020/2021": 8.5,
+     "2021/2022": 8.7,
+     "2022/2023": 7.9,
+     "2023/2024": 7.2,
+     "2024/2025": 8.2,
+     "2025/2026": 7.2
+    },
+    "rank": 315,
+    "of": 817,
+    "score": 70,
+    "score_rank": 251,
+    "official_name": "Hellerup Skole"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.8,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.6,
+    "year": "2022/2023"
+   },
+   "pupils": 440,
+   "pupils_year": "2025/2026"
   },
   {
    "name": "Prins Henriks Skole",
@@ -14462,7 +19055,57 @@
     "sfo": false,
     "highlights": []
    },
-   "facilities": []
+   "facilities": [],
+   "grades": {
+    "avg": 7.0,
+    "avg3": 6.9,
+    "year": "2025/2026",
+    "history": {
+     "2010/2011": 6.2,
+     "2011/2012": 6.5,
+     "2012/2013": 6.7,
+     "2013/2014": 6.8,
+     "2014/2015": 5.9,
+     "2015/2016": 6.7,
+     "2016/2017": 7.0,
+     "2017/2018": 6.6,
+     "2018/2019": 6.6,
+     "2019/2020": 7.2,
+     "2020/2021": 7.3,
+     "2021/2022": 7.7,
+     "2022/2023": 7.1,
+     "2023/2024": 5.9,
+     "2024/2025": 7.8,
+     "2025/2026": 7.0
+    },
+    "rank": 392,
+    "of": 817,
+    "score": 64,
+    "score_rank": 306,
+    "official_name": "Jetsmark Skole"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.0,
+    "year": "2022/2023"
+   },
+   "pupils": 539,
+   "pupils_year": "2025/2026"
   },
   {
    "name": "Heibergskolen",
@@ -14474,7 +19117,57 @@
    "area": null,
    "tags": {},
    "web": {},
-   "facilities": []
+   "facilities": [],
+   "grades": {
+    "avg": 9.1,
+    "avg3": 8.6,
+    "year": "2025/2026",
+    "history": {
+     "2010/2011": 6.8,
+     "2011/2012": 7.3,
+     "2012/2013": 8.7,
+     "2013/2014": 8.6,
+     "2014/2015": 8.6,
+     "2015/2016": 8.2,
+     "2016/2017": 8.7,
+     "2017/2018": 8.4,
+     "2018/2019": 8.8,
+     "2019/2020": 8.9,
+     "2020/2021": 8.8,
+     "2021/2022": 8.8,
+     "2022/2023": 8.0,
+     "2023/2024": 8.6,
+     "2024/2025": 8.1,
+     "2025/2026": 9.1
+    },
+    "rank": 4,
+    "of": 817,
+    "score": 100,
+    "score_rank": 1,
+    "official_name": "Heibergskolen"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.2,
+    "Faglig trivsel": 3.9,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 4.2,
+    "Generel trivsel": 3.9
+   },
+   "absence": {
+    "value": 8.6,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 93.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 15.3,
+    "year": "2022/2023"
+   },
+   "pupils": 530,
+   "pupils_year": "2025/2026"
   },
   {
    "name": "Nyboder Skole",
@@ -14492,7 +19185,57 @@
     144
    ],
    "municipality": "København",
-   "photos": []
+   "photos": [],
+   "grades": {
+    "avg": 8.0,
+    "avg3": 7.7,
+    "year": "2025/2026",
+    "history": {
+     "2010/2011": 8.2,
+     "2011/2012": 8.1,
+     "2012/2013": 8.0,
+     "2013/2014": 7.2,
+     "2014/2015": 7.6,
+     "2015/2016": 8.3,
+     "2016/2017": 8.4,
+     "2017/2018": 7.9,
+     "2018/2019": 8.5,
+     "2019/2020": 8.6,
+     "2020/2021": 8.6,
+     "2021/2022": 8.0,
+     "2022/2023": 7.5,
+     "2023/2024": 7.8,
+     "2024/2025": 7.3,
+     "2025/2026": 8.0
+    },
+    "rank": 85,
+    "of": 817,
+    "score": 90,
+    "score_rank": 69,
+    "official_name": "Nyboder Skole"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 65.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 10.8,
+    "year": "2022/2023"
+   },
+   "pupils": 429,
+   "pupils_year": "2025/2026"
   },
   {
    "name": "Rødovre Skole",
@@ -14533,6 +19276,8 @@
     },
     "rank": 85,
     "of": 817,
+    "score": 90,
+    "score_rank": 69,
     "official_name": "Rødovre Skole"
    },
    "pupils": 757,
@@ -14558,7 +19303,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B8dovrekirke4.jpg",
      "credit": "Jonas Mikkelsen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.8,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Dyvekeskolen",
@@ -14589,11 +19354,33 @@
     },
     "rank": 777,
     "of": 817,
+    "score": 31,
+    "score_rank": 643,
     "official_name": "Dyvekeskolen"
    },
    "pupils": 779,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 7.9,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.6,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.3,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Egelundskolen",
@@ -14630,10 +19417,32 @@
     },
     "rank": 785,
     "of": 817,
+    "score": 11,
+    "score_rank": 791,
     "official_name": "Egelundskolen"
    },
    "pupils": 391,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.8,
+    "Faglig trivsel": 3.5,
+    "Støtte og inspiration": 3.0,
+    "Ro og orden": 3.5,
+    "Generel trivsel": 3.5
+   },
+   "absence": {
+    "value": 4.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 85.1,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.1,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Rude Skov Skole",
@@ -14681,10 +19490,32 @@
     },
     "rank": 189,
     "of": 817,
+    "score": 83,
+    "score_rank": 141,
     "official_name": "Rude Skov Skole"
    },
    "pupils": 647,
-   "pupils_year": "2025/2026"
+   "pupils_year": "2025/2026",
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.2,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 98.0,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.2,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Busses Skole",
@@ -14747,11 +19578,33 @@
     },
     "rank": 725,
     "of": 817,
+    "score": 37,
+    "score_rank": 592,
     "official_name": "Frydenhøjskolen"
    },
    "pupils": 764,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 8.1,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 79.3,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 9.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Marie Mørks Skole",
@@ -14804,6 +19657,8 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 94,
+    "score_rank": 42,
     "official_name": "Guldberg Skole"
    },
    "pupils": 659,
@@ -14824,7 +19679,27 @@
      "page": "https://commons.wikimedia.org/wiki/File:Guldbergs_Have_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.7,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 81.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.5,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Skolen ved Søerne",
@@ -14874,11 +19749,33 @@
     },
     "rank": 348,
     "of": 817,
+    "score": 68,
+    "score_rank": 259,
     "official_name": "Skolen ved Søerne"
    },
    "pupils": 603,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.7,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 6.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 80.4,
+    "year": "2024/2025"
+   },
+   "pupils_per_teacher": {
+    "value": 12.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Læringshus Nærheden",
@@ -14945,7 +19842,48 @@
     168
    ],
    "municipality": "København",
-   "photos": []
+   "photos": [],
+   "grades": {
+    "avg": 7.3,
+    "avg3": 7.17,
+    "year": "2025/2026",
+    "history": {
+     "2019/2020": 7.6,
+     "2020/2021": 7.7,
+     "2021/2022": 7.7,
+     "2022/2023": 6.9,
+     "2023/2024": 6.9,
+     "2024/2025": 7.3,
+     "2025/2026": 7.3
+    },
+    "rank": 285,
+    "of": 817,
+    "score": 65,
+    "score_rank": 290,
+    "official_name": "Skolen i Sydhavnen"
+   },
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 3.9,
+    "Faglig trivsel": 3.6,
+    "Støtte og inspiration": 3.1,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.6
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 84.7,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 13.3,
+    "year": "2022/2023"
+   },
+   "pupils": 793,
+   "pupils_year": "2025/2026"
   },
   {
    "name": "Hørsholm Skole",
@@ -14992,11 +19930,33 @@
     },
     "rank": 23,
     "of": 817,
+    "score": 95,
+    "score_rank": 27,
     "official_name": "Hørsholm Skole"
    },
    "pupils": 703,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.4,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 95.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 12.4,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Hummeltofteskolen",
@@ -15048,11 +20008,33 @@
     },
     "rank": 44,
     "of": 817,
+    "score": 96,
+    "score_rank": 16,
     "official_name": "Hummeltofteskolen"
    },
    "pupils": 801,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.1,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.2,
+    "Ro og orden": 3.9,
+    "Generel trivsel": 3.8
+   },
+   "absence": {
+    "value": 6.3,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 96.9,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 11.6,
+    "year": "2022/2023"
+   }
   },
   {
    "name": "Endrupskolen",
@@ -15099,11 +20081,33 @@
     },
     "rank": 56,
     "of": 817,
+    "score": 93,
+    "score_rank": 48,
     "official_name": "Endrupskolen"
    },
    "pupils": 518,
    "pupils_year": "2025/2026",
-   "photos": []
+   "photos": [],
+   "wellbeing": {
+    "year": "2025/2026",
+    "Social trivsel": 4.0,
+    "Faglig trivsel": 3.8,
+    "Støtte og inspiration": 3.3,
+    "Ro og orden": 3.8,
+    "Generel trivsel": 3.7
+   },
+   "absence": {
+    "value": 8.0,
+    "year": "2025/2026"
+   },
+   "qualified_teachers": {
+    "value": 89.5,
+    "year": "2025/2026"
+   },
+   "pupils_per_teacher": {
+    "value": 14.2,
+    "year": "2022/2023"
+   }
   }
  ]
 }
