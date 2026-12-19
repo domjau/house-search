@@ -330,9 +330,12 @@ def main():
             if extra:
                 schools.append(extra)
 
+    from concurrent.futures import ThreadPoolExecutor
+    pub = [s for s in schools if s["public"]]
+    with ThreadPoolExecutor(12) as pool:  # school websites are slow; fetch several at once
+        for s, info in zip(pub, pool.map(lambda s: website_info(s.get("website")), pub)):
+            s["web"] = info
     for s in schools:
-        if s["public"]:
-            s["web"] = website_info(s.get("website"))
         near = [dict(f, m=round(meters(s["lat"], s["lon"], f["lat"], f["lon"]))) for f in facs]
         near = sorted((f for f in near if f["m"] <= 600), key=lambda f: f["m"])
         seen, s["facilities"] = set(), []
@@ -353,9 +356,10 @@ def main():
         print(f"{d['municipality']:15} {d['name'][:40]:40} -> {', '.join(s['name'] for s in served) or '??'}")
     if stats:
         add_grades(schools, stats)
-    for s in schools:
-        if s.get("district_ids"):
-            s["photos"] = commons_photos(s["lat"], s["lon"], s["name"])
+    with_d = [s for s in schools if s.get("district_ids")]
+    with ThreadPoolExecutor(4) as pool:
+        for s, photos in zip(with_d, pool.map(lambda s: commons_photos(s["lat"], s["lon"], s["name"]), with_d)):
+            s["photos"] = photos
 
     (DATA / "school_districts.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "GeoDanmark GeoFA, FKG 5710", "features": features}, ensure_ascii=False, separators=(",", ":")))
     (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "schools": schools}, ensure_ascii=False, indent=1))

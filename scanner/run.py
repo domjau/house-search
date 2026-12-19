@@ -71,12 +71,12 @@ def main(argv=None):
     run = db.insert("scan_runs", {})
     now = dt.datetime.now(dt.timezone.utc).isoformat()
     try:
-        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m")}
+        existing = {r["id"]: r for r in db.select("listings", select="id,price,price_history,gone_at,first_seen,sold_price,address_id,address,zip,city,url,images,living_area,rooms,station_name,station_m,matches")}
         new, drops, upserts = [], [], []
         for r in rows.values():
             old = existing.get(r["id"])
-            if old is None and not r["matches"]:
-                continue  # never store listings that never matched
+            # Every scanned house is stored, so the website's filters can loosen the criteria too.
+            # "matches" (our default criteria) still decides what goes in the morning email.
             r["last_seen"], r["gone_at"] = now, None
             if old is None:
                 r["first_seen"] = now
@@ -111,6 +111,8 @@ def main(argv=None):
 
         first_run = not existing
         new_matching = [r for r in new if r["matches"] and (r.get("days_on_market") or 0) <= 14]
+        drops = [(r, d) for r, d in drops if r["matches"]]
+        sold = [o for o in sold if o.get("matches", True)]
         print(f"new: {len(new_matching)}, price drops: {len(drops)}, gone: {len(gone_now)}, sold: {len(sold)}")
 
         if first_run:

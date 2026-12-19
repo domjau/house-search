@@ -20,6 +20,8 @@ export async function loadSchools() {
   }
 }
 
+export function getSchool(id) { return S.byId[id] || null; }
+
 export function selectSchool(id) { S.selected = id; S.fitted = null; }
 
 // Point in polygon (ray casting) for GeoJSON Polygon / MultiPolygon.
@@ -139,6 +141,11 @@ function photosOf(s) {
   return p.slice(0, 5);
 }
 
+function topBadge(rank) {
+  const n = rank && [10, 25, 50, 100, 200].find((x) => rank <= x);
+  return n ? `<span class="badge ok">TOP ${n}</span>` : "";
+}
+
 function schoolCard(r, rank, h, open) {
   const { s, houses } = r;
   const { esc, kr, km } = h;
@@ -157,7 +164,7 @@ function schoolCard(r, rank, h, open) {
     <button class="sc-hd" data-pick="${esc(s.osm)}" aria-expanded="${open}">
       <span class="rank">${rank}</span>
       <span class="t"><span class="addr">${esc(s.name)}</span><span class="sub">${esc(s.municipality || "")}${g?.avg != null ? " · avg " + g.avg.toFixed(1) : ""} · ${houses.length} ${houses.length === 1 ? "house" : "houses"}</span></span>
-      ${g?.rank && g.rank <= Math.ceil(g.of * 0.1) ? '<span class="badge ok">TOP 10%</span>' : ""}
+      ${topBadge(g?.rank)}
     </button>
     ${open ? `
       ${pics.length ? `<div class="sc-pics">${pics.map((p) => `<figure><img src="${esc(p.url)}" alt="${esc(s.name)}" loading="lazy" referrerpolicy="no-referrer"><figcaption>${p.page ? `<a href="${esc(p.page)}" target="_blank" rel="noopener">${esc(p.credit)}</a>` : esc(p.credit)}</figcaption></figure>`).join("")}</div>` : '<div class="sc-nopic muted">No photos found for this school yet.</div>'}
@@ -185,7 +192,7 @@ function privateCard(s, h) {
 // ---------- view ----------
 export function renderSchools(target, listings, h, rerender) {
   if (S.err) { target.innerHTML = `<p class="err center pad">${h.esc(S.err)}</p>`; return; }
-  if (!S.schools) {
+  if (!S.schools || !window.L) {
     target.innerHTML = '<p class="muted center pad">Loading schools…</p>';
     Promise.all([loadSchools(), loadLeaflet()]).then(rerender, () => { S.err = "Could not load the map."; rerender(); });
     return;

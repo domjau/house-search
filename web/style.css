@@ -123,3 +123,16 @@ button{cursor:pointer}
 .mini .t b{font-size:14px}
 .linkish{border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:2px;color:inherit;font-size:inherit}
 .leaflet-container{font:12px Inter,system-ui,sans-serif}
+.fpanel{margin:0 14px 12px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fl{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--mute)}
+.fl.wide{grid-column:1/-1}
+.fl select{height:40px;border:1px solid #d6d3d1;border-radius:10px;background:#fff;padding:0 10px;font:inherit;font-size:14px;color:var(--ink)}
+.area-chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip.sm{min-height:32px;padding:4px 10px;font-size:12px}
+.fbtns{flex-direction:row;justify-content:space-between;align-items:center}
+.fsum{margin:-4px 14px 6px;font-size:12px;color:var(--faint)}
+.toprank{font-size:11px;font-weight:600;color:var(--ok);border:1px solid var(--ok);border-radius:6px;padding:1px 5px;margin-left:2px}
+.badge.score{border-color:var(--line);color:var(--ink2);min-width:32px;text-align:center}
+.both{font-size:13px;font-weight:600;color:var(--ok)}
+.chip.sort{padding:0 4px 0 10px;display:flex;align-items:center}
+.chip.sort select{border:0;background:none;font:inherit;font-size:13px;color:var(--ink);min-height:32px}

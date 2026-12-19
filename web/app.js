@@ -1,15 +1,42 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_KEY, NOISE_LIMIT_DB } from "./config.js";
-import { renderSchools, selectSchool } from "./schools.js";
+import { renderSchools, selectSchool, loadSchools, getSchool } from "./schools.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById("app");
 
+const SORTS = [["new", "Newest"], ["score", "Best school + S-train"], ["school", "School rank"], ["station", "Closest S-train"], ["price", "Price, low to high"], ["sqm", "Price per m²"]];
+const DEFAULT_FILTERS = { priceMax: 8000000, minArea: 100, minRooms: 4, stationMax: 1500, noiseMax: NOISE_LIMIT_DB, schoolTop: 0, walk: false, plan: false, areas: [] };
+
 const state = {
   user: null, me: null, members: [], listings: [], votes: [], comments: [], lastRun: null,
-  tab: "new", view: "feed", mode: "houses", onlyQuiet: true, onlyWalkSchool: false, toast: null,
+  tab: "new", view: "feed", sort: localStorage.getItem("hf-sort") || "new", mode: "houses", toast: null, f: loadFilters(), showFilters: false,
   open: new Set(), replyTo: {},   // open comment threads, and which comment a reply box answers
 };
+
+// ---------- filters (saved per person, on this device) ----------
+function loadFilters() {
+  try { return { ...DEFAULT_FILTERS, ...JSON.parse(localStorage.getItem("hf-filters") || "{}") }; } catch { return { ...DEFAULT_FILTERS }; }
+}
+function saveFilters() { localStorage.setItem("hf-filters", JSON.stringify(state.f)); }
+const areaOf = (h) => (String(h.zip) === "2500" ? "Valby" : h.municipality || h.city);
+const schoolOf = (h) => (h.school_id ? getSchool(h.school_id) : null);
+const rankOf = (h) => schoolOf(h)?.grades?.rank ?? null;
+function passes(h) {
+  const f = state.f;
+  if ((h.price || 0) > f.priceMax) return false;
+  if ((h.living_area || 0) < f.minArea) return false;
+  if ((h.rooms || 0) < f.minRooms) return false;
+  if (f.stationMax && (h.station_m ?? 1e9) > f.stationMax) return false;
+  if (f.noiseMax && h.noise_db != null && h.noise_db >= f.noiseMax) return false;
+  if (f.schoolTop && !(rankOf(h) && rankOf(h) <= f.schoolTop)) return false;
+  if (f.walk && !(h.school_walk_m && h.school_walk_m <= 1500)) return false;
+  if (f.plan && !(h.floor_plans || []).length) return false;
+  if (f.areas.length && !f.areas.includes(areaOf(h))) return false;
+  return true;
+}
+function changedFilters() { return Object.keys(DEFAULT_FILTERS).filter((k) => JSON.stringify(state.f[k]) !== JSON.stringify(DEFAULT_FILTERS[k])).length; }
+function topLabel(rank) { for (const n of [10, 25, 50, 100, 200]) if (rank <= n) return "Top " + n; return null; }
 
 // ---------- helpers ----------
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -35,6 +62,27 @@ function ago(iso) {
 function myVote(id) { return state.votes.find((v) => v.listing_id === id && v.user_email === state.me)?.vote || 0; }
 function likers(id) { return state.votes.filter((v) => v.listing_id === id && v.vote === 1).map((v) => v.user_email); }
 function noes(id) { return state.votes.filter((v) => v.listing_id === id && v.vote === -1).map((v) => v.user_email); }
+// Everyone on the invite list said yes (for a couple: you both like it).
+function allLike(h) { const n = Math.max(2, state.members.length); return likers(h.id).length >= n && !noes(h.id).length; }
+const walkMin = (m) => Math.max(1, Math.round(m / 80)); // ~4.8 km/h
+// 0-100: 60% how good the district school is nationally, 40% how close the S-train is.
+function score(h) {
+  const g = schoolOf(h)?.grades;
+  const sch = g?.rank ? 100 * (1 - (g.rank - 1) / g.of) : 40;
+  const walk = (h.station_m || 3000) * 1.3;
+  const st = Math.max(0, 100 - Math.max(0, walk - 400) / 16); // 100 within ~5 min walk, 0 at ~25 min
+  return Math.round(0.6 * sch + 0.4 * st);
+}
+function sortList(list) {
+  const by = {
+    score: (a, b) => score(b) - score(a),
+    school: (a, b) => (rankOf(a) ?? 9999) - (rankOf(b) ?? 9999),
+    station: (a, b) => (a.station_m ?? 1e9) - (b.station_m ?? 1e9),
+    price: (a, b) => (a.price || 0) - (b.price || 0),
+    sqm: (a, b) => a.price / (a.living_area || 1) - b.price / (b.living_area || 1),
+  }[state.sort];
+  return by ? list.slice().sort(by) : list;
+}
 function commentsOf(id) { return state.comments.filter((c) => c.listing_id === id); }
 function lastComment(id) { const c = commentsOf(id); return c.length ? c[c.length - 1].created_at : null; }
 function isSold(h) { return !!(h.sold_price || h.gone_at); }
@@ -47,12 +95,11 @@ function inTab(h, tab) {
   if (tab === "hidden") return v === -1;
   if (v === -1) return false;
   if (tab === "liked") return likers(h.id).length > 0;
+  if (tab === "both") return allLike(h);
   if (tab === "talk") return commentsOf(h.id).length > 0;
   if (tab === "sold") return isSold(h);
   if (isSold(h)) return false;
-  if (!h.matches) return false;
-  if (state.onlyQuiet && !noiseOk(h)) return false;
-  if (state.onlyWalkSchool && !(h.school_walk_m && h.school_walk_m <= 1500)) return false;
+  if (!passes(h)) return false;
   if (tab === "new") return isNew(h);
   return true;
 }
@@ -65,6 +112,7 @@ async function load() {
     sb.from("members").select("*").order("invited_at"),
     sb.from("scan_runs").select("*").not("finished_at", "is", null).order("id", { ascending: false }).limit(1),
     sb.from("comments").select("*").order("created_at").limit(5000),
+    loadSchools(),
   ]);
   state.comments = c.data || [];
   if (l.error) throw l.error;
@@ -136,7 +184,7 @@ function renderNoAccess() {
 }
 
 function header() {
-  const tabs = [["new", "New"], ["all", "All"], ["liked", "Liked"], ["talk", "Discussed"], ["sold", "Sold"], ["hidden", "Hidden"]];
+  const tabs = [["new", "New"], ["all", "All"], ["liked", "Liked"], ["both", state.members.length > 2 ? "Everyone likes" : "Both like"], ["talk", "Discussed"], ["sold", "Sold"], ["hidden", "Hidden"]];
   const run = state.lastRun ? new Date(state.lastRun.finished_at).toLocaleString("da-DK", { weekday: "short", hour: "2-digit", minute: "2-digit" }) : "not yet";
   return `<div class="top"><div class="wrap">
     <div class="row"><h1><img src="logo.svg" alt="" width="26" height="26">House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
@@ -159,8 +207,9 @@ function post(h) {
   const drop = firstPrice && h.price && h.price < firstPrice ? firstPrice - h.price : 0;
   const noise = h.noise_db == null ? "unknown" : h.noise_db === 0 ? "below 55 dB" : h.noise_db >= 75 ? "75+ dB" : `${h.noise_db}–${h.noise_db + 4} dB`;
   const noiseCls = h.noise_db >= 60 ? "warn" : "";
+  const sc = schoolOf(h)?.grades;
   const school = h.school_name
-    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${h.school_grade ? " · avg " + esc(h.school_grade) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)} walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
+    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${sc?.rank ? ` · <b>#${sc.rank}</b> in Denmark${topLabel(sc.rank) ? ` <span class="toprank">${topLabel(sc.rank)}</span>` : ""}` : ""}${sc?.avg ? " · avg " + sc.avg.toFixed(1) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)}, ${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
     : '<span class="muted">not found</span>';
   const sold = isSold(h);
   const no = noes(h.id);
@@ -168,7 +217,7 @@ function post(h) {
   const talk = commentsOf(h.id);
   return `<article class="post${sold ? " sold" : ""}" data-id="${esc(h.id)}">
     <div class="hd"><div class="t"><div class="addr">${esc(h.address)}</div><div class="sub">${esc(h.zip)} ${esc(h.city)} · ${esc(KIND[h.kind] || h.kind)}</div></div>
-      ${both && !no.length ? '<span class="badge ok">ALL YES</span>' : ""}${who.length && no.length ? '<span class="badge">DEBATE</span>' : ""}${isNew(h) ? '<span class="badge">NEW</span>' : ""}${sold ? '<span class="badge dark">SOLD</span>' : ""}</div>
+      <span class="badge score" title="School rank and S-train distance, 0–100">${score(h)}</span>${who.length && no.length ? '<span class="badge">DEBATE</span>' : ""}${isNew(h) ? '<span class="badge">NEW</span>' : ""}${sold ? '<span class="badge dark">SOLD</span>' : ""}</div>
     <div class="pics"><div class="strip" data-strip>${pics.map((p, i) => `<img src="${esc(p.u)}" alt="${p.plan ? "Floor plan" : "Photo " + (i + 1)} of ${esc(h.address)}" class="${p.plan ? "plan" : ""}" loading="lazy" referrerpolicy="no-referrer">`).join("")}</div>
       <span class="count" data-count>${pics.length ? (pics[0].plan ? "Floor plan" : `1 / ${pics.length}`) : "No photos"}</span></div>
     <div class="acts">
@@ -183,7 +232,8 @@ function post(h) {
         ? `<div class="price"><s>Asking ${kr(h.price)}</s></div><div style="font-size:16px;font-weight:600">${h.sold_price ? "Sold for " + kr(h.sold_price) : "Off the market · sold price not registered yet"}</div>`
         : `<div class="price"><b>${kr(h.price)}</b><small>${h.days_on_market ?? Math.round(days(h.first_seen))} days on market</small>${drop ? `<span class="drop">−${kr(drop)}</span>` : ""}</div>`}
       <div class="facts">${esc(h.living_area)} m² · ${esc(h.rooms)} rooms${h.lot_area ? ` · ${esc(h.lot_area)} m² lot` : ""}${h.year_built ? ` · built ${esc(h.year_built)}` : ""}${h.energy_label ? ` · energy ${esc(h.energy_label)}` : ""}${h.monthly_expense ? ` · ejerudgift ${kr(h.monthly_expense)}/md` : ""}</div>
-      <div class="kv">S-train: ${esc(h.station_name)} St. ${km(h.station_m || 0)}<br>Road noise: <span class="${noiseCls}">${noise}</span><br>School: ${school}</div>
+      ${allLike(h) ? `<div class="both">♥ ${state.members.length > 2 ? "Everyone likes this" : "You both like this"}</div>` : ""}
+      <div class="kv">S-train: ${esc(h.station_name)} St. ${km(h.station_m || 0)} · <span class="${(h.station_m || 1e9) * 1.3 <= 1000 ? "ok" : ""}">${walkMin((h.station_m || 0) * 1.3)} min walk</span><br>Road noise: <span class="${noiseCls}">${noise}</span><br>School: ${school}</div>
       ${thread(h, talk)}
     </div></article>`;
 }
@@ -212,22 +262,46 @@ function thread(h, talk) {
 }
 
 function renderFeed() {
-  let list = state.listings.filter((h) => inTab(h, state.tab));
+  let list = sortList(state.listings.filter((h) => inTab(h, state.tab)));
   if (state.tab === "talk") list = list.sort((a, b) => lastComment(b.id).localeCompare(lastComment(a.id)));
   const showFilters = !["hidden", "sold", "liked", "talk"].includes(state.tab);
   app.innerHTML = `${header()}<div class="wrap">
-    ${showFilters ? `<div class="filters">
-      <button class="chip" data-f="onlyQuiet" aria-pressed="${state.onlyQuiet}">Noise under ${NOISE_LIMIT_DB} dB</button>
-      <button class="chip" data-f="onlyWalkSchool" aria-pressed="${state.onlyWalkSchool}">Kids can walk to school</button>
-      <span class="chip" aria-hidden="true">≤ 8 M · 100 m²+ · 3+ bedrooms · S-train ≤ 1,5 km</span></div>` : ""}
+    ${showFilters ? filterBar() : ""}
     ${state.error ? `<p class="err center">${esc(state.error)}</p>` : ""}
     <main class="feed">${list.map(post).join("") || '<p class="muted center pad">Nothing here yet.</p>'}</main></div>
     ${state.toast ? '<div class="toast" role="status"><span>House hidden</span><button data-undo>Undo</button></div>' : ""}`;
 }
 
+function sel(key, label, opts) {
+  return `<label class="fl"><span>${label}</span><select data-fsel="${key}">${opts.map(([v, t]) => `<option value="${v}"${String(state.f[key]) === String(v) ? " selected" : ""}>${t}</option>`).join("")}</select></label>`;
+}
+function filterBar() {
+  const f = state.f, n = changedFilters();
+  const areas = [...new Set(state.listings.map(areaOf).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
+  const summary = [`≤ ${(f.priceMax / 1e6).toLocaleString("da-DK")} M`, `${f.minArea} m²+`, `${f.minRooms - 1}+ bedrooms`,
+    f.stationMax ? `S-train ≤ ${km(f.stationMax)}` : "", f.noiseMax ? `noise < ${f.noiseMax} dB` : "", f.schoolTop ? `school top ${f.schoolTop}` : "",
+    f.walk ? "school walkable" : "", f.plan ? "has floor plan" : "", f.areas.length ? f.areas.join(", ") : ""].filter(Boolean).join(" · ");
+  return `<div class="filters">
+      <button class="chip" data-fopen aria-expanded="${state.showFilters}" aria-pressed="${n > 0}">Filters${n ? " · " + n : ""}</button>
+      <button class="chip" data-ftoggle="schoolTop" aria-pressed="${f.schoolTop === 25}">Top 25 school</button>
+      <button class="chip" data-ftoggle="walk" aria-pressed="${f.walk}">Kids can walk</button>
+      <button class="chip" data-ftoggle="plan" aria-pressed="${f.plan}">Has floor plan</button>
+      <label class="chip sort"><span class="sr">Sort</span><select data-sort>${SORTS.map(([k, l]) => `<option value="${k}"${state.sort === k ? " selected" : ""}>Sort: ${l}</option>`).join("")}</select></label></div>
+    ${state.showFilters ? `<div class="fpanel">
+      ${sel("priceMax", "Max price", [4, 5, 6, 7, 7.5, 8].map((m) => [m * 1e6, m.toLocaleString("da-DK") + " M kr"]))}
+      ${sel("minArea", "Min size", [80, 100, 120, 140, 160, 180].map((m) => [m, m + " m²"]))}
+      ${sel("minRooms", "Bedrooms", [3, 4, 5, 6].map((r) => [r, `${r - 1}+`]))}
+      ${sel("stationMax", "S-train within", [[500, "0,5 km"], [1000, "1 km"], [1500, "1,5 km"], [2000, "2 km"], [3000, "3 km"], [0, "Any distance"]])}
+      ${sel("noiseMax", "Road noise", [[55, "Under 55 dB (quiet)"], [58, "Under 58 dB"], [65, "Under 65 dB"], [0, "Any"]])}
+      ${sel("schoolTop", "District school rank", [[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]])}
+      <div class="fl wide"><span>Areas</span><div class="area-chips">${areas.map((a) => `<button class="chip sm" data-farea="${esc(a)}" aria-pressed="${f.areas.includes(a)}">${esc(a)}</button>`).join("")}</div></div>
+      <div class="fl wide fbtns"><button class="link-btn" data-freset style="color:var(--mute)">Reset to our criteria</button><button class="btn" data-fopen>Show houses</button></div>
+    </div>` : `<p class="fsum">${esc(summary)}</p>`}`;
+}
+
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
-  const live = state.listings.filter((h) => h.matches && !isSold(h) && myVote(h.id) !== -1);
+  const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);
   renderSchools(document.getElementById("schools"), live, { esc, kr, km }, () => state.mode === "schools" && render());
 }
 
@@ -272,7 +346,10 @@ app.addEventListener("click", async (e) => {
   if (t.dataset.mode) { state.mode = t.dataset.mode; render(); window.scrollTo(0, 0); }
   else if ("school" in t.dataset) { if (t.dataset.school) selectSchool(t.dataset.school); state.mode = "schools"; render(); window.scrollTo(0, 0); }
   else if (t.dataset.tab) { state.tab = t.dataset.tab; state.toast = null; render(); window.scrollTo(0, 0); }
-  else if (t.dataset.f) { state[t.dataset.f] = !state[t.dataset.f]; render(); }
+  else if ("fopen" in t.dataset) { state.showFilters = !state.showFilters; render(); }
+  else if (t.dataset.ftoggle) { const k = t.dataset.ftoggle; state.f[k] = k === "schoolTop" ? (state.f.schoolTop === 25 ? 0 : 25) : !state.f[k]; saveFilters(); render(); }
+  else if (t.dataset.farea) { const a = t.dataset.farea, s = new Set(state.f.areas); s.has(a) ? s.delete(a) : s.add(a); state.f.areas = [...s]; saveFilters(); render(); }
+  else if ("freset" in t.dataset) { state.f = { ...DEFAULT_FILTERS }; saveFilters(); render(); }
   else if (t.dataset.vote) vote(t.closest(".post").dataset.id, Number(t.dataset.vote));
   else if ("undo" in t.dataset) vote(state.toast, -1);
   else if ("talk" in t.dataset) { const id = t.closest(".post").dataset.id; state.open.has(id) ? state.open.delete(id) : state.open.add(id); render(); if (state.open.has(id)) document.getElementById("c-" + id)?.focus(); }
@@ -291,6 +368,14 @@ app.addEventListener("click", async (e) => {
     if (error) alertBar("Could not remove: " + error.message);
     await load(); renderAccess();
   }
+});
+
+app.addEventListener("change", (e) => {
+  if (e.target.dataset?.sort != null) { state.sort = e.target.value; localStorage.setItem("hf-sort", state.sort); render(); return; }
+  const k = e.target.dataset?.fsel;
+  if (!k) return;
+  state.f[k] = Number(e.target.value);
+  saveFilters(); render();
 });
 
 app.addEventListener("submit", async (e) => {
