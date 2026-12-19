@@ -3,10 +3,11 @@
 MUNICIPALITIES = [
     "gentofte", "lyngby-taarbaek", "gladsaxe",          # inner north
     "rudersdal", "furesoe", "hoersholm", "alleroed",    # middle north
+    "hvidovre", "roedovre",                             # west
 ]
 # Extra neighbourhoods inside a bigger municipality: (municipality slug, zip codes)
 ZIP_AREAS = [
-    ("koebenhavn", ["2500"]),   # Valby
+    ("koebenhavn", ["2500", "2720"]),   # Valby, Vanløse
 ]
 ADDRESS_TYPES = ["villa", "terraced house"]
 PRICE_MAX = 8_000_000

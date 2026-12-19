@@ -1,7 +1,8 @@
 // "Best schools" view: school first, then the houses in its district that fit our criteria.
 // Data comes from data/schools.json + data/school_districts.geojson (built monthly by scripts/build_schools.py).
 
-const SEARCH_MUNIS = ["Gentofte", "Lyngby-Taarbæk", "Gladsaxe", "Rudersdal", "Furesø", "Hørsholm", "Allerød"];
+const SEARCH_AREAS = ["Valby", "Vanløse"]; // parts of København we search in
+const SEARCH_MUNIS = ["Gentofte", "Lyngby-Taarbæk", "Gladsaxe", "Rudersdal", "Furesø", "Hørsholm", "Allerød", "Hvidovre", "Rødovre"];
 const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
 const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
 const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
@@ -21,6 +22,7 @@ export async function loadSchools() {
       fetch("data/s_tog_stations.json").then((r) => r.json()).catch(() => ({ stations: [] }))]);
     S.schools = a.schools;
     S.stations = c.stations || [];
+    S.national = a.national || {};
     S.districts = b.features;
     S.schools.forEach((s) => {
       S.byId[s.osm] = s;
@@ -79,7 +81,7 @@ function passF(s) {
 function ranked(listings) {
   const pub = S.schools.filter((s) => s.public && s.district_ids?.length);
   const rows = pub.map((s) => ({ s, houses: housesIn(s, listings) }));
-  const inScope = (S.scope === "all" ? rows : rows.filter((r) => SEARCH_MUNIS.includes(r.s.municipality) || r.houses.length)).filter((r) => passF(r.s));
+  const inScope = (S.scope === "all" ? rows : rows.filter((r) => SEARCH_MUNIS.includes(r.s.municipality) || SEARCH_AREAS.includes(r.s.areaName) || r.houses.length)).filter((r) => passF(r.s));
   const by = {
     overall: (a, b) => (overallRank(a.s) ?? 9999) - (overallRank(b.s) ?? 9999),
     exams: (a, b) => (b.s.grades?.avg ?? -1) - (a.s.grades?.avg ?? -1),
@@ -187,23 +189,56 @@ function schoolCard(r, rank, h, open) {
   const { esc, kr, km } = h;
   const pics = photosOf(s);
   const g = s.grades;
+  const P = s.pct || {};
+  const N = S.national || {};
+  const dk = (v, d = 1) => (v == null ? "–" : Number(v).toFixed(d).replace(".", ","));
+  const tier = (p, at = 50) => (p >= 90 ? ["Top 10% · better than DK average", "t1"] : p >= 75 ? ["Top 25% · better than DK average", "t2"] : p >= at ? ["Better than DK average", "t3"] : p >= 25 ? ["Worse than DK average", "t4"] : ["Bottom 25% · worse than DK average", "t5"]);
+  // One row per measure: a 0-100 track of where the school sits among all Danish public schools (right = better).
+  const row = (label, key, value, unit, hint) => {
+    if (P[key] == null) return "";
+    const [verdict, cls] = tier(P[key], N[key]?.avg_pct ?? 50);
+    const avg = N[key]?.avg, avgAt = N[key]?.avg_pct ?? 50;
+    const tip = `${label}: ${value}${unit} · Danish average ${dk(avg, key === "teachers" ? 0 : 1)}${unit} · better than ${P[key]}% of Danish public schools`;
+    return `<div class="cmp" title="${esc(tip)}"><div class="cmp-l"><span>${label}</span>${hint ? `<small>${hint}</small>` : ""}</div>
+      <b class="cmp-v">${value}${unit}<small>DK avg ${dk(avg, key === "teachers" ? 0 : 1)}${unit}</small></b>
+      <div class="cmp-t" role="img" aria-label="${esc(tip)}"><i class="fill ${cls}" style="width:${Math.max(3, P[key])}%"></i><i class="mid" style="left:${avgAt}%"></i></div>
+      <span class="cmp-x ${cls}">${verdict}</span></div>`;
+  };
   const wb = s.wellbeing || {};
-  const hist = g?.history ? Object.entries(g.history).slice(-6) : [];
-  const stat = (label, value, note = "") => `<div class="st"><span>${label}</span><b>${value}</b>${note ? `<small>${note}</small>` : ""}</div>`;
-  const facts = `<div class="stats">
-    ${g?.score_rank ? stat("Overall rank", `#${g.score_rank}`, `of ${g.of} · exams 70%, well-being 30%`) : ""}
-    ${g?.avg != null ? stat("Exam average", g.avg.toFixed(1).replace(".", ","), `#${g.rank} in Denmark · 9th grade ${esc(g.year)}`) : stat("Exam average", "–", "not published")}
-    ${g?.avg3 ? stat("3-year average", g.avg3.toFixed(1).replace(".", ","), "steadier than one year") : ""}
-    ${wb["Generel trivsel"] ? stat("Well-being", `${wb["Generel trivsel"].toFixed(1).replace(".", ",")}/5`, `social ${String(wb["Social trivsel"] ?? "–").replace(".", ",")} · calm ${String(wb["Ro og orden"] ?? "–").replace(".", ",")} · learning ${String(wb["Faglig trivsel"] ?? "–").replace(".", ",")}`) : ""}
-    ${s.absence ? stat("Pupil absence", `${s.absence.value.toFixed(1).replace(".", ",")} %`, "of school days · Denmark ≈ 7 %") : ""}
-    ${s.qualified_teachers ? stat("Qualified teachers", `${Math.round(s.qualified_teachers.value)} %`, "lessons taught by a teacher trained in the subject") : ""}
-    ${s.pupils_per_teacher ? stat("Pupils per teacher", s.pupils_per_teacher.value.toFixed(1).replace(".", ","), esc(s.pupils_per_teacher.year)) : ""}
-    ${stat("Pupils", s.pupils ? s.pupils.toLocaleString("da-DK") : "–")}
-    ${stat("SFO", s.web?.sfo ? "Yes" : "Unknown", s.web?.sfo ? "after-school care" : "not found on website")}
-    ${s.station ? stat("S-train", esc(s.station.name), `${km(s.station.m)} · ${Math.max(1, Math.round((s.station.m * 1.3) / 80))} min walk`) : ""}
-  </div>
-  ${hist.length > 2 ? (() => { const vs = hist.map(([, v]) => v), lo = Math.min(...vs), hi = Math.max(...vs);
-    return `<div class="trend-h">Exam average, last ${hist.length} years</div><div class="trend" aria-label="Exam average by year">${hist.map(([y, v]) => `<span style="--h:${Math.round(14 + ((v - lo) / (hi - lo || 1)) * 36)}px"><em>${String(v).replace(".", ",")}</em><i></i><small>${esc(y.slice(0, 4))}</small></span>`).join("")}</div>`; })() : ""}`;
+  const hist = g?.history ? Object.entries(g.history).slice(-8) : [];
+  let trend = "";
+  if (hist.length > 2) {
+    const vs = hist.map(([, v]) => v), lo = Math.min(...vs, N.exams?.avg ?? 99) - 0.3, hi = Math.max(...vs) + 0.3;
+    const W = 300, H = 96, px = (i) => 14 + (i * (W - 50)) / (hist.length - 1), py = (v) => 10 + ((hi - v) / (hi - lo)) * (H - 34);
+    const med = N.exams?.avg;
+    trend = `<div class="sec-h">Exam average over time</div>
+      <svg class="trend-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Exam average by year: ${hist.map(([y, v]) => `${y} ${v}`).join(", ")}">
+        ${med != null ? `<line x1="10" x2="${W - 62}" y1="${py(med)}" y2="${py(med)}" class="t-med"/><text x="${W - 58}" y="${py(med) + 3}" class="t-medl">DK avg ${dk(med)}</text>` : ""}
+        <polyline points="${hist.map(([, v], i) => `${px(i)},${py(v)}`).join(" ")}" class="t-line"/>
+        ${hist.map(([y, v], i) => `<g><circle cx="${px(i)}" cy="${py(v)}" r="${i === hist.length - 1 ? 5 : 3.5}" class="t-dot${i === hist.length - 1 ? " last" : ""}"/><circle cx="${px(i)}" cy="${py(v)}" r="14" class="t-hit"><title>${esc(y)}: ${dk(v)}</title></circle>
+          <text x="${px(i)}" y="${H - 6}" class="t-x">${esc(y.slice(2, 4))}/${esc(y.slice(7, 9))}</text></g>`).join("")}
+        <text x="${px(hist.length - 1) + 8}" y="${py(vs[vs.length - 1]) + 4}" class="t-lab">${dk(vs[vs.length - 1])}</text>
+      </svg>`;
+  }
+  const facts = `
+    ${g?.score_rank ? `<div class="hero"><div class="big">#${g.score_rank}</div><div><b>in Denmark overall</b><small>of ${g.of} public schools · exams count 70%, well-being 30%</small></div></div>` : '<p class="muted">No published exam results for this school.</p>'}
+    ${Object.keys(P).length ? `<div class="sec-h">Compared with all Danish public schools <small>bar = how many schools it beats · white line = Danish average</small></div>
+    <div class="cmps">
+      ${row("Exam average", "exams", dk(g?.avg), "", `9th grade ${esc(g?.year || "")}`)}
+      ${row("Well-being", "wellbeing", dk(wb["Generel trivsel"]), "/5", "pupil survey")}
+      ${row("Calm in class", "calm", dk(wb["Ro og orden"]), "/5", "")}
+      ${row("Friends & social", "social", dk(wb["Social trivsel"]), "/5", "")}
+      ${row("Enjoys learning", "learning", dk(wb["Faglig trivsel"]), "/5", "")}
+      ${row("Pupil absence", "absence", dk(s.absence?.value), " %", "lower is better")}
+      ${row("Qualified teachers", "teachers", dk(s.qualified_teachers?.value, 0), " %", "trained in the subject")}
+      ${row("Pupils per teacher", "ppt", dk(s.pupils_per_teacher?.value), "", "fewer is better")}
+    </div>` : ""}
+    ${trend}
+    <div class="tiles">
+      <div class="tile"><span>Pupils</span><b>${s.pupils ? s.pupils.toLocaleString("da-DK") : "–"}</b>${N.pupils ? `<small>DK avg ${N.pupils.avg.toLocaleString("da-DK")}</small>` : ""}</div>
+      <div class="tile"><span>SFO</span><b>${s.web?.sfo ? "Yes" : "?"}</b><small>${s.web?.sfo ? "after-school care" : "not on website"}</small></div>
+      ${s.station ? `<div class="tile"><span>S-train</span><b>${esc(s.station.name)}</b><small>${Math.max(1, Math.round((s.station.m * 1.3) / 80))} min walk</small></div>` : ""}
+    </div>`;
   const pills = [...(s.web?.highlights || []).map((x) => `<span class="pill hi">${esc(x)}</span>`),
     ...(s.facilities || []).map((f) => `<span class="pill">${esc(f.type)} · ${f.m < 1000 ? f.m + " m" : km(f.m)}</span>`)];
   const site = s.web?.url || s.website;
@@ -238,7 +273,7 @@ function privateCard(s, h) {
 }
 
 function schoolFilters() {
-  const pub = S.schools.filter((s) => s.public && s.district_ids?.length && (S.scope === "all" || SEARCH_MUNIS.includes(s.municipality) || s.municipality === "København"));
+  const pub = S.schools.filter((s) => s.public && s.district_ids?.length && (S.scope === "all" || SEARCH_MUNIS.includes(s.municipality) || SEARCH_AREAS.includes(s.areaName)));
   const areas = [...new Set(pub.map((s) => s.areaName).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
   const stations = [...new Set(pub.filter((s) => s.station && s.station.m <= 1500).map((s) => s.station.name))].sort((a, b) => a.localeCompare(b, "da"));
   const f = S.f;

@@ -19,7 +19,7 @@ function loadFilters() {
   try { return { ...DEFAULT_FILTERS, ...JSON.parse(localStorage.getItem("hf-filters") || "{}") }; } catch { return { ...DEFAULT_FILTERS }; }
 }
 function saveFilters() { localStorage.setItem("hf-filters", JSON.stringify(state.f)); }
-const areaOf = (h) => (String(h.zip) === "2500" ? "Valby" : h.municipality || h.city);
+const areaOf = (h) => ({ 2500: "Valby", 2720: "Vanløse" }[h.zip] || h.municipality || h.city);
 const schoolOf = (h) => (h.school_id ? getSchool(h.school_id) : null);
 const rankOf = (h) => schoolOf(h)?.grades?.score_rank ?? schoolOf(h)?.grades?.rank ?? null;
 function passes(h) {

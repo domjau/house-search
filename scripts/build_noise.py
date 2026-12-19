@@ -24,7 +24,7 @@ SOURCES = [
 PAGE = 1000
 BBOXES = [
     (55.72, 12.28, 55.93, 12.63),  # north of Copenhagen (lat/lon box)
-    (55.64, 12.46, 55.69, 12.54),  # Valby
+    (55.59, 12.39, 55.715, 12.54),  # Valby, Vanløse, Hvidovre, Rødovre
 ]
 NS = {
     "wfs": "http://www.opengis.net/wfs/2.0",

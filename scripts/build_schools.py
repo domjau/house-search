@@ -335,6 +335,10 @@ def school_stats(api_key):
     for e in scored:
         e["score_rank"] = next(j for j, o in enumerate(scored) if o["score"] == e["score"]) + 1
     extra_stats(api_key, by)
+    national_percentiles(by)
+    pv = [int(p["value"]) for p in pupils if p["Skoleår"] == max(x["Skoleår"] for x in pupils) and p.get("Institutionstype", "Folkeskoler") == "Folkeskoler" and p["value"] >= 50]
+    if pv:
+        NATIONAL["pupils"] = {"avg": round(sum(pv) / len(pv))}
     pyears = sorted({p["Skoleår"] for p in pupils})
     for p in pupils:
         if p["Skoleår"] == pyears[-1] and p["Institutionsnummer"] in by and p["value"] >= 50:  # tiny counts are data errors
@@ -412,6 +416,41 @@ def extra_stats(api_key, by):
         print("socioeconomic reference request failed:", ex)
 
 
+NATIONAL = {}
+
+
+def national_percentiles(by):
+    """For each measure: where every school sits among Danish public schools (0-100, higher = better),
+    plus the national median, so the website can draw 'compared with Denmark' bars."""
+    measures = {
+        "exams": (lambda e: e.get("avg"), True),
+        "wellbeing": (lambda e: (e.get("wellbeing") or {}).get("Generel trivsel"), True),
+        "social": (lambda e: (e.get("wellbeing") or {}).get("Social trivsel"), True),
+        "calm": (lambda e: (e.get("wellbeing") or {}).get("Ro og orden"), True),
+        "learning": (lambda e: (e.get("wellbeing") or {}).get("Faglig trivsel"), True),
+        "support": (lambda e: (e.get("wellbeing") or {}).get("Støtte og inspiration"), True),
+        "absence": (lambda e: (e.get("absence") or {}).get("value"), False),
+        "teachers": (lambda e: (e.get("qualified_teachers") or {}).get("value"), True),
+        "ppt": (lambda e: (e.get("pupils_per_teacher") or {}).get("value"), False),  # fewer pupils per teacher = better
+    }
+    for key, (get, higher) in measures.items():
+        vals = sorted(v for v in (get(e) for e in by.values()) if v is not None)
+        if not vals:
+            continue
+        mean = sum(vals) / len(vals)
+        below = (sum(1 for x in vals if x < mean) + 0.5 * sum(1 for x in vals if x == mean)) / len(vals)
+        # avg_pct: where a school exactly at the Danish average would sit on the same 0-100 (higher = better) scale
+        NATIONAL[key] = {"avg": round(mean, 2), "median": vals[len(vals) // 2], "min": vals[0], "max": vals[-1], "n": len(vals),
+                         "avg_pct": round(100 * (below if higher else 1 - below))}
+        for e in by.values():
+            v = get(e)
+            if v is None:
+                continue
+            below = sum(1 for x in vals if x < v) + 0.5 * sum(1 for x in vals if x == v)
+            p = below / len(vals)
+            e.setdefault("pct", {})[key] = round(100 * (p if higher else 1 - p))
+
+
 def match_stats(school, stats):
     """Find a school's official statistics by name within its municipality."""
     words = " ".join(norm(school["name"]))
@@ -480,7 +519,7 @@ def main():
         except FileNotFoundError:
             old = {}
         for s in schools:
-            for k in ("grades", "pupils", "pupils_year", "wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift"):
+            for k in ("grades", "pupils", "pupils_year", "wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift", "pct"):
                 if k in old.get(s["osm"], {}):
                     s[k] = old[s["osm"]][k]
     for s in schools:  # one at a time: Wikimedia rate-limits parallel requests
@@ -488,7 +527,13 @@ def main():
             s["photos"] = commons_photos(s["lat"], s["lon"], s["name"])
 
     (DATA / "school_districts.geojson").write_text(json.dumps({"type": "FeatureCollection", "source": "GeoDanmark GeoFA, FKG 5710", "features": features}, ensure_ascii=False, separators=(",", ":")))
-    (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "schools": schools}, ensure_ascii=False, indent=1))
+    national = NATIONAL
+    if not national:  # no API key: keep last national figures
+        try:
+            national = json.loads((DATA / "schools.json").read_text()).get("national", {})
+        except FileNotFoundError:
+            national = {}
+    (DATA / "schools.json").write_text(json.dumps({"source": "OpenStreetMap, GeoFA, uddannelsesstatistik.dk", "national": national, "schools": schools}, ensure_ascii=False, indent=1))
     print("wrote", len(features), "districts and", len(schools), "schools")
 
 
@@ -500,7 +545,7 @@ def add_grades(schools, stats):
         e = match_stats(s, stats)
         if e:
             s["grades"] = {k: e[k] for k in ("avg", "avg3", "year", "history", "rank", "of", "score", "score_rank") if k in e} | {"official_name": e["name"]}
-            for k in ("wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift"):
+            for k in ("wellbeing", "absence", "qualified_teachers", "pupils_per_teacher", "lift", "pct"):
                 if e.get(k):
                     s[k] = e[k]
             if e.get("pupils"):
@@ -517,6 +562,7 @@ def grades_only():
     stats = school_stats(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
     if stats:
         add_grades(data["schools"], stats)
+        data["national"] = NATIONAL
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1))
 
 
