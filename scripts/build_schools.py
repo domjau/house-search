@@ -108,7 +108,8 @@ def facilities():
         p = f["properties"]
         label = FACILITY_TYPES.get(p.get("facil_ty"))
         if label and f.get("geometry"):
-            lon, lat = f["geometry"]["coordinates"][:2]
+            pt = shape(f["geometry"]).representative_point()
+            lon, lat = pt.x, pt.y
             out.append({"type": label, "name": p.get("navn") or label, "lat": lat, "lon": lon})
     return out
 
