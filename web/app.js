@@ -133,9 +133,19 @@ function inTab(h, tab) {
 }
 
 // ---------- data ----------
+// The database returns at most 1000 rows per request, so listings are fetched in pages.
+async function allListings() {
+  const out = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await sb.from("listings").select("*").order("first_seen", { ascending: false }).order("id").range(from, from + 999);
+    if (error) return { error };
+    out.push(...data);
+    if (data.length < 1000) return { data: out };
+  }
+}
 async function load() {
   const [l, v, m, r, c] = await Promise.all([
-    sb.from("listings").select("*").order("first_seen", { ascending: false }).limit(2000),
+    allListings(),
     sb.from("votes").select("*"),
     sb.from("members").select("*").order("invited_at"),
     sb.from("scan_runs").select("*").not("finished_at", "is", null).order("id", { ascending: false }).limit(1),
