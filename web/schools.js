@@ -1,8 +1,8 @@
 // "Best schools" view: school first, then the houses in its district that fit our criteria.
 // Data comes from data/schools.json + data/school_districts.geojson (built monthly by scripts/build_schools.py).
 
-const SEARCH_AREAS = ["Valby", "Vanløse"]; // parts of København we search in
-const SEARCH_MUNIS = ["Gentofte", "Lyngby-Taarbæk", "Gladsaxe", "Rudersdal", "Furesø", "Hørsholm", "Allerød", "Hvidovre", "Rødovre"];
+const SEARCH_AREAS = []; // parts of København we search in (now all of it)
+const SEARCH_MUNIS = ["København", "Frederiksberg", "Ballerup", "Brøndby", "Dragør", "Gentofte", "Gladsaxe", "Glostrup", "Herlev", "Albertslund", "Hvidovre", "Høje-Taastrup", "Lyngby-Taarbæk", "Rødovre", "Ishøj", "Tårnby", "Vallensbæk", "Furesø", "Allerød", "Fredensborg", "Hillerød", "Hørsholm", "Rudersdal", "Egedal", "Greve"];
 export const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
 export const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
 export const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';

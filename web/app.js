@@ -21,7 +21,9 @@ function loadFilters() {
   try { return { ...DEFAULT_FILTERS, ...JSON.parse(localStorage.getItem("hf-filters") || "{}") }; } catch { return { ...DEFAULT_FILTERS }; }
 }
 function saveFilters() { localStorage.setItem("hf-filters", JSON.stringify(state.f)); }
-const areaOf = (h) => ({ 2500: "Valby", 2720: "Vanløse" }[h.zip] || h.municipality || h.city);
+// København is split into its bydele by postcode; elsewhere the municipality.
+const CPH_BYDEL = { 2100: "Østerbro", 2150: "Nordhavn", 2200: "Nørrebro", 2300: "Amager", 2400: "Nordvest", 2450: "Sydhavn", 2500: "Valby", 2700: "Brønshøj", 2720: "Vanløse", 2770: "Kastrup", 2791: "Dragør" };
+const areaOf = (h) => CPH_BYDEL[h.zip] || (h.zip >= 1000 && h.zip < 2000 ? "Indre By" : null) || h.municipality || h.city;
 const schoolOf = (h) => (h.school_id ? getSchool(h.school_id) : null);
 const rankOf = (h) => schoolOf(h)?.grades?.score_rank ?? schoolOf(h)?.grades?.rank ?? null;
 // Workplaces (approximate building positions). Bike time = straight line x 1.3 for real streets, at 16 km/h.

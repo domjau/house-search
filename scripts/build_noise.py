@@ -22,9 +22,9 @@ SOURCES = [
     "https://haleconnect.com/ows/services/org.223.e7df8b1d-678e-41db-992e-d470e063e648_wfs",  # agglomeration
 ]
 PAGE = 1000
-BBOXES = [
-    (55.72, 12.28, 55.93, 12.63),  # north of Copenhagen (lat/lon box)
-    (55.59, 12.39, 55.715, 12.54),  # Valby, Vanløse, Hvidovre, Rødovre
+BBOXES = [  # greater Copenhagen, in four tiles so each WFS request stays small
+    (55.76, 12.15, 55.97, 12.42), (55.76, 12.42, 55.97, 12.70),
+    (55.55, 12.15, 55.76, 12.42), (55.55, 12.42, 55.76, 12.70),
 ]
 NS = {
     "wfs": "http://www.opengis.net/wfs/2.0",

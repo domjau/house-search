@@ -1,14 +1,13 @@
 """Search criteria. Change these to change what the scanner keeps."""
 
-MUNICIPALITIES = [
-    "gentofte", "lyngby-taarbaek", "gladsaxe",          # inner north
-    "rudersdal", "furesoe", "hoersholm", "alleroed",    # middle north
-    "hvidovre", "roedovre",                             # west
+MUNICIPALITIES = [   # all of greater Copenhagen (the same 25 municipalities as the school data)
+    "koebenhavn", "frederiksberg",
+    "gentofte", "lyngby-taarbaek", "gladsaxe", "herlev", "ballerup", "furesoe", "rudersdal",
+    "hoersholm", "alleroed", "egedal", "fredensborg", "hilleroed",
+    "roedovre", "hvidovre", "glostrup", "albertslund", "broendby", "vallensbaek", "ishoej", "hoeje-taastrup", "greve",
+    "taarnby", "dragoer",
 ]
-# Extra neighbourhoods inside a bigger municipality: (municipality slug, zip codes)
-ZIP_AREAS = [
-    ("koebenhavn", ["2500", "2720"]),   # Valby, Vanløse
-]
+ZIP_AREAS = []   # whole municipalities now; kept for narrowing a municipality to some zip codes
 ADDRESS_TYPES = ["villa", "terraced house"]
 PRICE_MAX = 8_000_000
 MIN_LIVING_AREA = 100      # m²
