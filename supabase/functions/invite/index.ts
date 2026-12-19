@@ -28,9 +28,10 @@ Deno.serve(async (req) => {
   if (action === "invite") {
     const { error: e1 } = await admin.from("members").upsert({ email: addr, role: "member" }, { onConflict: "email", ignoreDuplicates: true });
     if (e1) return json({ error: e1.message }, 500);
-    const { error: e2 } = await admin.auth.admin.inviteUserByEmail(addr, { redirectTo });
-    // Already has an account: they can just sign in with a magic link.
-    if (e2 && !/already/i.test(e2.message)) return json({ error: e2.message }, 500);
+    // Email them a sign-in link right away (creates their login on first use).
+    const anon = createClient(url, Deno.env.get("SUPABASE_ANON_KEY")!, { auth: { persistSession: false } });
+    const { error: e2 } = await anon.auth.signInWithOtp({ email: addr, options: { shouldCreateUser: true, emailRedirectTo: redirectTo } });
+    if (e2) return json({ error: "Added, but the email could not be sent: " + e2.message }, 500);
     return json({ ok: true });
   }
   if (action === "remove") {

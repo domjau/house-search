@@ -40,3 +40,23 @@ create policy "members write own votes" on public.votes for insert to authentica
 create policy "members change own votes" on public.votes for update to authenticated using (lower(user_email) = lower(auth.jwt()->>'email')) with check (private.is_member());
 create policy "members delete own votes" on public.votes for delete to authenticated using (lower(user_email) = lower(auth.jwt()->>'email'));
 create policy "members read runs" on public.scan_runs for select to authenticated using (private.is_member());
+
+-- Group discussion (added later)
+alter table public.members add column display_name text;
+create table public.comments (
+  id bigint generated always as identity primary key,
+  listing_id text not null references public.listings(id) on delete cascade,
+  parent_id bigint references public.comments(id) on delete cascade,
+  user_email text not null, body text not null check (length(body) between 1 and 2000),
+  created_at timestamptz not null default now()
+);
+alter table public.comments enable row level security;
+create policy "members read comments" on public.comments for select to authenticated using (private.is_member());
+create policy "members write own comments" on public.comments for insert to authenticated with check (private.is_member() and lower(user_email) = lower(auth.jwt()->>'email'));
+create policy "authors delete own comments" on public.comments for delete to authenticated using (lower(user_email) = lower(auth.jwt()->>'email'));
+create policy "members set own name" on public.members for update to authenticated using (lower(email) = lower(auth.jwt()->>'email')) with check (lower(email) = lower(auth.jwt()->>'email'));
+revoke update on public.members from authenticated;
+grant update (display_name) on public.members to authenticated;
+alter table public.votes replica identity full;
+alter table public.comments replica identity full;
+alter publication supabase_realtime add table public.comments, public.votes;

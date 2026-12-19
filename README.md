@@ -31,11 +31,15 @@ GitHub Actions (daily 05:00 UTC)
        ├─ Supabase (Postgres) ─────── listings, votes, members
        └─ SMTP ───────────────────── morning email to everyone in `members`
 web/ (GitHub Pages) ── Supabase login (magic link, invite only) + row-level security
+supabase/functions/login ── sends sign-in links to invited emails only
 supabase/functions/invite ── owner-only invite/remove
 ```
 
 - **New:** first seen in the last 3 days and on the market ≤ 14 days.
-- **Thumbs down** hides a house for you only. **Thumbs up** is shared; "Both like" shows when two people liked it.
+- **Group discussion:** every house has a comment thread with replies, and everyone sees comments and votes appear live.
+  The **Discussed** tab lists houses with comments, latest first.
+- **Votes:** thumbs down hides a house for you only, but others still see your "No". A card shows
+  **ALL YES** when everyone who voted liked it, and **DEBATE** when votes are split.
 - **Sold:** when a listing disappears it shows as off the market; when the sale is registered (usually a few weeks later) the sold price appears.
 - **Price drops** are tracked in `price_history` and shown on the card and in the email.
 
@@ -60,7 +64,11 @@ GitHub › Settings › Secrets and variables › Actions:
 - `SMTP_USER`, `SMTP_PASSWORD` – a Gmail address and an [app password](https://myaccount.google.com/apppasswords)
 
 Supabase › Authentication › URL configuration: Site URL `https://domjau.github.io/house-search/`.
-Supabase › Authentication › Sign In / Providers: turn off "Allow new users to sign up".
+Supabase › Authentication › Emails › SMTP settings: use the same Gmail + app password, otherwise
+Supabase's built-in mailer only sends a few sign-in emails per hour.
+
+Sign-in is invite-only: the website asks the `login` function for a link, and it only sends one to
+emails in `members`. Anyone else who signs up some other way sees nothing (row-level security).
 
 GitHub only runs scheduled jobs in repositories with activity in the last 60 days; if the morning
 scan stops, run "Daily scan" once by hand from the Actions tab.
