@@ -130,6 +130,11 @@ const CHAPTERS = [
     ["Schools", "Exam results, well-being, absence and teachers from uddannelsesstatistik.dk (Ministry of Children and Education). Districts from GeoFA."],
     ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap."],
   ] },
+  { id: "insights", n: "★", t: "Insights", s: "What moves the price", items: [
+    ["Price model", "A statistical model on all scanned houses shows how much a better school, a shorter S-train walk and being closer to Copenhagen add to the price per m²."],
+    ["Heatmap and curves", "School rank × S-train distance heatmap, price by S-train distance, and a scatter of every house you can explore."],
+    ["Good value map", "Houses priced below what the model expects show green on the map, with a list of the best-value ones near top-200 schools."],
+  ] },
   { id: "email", n: "06", t: "Morning email", s: "Only the houses worth your coffee", items: [
     ["Every day at 06:00", "New houses, price drops and sold prices, but only Perfect matches: top-25 school, S-train within 1,5 km, and both of you bike to work in 30 minutes or less."],
     ["Everything on the card", "School rank, S-train, noise and both bike times are in the email too."],

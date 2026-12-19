@@ -1,6 +1,7 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_KEY, NOISE_LIMIT_DB } from "./config.js";
-import { renderSchools, selectSchool, unfocusSchool, loadSchools, getSchool } from "./schools.js";
+import { renderSchools, selectSchool, unfocusSchool, loadSchools, getSchool, schoolsReady } from "./schools.js";
+import { renderInsights } from "./insights.js";
 import { openTour, tourSeen, guideHTML, wireGuide } from "./tour.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
@@ -186,6 +187,7 @@ function renderInner() {
   if (state.view === "guide") { app.innerHTML = guideHTML(); wireGuide(app); return; }
   if (!tourSeen() && !document.querySelector(".tour")) setTimeout(() => openTour(tourCtx()), 400);
   if (state.mode === "schools") return renderSchoolsPage();
+  if (state.mode === "insights") return renderInsightsPage();
   renderFeed();
 }
 
@@ -232,8 +234,8 @@ function header() {
   return `<div class="top"><div class="wrap">
     <div class="row"><h1><img src="logo.svg" alt="" width="26" height="26">House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
       <button data-go="guide" class="guide-btn">Guide</button><button data-go="access">Access</button></div></div>
-    <div class="mode" role="group" aria-label="View"><button data-mode="houses" aria-pressed="${state.mode === "houses"}">Houses</button><button data-mode="schools" aria-pressed="${state.mode === "schools"}">Best schools</button></div>
-    ${state.mode === "schools" ? "" : `<nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>`}
+    <div class="mode" role="group" aria-label="View"><button data-mode="houses" aria-pressed="${state.mode === "houses"}">Houses</button><button data-mode="schools" aria-pressed="${state.mode === "schools"}">Best schools</button><button data-mode="insights" aria-pressed="${state.mode === "insights"}">Insights</button></div>
+    ${state.mode !== "houses" ? "" : `<nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>`}
   </div></div>`;
 }
 
@@ -412,6 +414,14 @@ function filterBar() {
     </div>` : `<p class="fsum">${esc(summary)}</p>`}`;
 }
 
+function renderInsightsPage() {
+  app.innerHTML = `${header()}<div class="wrap wide" id="insights"></div>`;
+  renderInsights(document.getElementById("insights"), state.listings, {
+    isSold, getSchool, bikeTimes, schoolsReady, loadSchools,
+    rerender: () => state.mode === "insights" && render(),
+    goHouse: (id) => { state.mode = "houses"; state.tab = "all"; render(); requestAnimationFrame(() => { const el = document.querySelector(`.post[data-id="${CSS.escape(id)}"]`); if (el) el.scrollIntoView({ block: "start" }); else alertBar("That house is hidden by your filters."); }); },
+  });
+}
 function renderSchoolsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
   const live = state.listings.filter((h) => passes(h) && !isSold(h) && myVote(h.id) !== -1);

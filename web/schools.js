@@ -3,9 +3,9 @@
 
 const SEARCH_AREAS = ["Valby", "Vanløse"]; // parts of København we search in
 const SEARCH_MUNIS = ["Gentofte", "Lyngby-Taarbæk", "Gladsaxe", "Rudersdal", "Furesø", "Hørsholm", "Allerød", "Hvidovre", "Rødovre"];
-const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
-const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
-const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
+export const TILES = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}";
+export const LABELS = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
+export const TILE_CREDIT = 'Tiles &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors';
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const S = { schools: null, districts: null, stations: [], byId: {}, err: null, selected: null, scope: "ours", map: null, mapEl: null, layers: null, fitted: null,
@@ -37,6 +37,7 @@ export async function loadSchools() {
   }
 }
 
+export const schoolsReady = () => !!S.schools;
 export function getSchool(id) { return S.byId[id] || null; }
 
 export function unfocusSchool() { S.focus = false; }
@@ -97,7 +98,7 @@ function ranked(listings) {
 }
 
 // ---------- map ----------
-function loadLeaflet() {
+export function loadLeaflet() {
   if (window.L) return Promise.resolve();
   return new Promise((ok, fail) => {
     const css = document.createElement("link");
