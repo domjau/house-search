@@ -98,7 +98,7 @@ export function openTour(c = {}) {
 // ---------- guide page ----------
 const CHAPTERS = [
   { id: "start", n: "01", t: "Get set up", s: "Two minutes, once", items: [
-    ["Sign in with a code", "Type your email and you get a 6-digit code. It works the same in Safari, Chrome or the Home Screen app."],
+    ["Sign in with an email link", "Type your email and tap the link we send you. You stay signed in on that browser for weeks."],
     ["Add it to your Home Screen", "In Chrome on iPhone tap Share, then Add to Home Screen. It opens full screen like an app."],
     ["Set your name", "Tap Access, then Your name, so likes and comments say who you are."],
   ] },

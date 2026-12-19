@@ -195,33 +195,25 @@ function renderLogin(msg = "", email = "") {
   const sent = !!email;
   app.innerHTML = `<div class="wrap page">
     <div><img src="logo.svg" alt="" width="56" height="56" style="display:block;margin-bottom:16px"><h2>House finder</h2>
-      <p>${sent ? `We sent an email to ${esc(email)}. Type the 6-digit code from it here, or tap the link in it.` : "Sign in with the email you were invited with. We'll email you a code."}</p></div>
-    ${sent ? `<form class="form" id="code"><label for="cd">6-digit code</label>
-      <div class="line"><input id="cd" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required placeholder="123456"><button class="btn">Sign in</button></div>
-      <span class="err" role="status">${esc(msg)}</span>
-      <button type="button" class="link-btn" id="back" style="color:var(--mute);text-align:left;padding:0">Use another email</button></form>`
+      <p>${sent ? `Check your inbox: we sent a sign-in link to <b>${esc(email)}</b>. Tap the link in the email and you're in.` : "Sign in with the email you were invited with. We'll email you a sign-in link."}</p></div>
+    ${sent ? `<div class="form"><span class="err" role="status">${esc(msg)}</span>
+      <p class="muted" style="font-size:13px;margin:0">No email after a minute? Look in spam, or send it again.</p>
+      <div class="line"><button class="btn" id="again">Send the link again</button><button type="button" class="link-btn" id="back" style="color:var(--mute)">Use another email</button></div></div>`
     : `<form class="form" id="login"><label for="em">Email</label>
-      <div class="line"><input id="em" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">Send code</button></div>
+      <div class="line"><input id="em" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">Send link</button></div>
       <span class="err" role="status">${esc(msg)}</span></form>`}</div>`;
-  if (sent) {
-    document.getElementById("cd").focus();
-    document.getElementById("back").onclick = () => renderLogin();
-    document.getElementById("code").onsubmit = async (e) => {
-      e.preventDefault();
-      const token = document.getElementById("cd").value.trim();
-      const { error } = await sb.auth.verifyOtp({ email, token, type: "email" });
-      if (error) renderLogin("That code didn't work. Check it, or send a new one.", email);
-    };
-    return;
-  }
-  document.getElementById("login").onsubmit = async (e) => {
-    e.preventDefault();
-    const addr = document.getElementById("em").value.trim().toLowerCase();
+  const send = async (addr) => {
     const { error } = await sb.functions.invoke("login", { body: { email: addr, redirectTo: location.origin + location.pathname } });
     if (!error) return renderLogin("", addr);
     const status = error.context?.status;
-    renderLogin(status === 403 ? "That email hasn't been invited. Ask the owner for access." : "Could not send the email. Try again in a minute.");
+    renderLogin(status === 403 ? "That email hasn't been invited. Ask the owner for access." : status === 429 ? "Too many emails in a short time. Wait a minute and try again." : "Could not send the email. Try again in a minute.", status === 403 ? "" : email);
   };
+  if (sent) {
+    document.getElementById("back").onclick = () => renderLogin();
+    document.getElementById("again").onclick = () => send(email);
+    return;
+  }
+  document.getElementById("login").onsubmit = (e) => { e.preventDefault(); send(document.getElementById("em").value.trim().toLowerCase()); };
 }
 
 function renderNoAccess() {
