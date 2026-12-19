@@ -56,7 +56,8 @@ function inGeom(lon, lat, g) {
 const districtsOf = (s) => S.districts.filter((d) => d.properties.schools.includes(s.osm));
 function housesIn(s, listings) {
   const ds = districtsOf(s);
-  return listings.filter((h) => h.lat && ds.some((d) => inGeom(h.lon, h.lat, d.geometry)));
+  // A district served by several schools (all of Gentofte is one district): each house goes to its nearest school.
+  return listings.filter((h) => h.lat && ds.some((d) => inGeom(h.lon, h.lat, d.geometry) && (d.properties.schools.length === 1 || h.school_id === s.osm)));
 }
 const metres = (a, b, c, d) => {
   const r = 6371000, p1 = (a * Math.PI) / 180, p2 = (c * Math.PI) / 180, dp = p2 - p1, dl = ((d - b) * Math.PI) / 180;
