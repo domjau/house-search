@@ -214,7 +214,8 @@ span.cmp-x{background:none}
 html,body{max-width:100%;overflow-x:hidden}
 @supports (overflow:clip){html,body{overflow-x:clip}}
 html{overscroll-behavior-x:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-.tabs,.filters,.strip,.sc-pics{position:relative;overscroll-behavior-x:contain}
+.tabs,.filters,.sc-pics{position:relative;overscroll-behavior-x:contain}
+.strip{overscroll-behavior-x:contain}
 .chip{position:relative}
 /* iPhone zooms in (and the page slides sideways) when a field's text is under 16px */
 @media (max-width:700px){input,select,textarea{font-size:16px}}
