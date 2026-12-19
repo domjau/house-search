@@ -226,12 +226,11 @@ function schoolCard(r, rank, h, open) {
     const a = avg == null ? null : x(avg), m = x(raw);
     const tip = `${label}: this school ${dk(raw, digits)}${unit}, Danish average ${dk(avg, digits)}${unit}`;
     return `<div class="drow" role="group" aria-label="${esc(tip)}" title="${esc(tip)}">
-      <div class="drow-h"><span>${label}${hint ? ` <small>${hint}</small>` : ""}</span>
-        ${diff != null ? `<b class="dv ${cls}">${even ? "same as average" : `${good ? "better" : "worse"} than average`}</b>` : ""}</div>
+      <span class="dl">${label}</span>
       <div class="dtrack"><div class="dline"></div>
-        ${a != null ? `<div class="dgap ${cls}" style="left:${Math.min(a, m)}%;width:${Math.abs(m - a)}%"></div><div class="dkm" style="left:${a}%"></div><div class="dkl" style="left:${a}%">DK avg ${dk(avg, digits)}${unit}</div>` : ""}
-        <div class="ddot" style="left:${m}%"></div></div>
-      <div class="dme">This school: ${dk(raw, digits)}${unit}</div></div>`;
+        ${a != null ? `<div class="dgap ${cls}" style="left:${Math.min(a, m)}%;width:${Math.abs(m - a)}%"></div><div class="dkm" style="left:${a}%"></div>` : ""}
+        <div class="ddot ${cls}" style="left:${m}%"></div></div>
+      <span class="dn"><b class="${cls}">${dk(raw, digits)}${unit}</b><small>DK ${dk(avg, digits)}</small></span></div>`;
   };
   const row = (label, key, raw, unit, hint, digits = 1) => {
     if (STYLE === "dot") return dotRow(label, key, raw, unit, hint, digits);
@@ -255,7 +254,7 @@ function schoolCard(r, rank, h, open) {
   let trend = "";
   if (hist.length > 2) {
     const vs = hist.map(([, v]) => v), lo = Math.min(...vs, N.exams?.avg ?? 99) - 0.3, hi = Math.max(...vs) + 0.3;
-    const W = 300, H = 96, px = (i) => 14 + (i * (W - 50)) / (hist.length - 1), py = (v) => 10 + ((hi - v) / (hi - lo)) * (H - 34);
+    const W = 300, H = 72, px = (i) => 14 + (i * (W - 50)) / (hist.length - 1), py = (v) => 10 + ((hi - v) / (hi - lo)) * (H - 34);
     const med = N.exams?.avg;
     trend = `<div class="sec-h">Exam average over time</div>
       <svg class="trend-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Exam average by year: ${hist.map(([y, v]) => `${y} ${v}`).join(", ")}">
@@ -268,7 +267,7 @@ function schoolCard(r, rank, h, open) {
   }
   const facts = `
     ${g?.score_rank ? `<div class="hero"><div class="big">#${g.score_rank}</div><div><b>in Denmark overall</b><small>of ${g.of} public schools · exams count 70%, well-being 30%</small></div></div>` : '<p class="muted">No published exam results for this school.</p>'}
-    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>${STYLE === "dot" ? "● this school · grey tick = average of all Danish public schools · coloured gap = how far off" : "big number = this school · small line = average of all Danish public schools"}</small></div>
+    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>${STYLE === "dot" ? "● this school · | Danish average · green = better, orange = worse" : "big number = this school · small line = average of all Danish public schools"}</small></div>
     <div class="${STYLE === "tiles" ? "stiles" : STYLE === "dot" ? "drows" : "cmps"}">
       ${row("Exam average", "exams", g?.avg, "", `9th grade ${esc(g?.year || "")} · scale up to 12`)}
       ${row("Well-being", "wellbeing", wb["Generel trivsel"], "/5", "pupil survey, 1–5")}
