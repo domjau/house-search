@@ -25,7 +25,8 @@ from scanner.geo import meters  # noqa: E402
 DATA = Path(__file__).resolve().parent.parent / "data"
 BBOX = (55.70, 12.26, 55.95, 12.65)  # lat/lon
 GEOFA = "https://geofa.geodanmark.dk/ows/fkg/fkg"
-OVERPASS = "https://overpass-api.de/api/interpreter"
+OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+            "https://overpass.kumi.systems/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
 MUNICIPALITIES = {157: "Gentofte", 173: "Lyngby-Taarbæk", 159: "Gladsaxe", 230: "Rudersdal", 190: "Furesø", 223: "Hørsholm", 201: "Allerød"}
 FACILITY_TYPES = {"Svømmehal": "Swimming pool", "Idrætshal": "Sports hall", "Idrætsanlæg": "Sports grounds",
                   "Boldbane": "Football pitch", "Ketchersportsanlæg": "Tennis/padel", "Klatreanlæg": "Climbing",
@@ -70,8 +71,19 @@ def osm_schools():
     q = f"""[out:json][timeout:120];
 (nwr["amenity"="school"]({BBOX[0]},{BBOX[1]},{BBOX[2]},{BBOX[3]}););
 out center tags;"""
-    r = requests.post(OVERPASS, data={"data": q}, timeout=300, headers={"User-Agent": "house-search/1.0"})
-    r.raise_for_status()
+    import time
+    for attempt in range(8):
+        url = OVERPASS[attempt % len(OVERPASS)]
+        try:
+            r = requests.post(url, data={"data": q}, timeout=180, headers={"User-Agent": "house-search/1.0"})
+            r.raise_for_status()
+            r.json()
+            break
+        except Exception as ex:  # noqa: BLE001
+            print("  overpass failed", url, ex)
+            time.sleep(10)
+    else:
+        raise SystemExit("All Overpass servers failed")
     schools = []
     for el in r.json()["elements"]:
         t = el.get("tags", {})
