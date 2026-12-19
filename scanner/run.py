@@ -104,8 +104,7 @@ def main(argv=None):
         elif not args.no_email and (new_matching or drops or sold):
             body = notify.build(new_matching, drops, sold, os.environ.get("SITE_URL", ""))
             to = [m["email"] for m in db.select("members", select="email")]
-            subject = f"House finder: {len(new_matching)} new" + (f", {len(sold)} sold" if sold else "") + (f", {len(drops)} cheaper" if drops else "")
-            notify.send(to, subject, body)
+            notify.send(to, notify.subject(new_matching, drops, sold), body)
         db.update("scan_runs", {"id": run["id"]}, {"finished_at": dt.datetime.now(dt.timezone.utc).isoformat(), "seen": len(rows), "new_count": len(new_matching), "gone_count": len(gone_now), "sold_count": len(sold)})
     except Exception as e:  # record the failure, then fail the job so GitHub shows it
         db.update("scan_runs", {"id": run["id"]}, {"error": repr(e)[:2000]})
