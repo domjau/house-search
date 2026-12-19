@@ -42,7 +42,16 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-email", action="store_true")
+    ap.add_argument("--test-email", action="store_true", help="send a sample email with 3 houses from the database, no scan")
     args = ap.parse_args(argv)
+
+    if args.test_email:
+        from .supa import Supa
+        db = Supa()
+        sample = db.select("listings", select="*", matches="eq.true", gone_at="is.null", order="first_seen.desc", limit="3")
+        to = [m["email"] for m in db.select("members", select="email")]
+        notify.send(to, "Sample: " + notify.subject(sample, [], []), notify.build(sample, [], [], os.environ.get("SITE_URL", "")))
+        return 0
 
     rows = fetch_all()
     keep = [r for r in rows.values() if r["matches"]]

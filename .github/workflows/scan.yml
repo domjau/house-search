@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 5 * * *"   # 06:00 Danish winter time, 07:00 summer time
   workflow_dispatch:
+    inputs:
+      test_email:
+        description: "Only send a sample email (no scan)"
+        type: boolean
+        default: false
 
 concurrency: scan
 
@@ -18,7 +23,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m scanner.run
+      - run: python -m scanner.run ${{ inputs.test_email && '--test-email' || '' }}
         env:
           SUPABASE_URL: https://vpalojcrzurxrmtadrfi.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
