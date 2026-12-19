@@ -210,3 +210,11 @@ span.cmp-x{background:none}
 .ddot{position:absolute;top:2px;width:12px;height:12px;border-radius:99px;background:#1c1917;transform:translateX(-50%);box-shadow:0 0 0 2px #fff}
 .dn{display:flex;flex-direction:column;align-items:flex-end;line-height:1.15}
 .dn b{font-size:13px}.dn b.good{color:#15803d}.dn b.bad{color:#b45309}.dn small{font-size:10px;color:var(--faint)}
+/* Keep the page locked to the screen width on phones */
+html,body{max-width:100%;overflow-x:hidden}
+@supports (overflow:clip){html,body{overflow-x:clip}}
+html{overscroll-behavior-x:none;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.tabs,.filters,.strip,.sc-pics{position:relative;overscroll-behavior-x:contain}
+.chip{position:relative}
+/* iPhone zooms in (and the page slides sideways) when a field's text is under 16px */
+@media (max-width:700px){input,select,textarea{font-size:16px}}
