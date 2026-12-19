@@ -232,7 +232,8 @@ function schoolCard(r, rank, h, open) {
       <span class="dl">${label}</span>
       <div class="dtrack"><div class="dline"></div>
         ${a != null ? `<div class="dgap ${cls}" style="left:${Math.min(a, m)}%;width:${Math.abs(m - a)}%"></div><div class="dkm" style="left:${a}%"></div>` : ""}
-        <div class="ddot ${cls}" style="left:${m}%"></div></div>
+        <div class="ddot ${cls}" style="left:${m}%"></div>
+        <div class="zax"><span class="first" style="left:0%">${dk(lo, digits)}</span>${a != null ? `<span style="left:${a}%">DK</span>` : ""}<span class="last" style="left:100%">${dk(hi, digits)}</span></div></div>
       <span class="dn"><b class="${cls}">${dk(raw, digits)}${unit}</b><small>DK ${dk(avg, digits)}</small></span></div>`;
   };
   const row = (label, key, raw, unit, hint, digits = 1) => {

@@ -331,14 +331,16 @@ function areaSqm(h) {
   const v = median(state.listings.filter((x) => areaOf(x) === a && x.price && x.living_area && !isSold(x)).map((x) => x.price / x.living_area));
   sqmCache.set(a, v); return v;
 }
+// Light scale labels under a track: [[percent, text], ...]
+const axisTicks = (t) => (t.length ? `<div class="zax">${t.map(([p, l], i) => `<span style="left:${p}%" class="${i === 0 ? "first" : i === t.length - 1 ? "last" : ""}">${l}</span>`).join("")}</div>` : "");
 // zones: [[upTo, tier], ...] over [lo, hi]; tier = perfect | okish | far
-function zrow({ label, sub, extra = "", value, v, lo, hi, zones, tick, tickLabel, cls, attrs = "" }) {
+function zrow({ label, sub, extra = "", value, v, lo, hi, zones, tick, tickLabel, cls, attrs = "", ticks = [] }) {
   const x = (n) => Math.max(1.5, Math.min(98.5, ((n - lo) / (hi - lo)) * 100));
   let from = lo;
   const segs = zones.map(([to, t]) => { const seg = `<i class="z ${t}" style="left:${x(from)}%;width:${x(Math.min(to, hi)) - x(from)}%"></i>`; from = to; return seg; }).join("");
   const tier = cls || (zones.find(([to]) => v <= to) || zones[zones.length - 1])[1];
   return `<div class="zrow"${attrs}><div class="zl"><span>${label}</span>${sub ? `<small>${sub}</small>` : ""}${extra}</div>
-    <div class="ztrack">${segs}${tick != null ? `<em style="left:${x(tick)}%" title="${esc(tickLabel || "")}"></em>` : ""}<b class="zdot ${tier}" style="left:${x(v)}%"></b></div>
+    <div class="ztrack">${segs}${tick != null ? `<em style="left:${x(tick)}%" title="${esc(tickLabel || "")}"></em>` : ""}<b class="zdot ${tier}" style="left:${x(v)}%"></b>${axisTicks(ticks.map(([n, t]) => [x(n), t]))}</div>
     <span class="zv ${tier}">${value}</span></div>`;
 }
 function infoRows(h) {
@@ -350,23 +352,24 @@ function infoRows(h) {
     const walkSub = h.school_walk_m ? `<small class="${h.school_walk_m <= 1500 ? "zok" : ""}">${walkMin(h.school_walk_m)} min walk${h.school_walk_m <= 1500 ? " 🚶" : ""}</small>` : "";
     rows.push(pct == null ? `<div class="zrow"><div class="zl"><span>School</span><small>${sub}</small>${walkSub}</div><div class="ztrack"></div><span class="zv">no rank</span></div>`
       : zrow({ label: "School", sub, extra: walkSub, value: `#${r}${topLabel(r) ? `<small>${topLabel(r)} in DK</small>` : `<small>of ${of}</small>`}`, v: pct, lo: 0, hi: 100,
-        zones: [[75, "far"], [94, "okish"], [100, "perfect"]], tick: 50, tickLabel: "Middle of Denmark" })); // green = top ~50, amber = top ~200
+        zones: [[75, "far"], [94, "okish"], [100, "perfect"]], tick: 50, tickLabel: "Middle of Denmark",
+        ticks: [[0, "#" + of], [50, "middle"], [100, "#1"]] })); // green = top ~50, amber = top ~200
   }
   if (h.station_m != null) {
     const w = walkMin(h.station_m * 1.3);
-    rows.push(zrow({ label: "S-train", sub: `${esc(h.station_name)} St. · ${km(h.station_m)}`, value: `${w} min<small>walk</small>`, v: w, lo: 0, hi: 30, zones: [[10, "perfect"], [20, "okish"], [30, "far"]] }));
+    rows.push(zrow({ label: "S-train", sub: `${esc(h.station_name)} St. · ${km(h.station_m)}`, value: `${w} min<small>walk</small>`, v: w, lo: 0, hi: 30, zones: [[10, "perfect"], [20, "okish"], [30, "far"]], ticks: [[0, "0"], [10, "10"], [20, "20"], [30, "30"]] }));
   }
   const t = bikeTimes(h);
-  if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: bikeKm(h, i) ? `to ${esc(wk.place)} · ${km(bikeKm(h, i))} route` : `to ${esc(wk.place)} · estimate`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]] })));
+  if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: bikeKm(h, i) ? `to ${esc(wk.place)} · ${km(bikeKm(h, i))} route` : `to ${esc(wk.place)} · estimate`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]], ticks: [[0, "0"], [BIKE_PERFECT, String(BIKE_PERFECT)], [BIKEABLE, String(BIKEABLE)], [40, "40"]] })));
   if (h.noise_db != null) {
     const db = h.noise_db === 0 ? 50 : h.noise_db + 2;
-    rows.push(zrow({ label: "Road noise", sub: h.noise_db === 0 ? "quiet street" : "Lden at the address", value: h.noise_db === 0 ? "< 55<small>dB</small>" : `${h.noise_db}–${h.noise_db + 4}<small>dB</small>`, v: db, lo: 45, hi: 75, zones: [[55, "perfect"], [60, "okish"], [75, "far"]] }));
+    rows.push(zrow({ label: "Road noise", sub: h.noise_db === 0 ? "quiet street" : "Lden at the address", value: h.noise_db === 0 ? "< 55<small>dB</small>" : `${h.noise_db}–${h.noise_db + 4}<small>dB</small>`, v: db, lo: 45, hi: 75, zones: [[55, "perfect"], [60, "okish"], [75, "far"]], ticks: [[45, "45"], [55, "55"], [65, "65"], [75, "75"]] }));
   }
   const avg = areaSqm(h);
   if (avg && h.price && h.living_area) {
     const me = h.price / h.living_area, ratio = me / avg;
     rows.push(zrow({ label: "Price per m²", sub: `${esc(areaOf(h))} avg ${Math.round(avg / 1000)}k`, value: `${Math.round(me / 1000)}k<small>${ratio < 0.97 ? Math.round((1 - ratio) * 100) + "% below" : ratio > 1.03 ? Math.round((ratio - 1) * 100) + "% above" : "on average"}</small>`,
-      v: ratio, lo: 0.6, hi: 1.4, zones: [[0.97, "perfect"], [1.1, "okish"], [1.4, "far"]], tick: 1, tickLabel: "Area average" }));
+      v: ratio, lo: 0.6, hi: 1.4, zones: [[0.97, "perfect"], [1.1, "okish"], [1.4, "far"]], tick: 1, tickLabel: "Area average", ticks: [[0.6, "−40%"], [1, "avg"], [1.4, "+40%"]] }));
   }
   return `<div class="zrows">${rows.join("")}</div>`;
 }
