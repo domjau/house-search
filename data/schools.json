@@ -108,7 +108,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Business_School,_Solbjerg_Plads.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 92,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 88,
+    "teachers": 41,
+    "ppt": 47
+   }
   },
   {
    "name": "Trekronergade Freinetskole",
@@ -314,7 +325,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Christianshavn,_Copenhagen,_Denmark_-_panoramio_(6).jpg",
      "credit": "L-BBE"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 91,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 82,
+    "support": 92,
+    "absence": 27,
+    "teachers": 40,
+    "ppt": 36
+   }
   },
   {
    "name": "Fabrikken",
@@ -634,7 +656,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Copenhagen_Horticultural_Gardens_Landboh%C3%B8jskolens_Have_(43624717004).jpg",
      "credit": "Jorge Franganillo"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 85,
+    "teachers": 56,
+    "ppt": 47
+   }
   },
   {
    "name": "Det musiske kompagni",
@@ -708,6 +741,17 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 75,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 74,
+    "teachers": 59,
+    "ppt": 33
    }
   },
   {
@@ -1106,7 +1150,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Togbus_on_Strandboulevarden_02.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 48,
+    "absence": 27,
+    "teachers": 30,
+    "ppt": 39
+   }
   },
   {
    "name": "Unord",
@@ -1174,6 +1229,17 @@
    "pupils_per_teacher": {
     "value": 14.4,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 35,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 51,
+    "learning": 25,
+    "support": 6,
+    "absence": 39,
+    "teachers": 21,
+    "ppt": 13
    }
   },
   {
@@ -1373,6 +1439,17 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 50,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 32,
+    "teachers": 18,
+    "ppt": 36
    }
   },
   {
@@ -1496,6 +1573,17 @@
    "pupils_per_teacher": {
     "value": 15.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 92,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 52,
+    "teachers": 68,
+    "ppt": 6
    }
   },
   {
@@ -1669,6 +1757,17 @@
    "pupils_per_teacher": {
     "value": 14.4,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 35,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 51,
+    "learning": 25,
+    "support": 6,
+    "absence": 39,
+    "teachers": 21,
+    "ppt": 13
    }
   },
   {
@@ -1755,7 +1854,18 @@
     "value": 11.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 24,
+    "teachers": 53,
+    "ppt": 60
+   }
   },
   {
    "name": "Ole Rømer Skolen Selsmosen",
@@ -1855,7 +1965,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_stop_at_Dybb%C3%B8lsbro_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 35,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 23,
+    "teachers": 87,
+    "ppt": 22
+   }
   },
   {
    "name": "Niels Brock - EUX",
@@ -2185,6 +2306,17 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2021/2022"
+   },
+   "pct": {
+    "exams": 45,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 42,
+    "teachers": 52,
+    "ppt": 47
    }
   },
   {
@@ -2297,7 +2429,18 @@
     "value": 12.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 12,
+    "teachers": 58,
+    "ppt": 47
+   }
   },
   {
    "name": "Korsvejens Skole",
@@ -2386,7 +2529,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Korsvejens_Skole_seen_from_Saltv%C3%A6rksvej_in_2017.jpg",
      "credit": "Kim Bach"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 92,
+    "absence": 6,
+    "teachers": 56,
+    "ppt": 86
+   }
   },
   {
    "name": "Skottegårdsskolen",
@@ -2459,7 +2613,18 @@
     "value": 10.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 55,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 1,
+    "teachers": 3,
+    "ppt": 81
+   }
   },
   {
    "name": "Marie Kruses Skole",
@@ -2526,7 +2691,17 @@
     "value": 98.9,
     "year": "2025/2026"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 21,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 30,
+    "teachers": 98
+   }
   },
   {
    "name": "Nørre Fælled Skole",
@@ -2598,7 +2773,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rre_F%C3%A6lled_Skole.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 21,
+    "teachers": 54,
+    "ppt": 90
+   }
   },
   {
    "name": "Risbjergskolen",
@@ -2669,7 +2855,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 91,
+    "teachers": 51,
+    "ppt": 36
+   }
   },
   {
    "name": "Skolen på Duevej",
@@ -2736,7 +2933,18 @@
     "value": 12.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 96,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 96,
+    "teachers": 61,
+    "ppt": 54
+   }
   },
   {
    "name": "Lindevangskolen",
@@ -2820,7 +3028,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lindevangsskolen.jpg",
      "credit": "Erik Nicolaisen Høy"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 49,
+    "teachers": 15,
+    "ppt": 90
+   }
   },
   {
    "name": "Ingrid Jespersens Gymnasieskole",
@@ -2937,7 +3156,18 @@
     "value": 10.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 21,
+    "absence": 89,
+    "teachers": 20,
+    "ppt": 82
+   }
   },
   {
    "name": "Strandparkskolen",
@@ -2999,6 +3229,17 @@
    "pupils_per_teacher": {
     "value": 13.6,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 45,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 47,
+    "teachers": 47,
+    "ppt": 24
    }
   },
   {
@@ -3072,7 +3313,18 @@
     "value": 10.7,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 45,
+    "teachers": 13,
+    "ppt": 79
+   }
   },
   {
    "name": "Stengårdsskolen",
@@ -3152,6 +3404,17 @@
    "pupils_per_teacher": {
     "value": 14.2,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 21,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 8,
+    "support": 48,
+    "absence": 62,
+    "teachers": 1,
+    "ppt": 16
    }
   },
   {
@@ -3225,7 +3488,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_stop_Ellebjergvej.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 27,
+    "teachers": 51,
+    "ppt": 16
+   }
   },
   {
    "name": "Esajasskolen",
@@ -3302,7 +3576,18 @@
     "value": 9.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 12,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 76,
+    "absence": 19,
+    "teachers": 29,
+    "ppt": 86
+   }
   },
   {
    "name": "Mølleholmskolen",
@@ -3375,7 +3660,18 @@
     "value": 12.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 8,
+    "wellbeing": 4,
+    "social": 3,
+    "calm": 8,
+    "learning": 25,
+    "support": 6,
+    "absence": 68,
+    "teachers": 11,
+    "ppt": 41
+   }
   },
   {
    "name": "Korsager Skole",
@@ -3442,7 +3738,18 @@
     "value": 12.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 49,
+    "teachers": 59,
+    "ppt": 58
+   }
   },
   {
    "name": "Skolen på La Cours Vej",
@@ -3521,7 +3828,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:NKT_headquarters_(La_Cours_Vej)_01.jpg",
      "credit": "Ramblersen2"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 55,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 76,
+    "teachers": 64,
+    "ppt": 69
+   }
   },
   {
    "name": "Holmeagerskolen",
@@ -3588,7 +3906,18 @@
     "value": 14.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 48,
+    "absence": 40,
+    "teachers": 24,
+    "ppt": 12
+   }
   },
   {
    "name": "Krogårdskolen",
@@ -3661,7 +3990,18 @@
     "value": 14.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 47,
+    "teachers": 31,
+    "ppt": 17
+   }
   },
   {
    "name": "Vadgård Skole",
@@ -3734,7 +4074,18 @@
     "value": 14.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 85,
+    "teachers": 79,
+    "ppt": 18
+   }
   },
   {
    "name": "Mosedeskolen",
@@ -3807,7 +4158,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Mosede_kirke_(Greve).JPG",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 60,
+    "teachers": 63,
+    "ppt": 4
+   }
   },
   {
    "name": "Måløvhøj Skole",
@@ -3949,7 +4311,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Steng%C3%A5rden_Station_08.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 68,
+    "teachers": 40,
+    "ppt": 31
+   }
   },
   {
    "name": "Brøndby Strand Skole",
@@ -4009,6 +4382,17 @@
    "pupils_per_teacher": {
     "value": 9.8,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 12,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 76,
+    "absence": 19,
+    "teachers": 29,
+    "ppt": 86
    }
   },
   {
@@ -4077,7 +4461,18 @@
     "value": 14.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 25,
+    "support": 6,
+    "absence": 19,
+    "teachers": 39,
+    "ppt": 12
+   }
   },
   {
    "name": "Kvikmarkens Privatskole",
@@ -4150,6 +4545,17 @@
    "pupils_per_teacher": {
     "value": 11.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 48,
+    "absence": 11,
+    "teachers": 46,
+    "ppt": 71
    }
   },
   {
@@ -4299,7 +4705,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:N%C3%B8rrebro_Park_Skole_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 24,
+    "teachers": 36,
+    "ppt": 60
+   }
   },
   {
    "name": "Nyager Skole",
@@ -4367,6 +4784,17 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 50,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 81,
+    "teachers": 9,
+    "ppt": 39
    }
   },
   {
@@ -4429,6 +4857,17 @@
    "pupils_per_teacher": {
     "value": 9.5,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 63,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 19,
+    "teachers": 82,
+    "ppt": 90
    }
   },
   {
@@ -4496,7 +4935,18 @@
     "value": 13.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 21,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 30,
+    "teachers": 88,
+    "ppt": 20
+   }
   },
   {
    "name": "Hillerød Vest Skolen Afdeling Ålholm",
@@ -4563,7 +5013,18 @@
     "value": 11.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 78,
+    "learning": 55,
+    "support": 76,
+    "absence": 39,
+    "teachers": 27,
+    "ppt": 69
+   }
   },
   {
    "name": "Gildbroskolen",
@@ -4630,7 +5091,18 @@
     "value": 10.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 10,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 78,
+    "learning": 25,
+    "support": 92,
+    "absence": 30,
+    "teachers": 67,
+    "ppt": 80
+   }
   },
   {
    "name": "Dragør Skole Nord",
@@ -4747,7 +5219,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:StoreMaglebyHoll%C3%A6nderhallen.jpg",
      "credit": "Beethoven9"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 82,
+    "support": 48,
+    "absence": 21,
+    "teachers": 74,
+    "ppt": 27
+   }
   },
   {
    "name": "Dragør Skole",
@@ -4845,7 +5328,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_stop_Drag%C3%B8r_Stationsplads.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 96,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 9,
+    "teachers": 30,
+    "ppt": 60
+   }
   },
   {
    "name": "Løjtegårdsskolen",
@@ -4923,7 +5417,18 @@
     "value": 12.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 21,
+    "teachers": 83,
+    "ppt": 39
+   }
   },
   {
    "name": "Nordregårdsskolen",
@@ -4990,7 +5495,18 @@
     "value": 11.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 48,
+    "absence": 11,
+    "teachers": 46,
+    "ppt": 71
+   }
   },
   {
    "name": "Skovlunde Skole",
@@ -5083,7 +5599,18 @@
     "value": 11.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 98,
+    "teachers": 40,
+    "ppt": 66
+   }
   },
   {
    "name": "Hillerødsholmskolen",
@@ -5151,7 +5678,18 @@
     "value": 11.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 17,
+    "teachers": 31,
+    "ppt": 70
+   }
   },
   {
    "name": "Brøndbyøster Skole",
@@ -5212,7 +5750,17 @@
     "value": 90.7,
     "year": "2025/2026"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 18,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 12,
+    "teachers": 61
+   }
   },
   {
    "name": "Grundtvigs Højskole",
@@ -5291,7 +5839,18 @@
     "value": 12.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 96,
+    "support": 48,
+    "absence": 86,
+    "teachers": 70,
+    "ppt": 47
+   }
   },
   {
    "name": "Vibeholmskolen",
@@ -5359,7 +5918,18 @@
     "value": 11.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 6,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 76,
+    "absence": 32,
+    "teachers": 45,
+    "ppt": 62
+   }
   },
   {
    "name": "Ganløse Skole",
@@ -5460,6 +6030,17 @@
    "pupils_per_teacher": {
     "value": 11.7,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 63,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 25,
+    "support": 21,
+    "absence": 92,
+    "teachers": 22,
+    "ppt": 64
    }
   },
   {
@@ -5529,6 +6110,17 @@
    "pupils_per_teacher": {
     "value": 12.6,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 60,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 45,
+    "teachers": 78,
+    "ppt": 45
    }
   },
   {
@@ -5602,7 +6194,18 @@
     "value": 12.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 24,
+    "teachers": 26,
+    "ppt": 39
+   }
   },
   {
    "name": "Fløng Skole",
@@ -5696,7 +6299,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:06-02-26-d4_Fl%C3%B8ng_(H%C3%B8je_Taastrup).jpg",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 83,
+    "teachers": 14,
+    "ppt": 72
+   }
   },
   {
    "name": "Hedehusene Skole",
@@ -5781,7 +6395,18 @@
     "value": 10.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 10,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 4,
+    "teachers": 96,
+    "ppt": 81
+   }
   },
   {
    "name": "Vedbæk Skole",
@@ -5864,7 +6489,18 @@
     "value": 12.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 21,
+    "absence": 74,
+    "teachers": 85,
+    "ppt": 49
+   }
   },
   {
    "name": "Bakkegårdsskolen",
@@ -5942,7 +6578,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bakkeg%C3%A5rdsskolen_2.jpg",
      "credit": "Henrik Johansen from Vangede, Denmark"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 96,
+    "support": 21,
+    "absence": 49,
+    "teachers": 93,
+    "ppt": 58
+   }
   },
   {
    "name": "Katrinedals Skole",
@@ -6009,7 +6656,18 @@
     "value": 14.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 25,
+    "teachers": 37,
+    "ppt": 12
+   }
   },
   {
    "name": "Engelsborgskolen",
@@ -6087,7 +6745,18 @@
     "value": 12.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 85,
+    "teachers": 34,
+    "ppt": 58
+   }
   },
   {
    "name": "Sengeløse Skole",
@@ -6154,7 +6823,18 @@
     "value": 12.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 52,
+    "teachers": 95,
+    "ppt": 45
+   }
   },
   {
    "name": "Tre Falke Skolen",
@@ -6226,6 +6906,17 @@
    "pupils_per_teacher": {
     "value": 10.9,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 55,
+    "support": 6,
+    "absence": 6,
+    "teachers": 77,
+    "ppt": 77
    }
   },
   {
@@ -6309,7 +7000,18 @@
     "value": 13.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 95,
+    "social": 66,
+    "calm": 93,
+    "learning": 96,
+    "support": 92,
+    "absence": 78,
+    "teachers": 96,
+    "ppt": 31
+   }
   },
   {
    "name": "Skovbrynet Skole",
@@ -6388,7 +7090,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skovbrynet_skole.jpg",
      "credit": "Kjeld Johansen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 78,
+    "learning": 55,
+    "support": 92,
+    "absence": 71,
+    "teachers": 9,
+    "ppt": 96
+   }
   },
   {
    "name": "Engskolen",
@@ -6468,7 +7181,17 @@
     "value": 9.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "teachers": 67,
+    "ppt": 91
+   }
   },
   {
    "name": "Ravnholm Skole",
@@ -6541,7 +7264,18 @@
     "value": 15.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 64,
+    "teachers": 7,
+    "ppt": 5
+   }
   },
   {
    "name": "Utterslev Skole",
@@ -6622,7 +7356,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skoleholdervej_i_Nordvestkvarteret.JPG",
      "credit": "Toxophilus"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 82,
+    "support": 21,
+    "absence": 47,
+    "teachers": 47,
+    "ppt": 43
+   }
   },
   {
    "name": "Ørestad Skole",
@@ -6712,7 +7457,17 @@
     "value": 11.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 97,
+    "absence": 60,
+    "teachers": 98,
+    "ppt": 62
+   }
   },
   {
    "name": "Amager Lille Skole",
@@ -6790,7 +7545,18 @@
     "value": 12.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 96,
+    "support": 97,
+    "absence": 99,
+    "teachers": 45,
+    "ppt": 58
+   }
   },
   {
    "name": "Engholmskolen",
@@ -6863,7 +7629,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:EngholmkirkenAlleroed.jpg",
      "credit": "Storgaard"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 95,
+    "social": 98,
+    "calm": 99,
+    "learning": 96,
+    "support": 92,
+    "absence": 100,
+    "teachers": 35,
+    "ppt": 39
+   }
   },
   {
    "name": "Skovvangskolen",
@@ -6925,6 +7702,17 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 68,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 76,
+    "teachers": 55,
+    "ppt": 69
    }
   },
   {
@@ -6993,6 +7781,17 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 93,
+    "learning": 82,
+    "support": 48,
+    "absence": 81,
+    "teachers": 86,
+    "ppt": 54
    }
   },
   {
@@ -7099,7 +7898,18 @@
     "value": 11.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 32,
+    "teachers": 99,
+    "ppt": 60
+   }
   },
   {
    "name": "UCC",
@@ -7203,7 +8013,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 92,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 76,
+    "absence": 64,
+    "teachers": 52,
+    "ppt": 36
+   }
   },
   {
    "name": "Ålholm Skole",
@@ -7291,7 +8112,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%85lholm_Station_05.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 49,
+    "teachers": 39,
+    "ppt": 33
+   }
   },
   {
    "name": "Søndermarkskolen",
@@ -7369,7 +8201,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Johannesskolen.jpg",
      "credit": "Lhademmor"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 51,
+    "learning": 55,
+    "support": 6,
+    "absence": 66,
+    "teachers": 67,
+    "ppt": 82
+   }
   },
   {
    "name": "Lykkebo Skole",
@@ -7429,7 +8272,17 @@
      "page": "https://commons.wikimedia.org/wiki/File:Lykkebo_Skole_02.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 3,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 9,
+    "teachers": 98
+   }
   },
   {
    "name": "Damhusengens Skole",
@@ -7500,7 +8353,18 @@
     "value": 13.7,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 54,
+    "teachers": 23,
+    "ppt": 22
+   }
   },
   {
    "name": "Lindehøjskole",
@@ -7567,7 +8431,18 @@
     "value": 13.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 21,
+    "absence": 19,
+    "teachers": 37,
+    "ppt": 33
+   }
   },
   {
    "name": "Vanløse Privatskole",
@@ -7728,7 +8603,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Randersgades_Skole.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 30,
+    "teachers": 90,
+    "ppt": 78
+   }
   },
   {
    "name": "Billedskolen i Tvillingehallen",
@@ -7815,7 +8701,18 @@
     "value": 9.7,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 47,
+    "teachers": 85,
+    "ppt": 87
+   }
   },
   {
    "name": "Avedøre Skole",
@@ -7891,7 +8788,18 @@
     "value": 11.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 21,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 66,
+    "teachers": 12,
+    "ppt": 71
+   }
   },
   {
    "name": "Torstorp Skole",
@@ -7964,7 +8872,18 @@
     "value": 10.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 24,
+    "learning": 55,
+    "support": 76,
+    "absence": 19,
+    "teachers": 48,
+    "ppt": 82
+   }
   },
   {
    "name": "Charlotteskolen",
@@ -8083,7 +9002,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:%C3%98ster_Farimagsgades_Skole_03.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 82,
+    "support": 48,
+    "absence": 10,
+    "teachers": 20,
+    "ppt": 36
+   }
   },
   {
    "name": "Heibergskolen",
@@ -8161,7 +9091,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Heibergskolen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 100,
+    "wellbeing": 99,
+    "social": 98,
+    "calm": 100,
+    "learning": 99,
+    "support": 92,
+    "absence": 27,
+    "teachers": 80,
+    "ppt": 5
+   }
   },
   {
    "name": "Brøndbyvester Skole, Krogagervej",
@@ -8281,6 +9222,17 @@
    "pupils_per_teacher": {
     "value": 12.9,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 68,
+    "teachers": 44,
+    "ppt": 39
    }
   },
   {
@@ -8343,6 +9295,17 @@
    "pupils_per_teacher": {
     "value": 11.9,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 40,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 51,
+    "learning": 55,
+    "support": 6,
+    "absence": 71,
+    "teachers": 73,
+    "ppt": 60
    }
   },
   {
@@ -8412,7 +9375,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Visiting_Grundtvigsvej_-_Sozialp%C3%A4dagogik_Fr%C3%B6bel_-_UCC_Fr%C3%B8bel_-_Frederiksberg_-_panoramio.jpg",
      "credit": "Jens Cederskjold"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 55,
+    "support": 48,
+    "absence": 66,
+    "teachers": 82,
+    "ppt": 45
+   }
   },
   {
    "name": "Brønshøj Skole",
@@ -8498,7 +9472,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Br%C3%B8nsh%C3%B8j_Gadek%C3%A6r.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 47,
+    "social": 89,
+    "calm": 51,
+    "learning": 55,
+    "support": 21,
+    "absence": 42,
+    "teachers": 99,
+    "ppt": 11
+   }
   },
   {
    "name": "Grantofteskolen",
@@ -8588,7 +9573,18 @@
     "value": 11.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 64,
+    "teachers": 60,
+    "ppt": 62
+   }
   },
   {
    "name": "Gladsaxe Ungdomsskole",
@@ -8676,7 +9672,18 @@
     "value": 12.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 76,
+    "absence": 72,
+    "teachers": 60,
+    "ppt": 41
+   }
   },
   {
    "name": "Grønnemose Skole",
@@ -8738,6 +9745,17 @@
    "pupils_per_teacher": {
     "value": 10.7,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 45,
+    "teachers": 13,
+    "ppt": 79
    }
   },
   {
@@ -8888,7 +9906,18 @@
     "value": 8.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 55,
+    "support": 48,
+    "absence": 32,
+    "teachers": 59,
+    "ppt": 94
+   }
   },
   {
    "name": "Slangerup Skole afdeling Byvang",
@@ -8991,7 +10020,18 @@
     "value": 11.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 30,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 13,
+    "teachers": 21,
+    "ppt": 66
+   }
   },
   {
    "name": "Strandskolen",
@@ -9087,7 +10127,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandskolen_Playground_(254749311).jpeg",
      "credit": "\nOle Kirkeby"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 47,
+    "teachers": 47,
+    "ppt": 24
+   }
   },
   {
    "name": "Rygaards Skole",
@@ -9165,7 +10216,18 @@
     "value": 11.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 99,
+    "social": 89,
+    "calm": 93,
+    "learning": 99,
+    "support": 92,
+    "absence": 83,
+    "teachers": 39,
+    "ppt": 66
+   }
   },
   {
    "name": "Geelsgårdskolen",
@@ -9190,6 +10252,9 @@
    "pupils_per_teacher": {
     "value": 11.2,
     "year": "2010/2011"
+   },
+   "pct": {
+    "ppt": 72
    }
   },
   {
@@ -9257,7 +10322,18 @@
     "value": 14.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 25,
+    "teachers": 36,
+    "ppt": 13
+   }
   },
   {
    "name": "Tove Ditlevsens Skole",
@@ -9319,6 +10395,17 @@
    "pupils_per_teacher": {
     "value": 14.4,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 25,
+    "teachers": 36,
+    "ppt": 13
    }
   },
   {
@@ -9391,7 +10478,18 @@
     "value": 13.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 76,
+    "absence": 21,
+    "teachers": 95,
+    "ppt": 25
+   }
   },
   {
    "name": "Syvstjerneskolen",
@@ -9464,7 +10562,18 @@
     "value": 15.7,
     "year": "2021/2022"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 76,
+    "teachers": 47,
+    "ppt": 3
+   }
   },
   {
    "name": "Baltorpskolen - Rugvænget",
@@ -9555,6 +10664,17 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 21,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 83,
+    "teachers": 50,
+    "ppt": 36
    }
   },
   {
@@ -9628,7 +10748,18 @@
     "value": 12.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 94,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 96,
+    "support": 48,
+    "absence": 74,
+    "teachers": 80,
+    "ppt": 45
+   }
   },
   {
    "name": "Frederiksberg Privatskole",
@@ -9729,7 +10860,18 @@
     "value": 14.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 24,
+    "teachers": 22,
+    "ppt": 13
+   }
   },
   {
    "name": "Stenløse Fritids & Ungdomsklub",
@@ -9846,7 +10988,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Movia_bus_line_23_at_Valby_Station.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 30,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 27,
+    "teachers": 31,
+    "ppt": 41
+   }
   },
   {
    "name": "Vigerslev Allés Skole",
@@ -9913,7 +11066,18 @@
     "value": 9.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 6,
+    "teachers": 16,
+    "ppt": 85
+   }
   },
   {
    "name": "Hanebjerg Skole Afdeling Brødeskov",
@@ -10111,7 +11275,18 @@
     "value": 14.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 27,
+    "teachers": 23,
+    "ppt": 12
+   }
   },
   {
    "name": "Vidar Skolen",
@@ -10225,7 +11400,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sankt_Knud_Lavard_Skole.jpg",
      "credit": "Kortved"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 35,
+    "teachers": 59,
+    "ppt": 94
+   }
   },
   {
    "name": "Karlslunde Skole",
@@ -10298,7 +11484,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 39,
+    "teachers": 15,
+    "ppt": 36
+   }
   },
   {
    "name": "Damagerskolen",
@@ -10364,7 +11561,18 @@
     "value": 9.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 25,
+    "support": 48,
+    "absence": 11,
+    "teachers": 21,
+    "ppt": 85
+   }
   },
   {
    "name": "AHI International School",
@@ -10448,7 +11656,18 @@
     "value": 12.7,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 56,
+    "teachers": 2,
+    "ppt": 43
+   }
   },
   {
    "name": "Skovvangskolen",
@@ -10526,7 +11745,18 @@
     "value": 11.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 76,
+    "teachers": 55,
+    "ppt": 69
+   }
   },
   {
    "name": "Bagsværd Skole",
@@ -10607,7 +11837,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bagsv%C3%A6rd_skole.jpg",
      "credit": "Kjeld Johansen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 82,
+    "support": 76,
+    "absence": 71,
+    "teachers": 29,
+    "ppt": 45
+   }
   },
   {
    "name": "Maglehøjskolen",
@@ -10653,6 +11894,11 @@
    "pupils_per_teacher": {
     "value": 10.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "absence": 78,
+    "teachers": 10,
+    "ppt": 84
    }
   },
   {
@@ -10726,7 +11972,18 @@
     "value": 11.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 48,
+    "absence": 32,
+    "teachers": 5,
+    "ppt": 66
+   }
   },
   {
    "name": "Stavnsholtskolen",
@@ -10799,7 +12056,18 @@
     "value": 12.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 52,
+    "teachers": 24,
+    "ppt": 58
+   }
   },
   {
    "name": "Boesagerskolen",
@@ -10862,7 +12130,17 @@
     "value": 94.5,
     "year": "2025/2026"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 92,
+    "absence": 54,
+    "teachers": 83
+   }
   },
   {
    "name": "Slagslunde Skole",
@@ -10946,7 +12224,18 @@
     "value": 11.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 76,
+    "absence": 13,
+    "teachers": 13,
+    "ppt": 60
+   }
   },
   {
    "name": "Ishøj Skole",
@@ -11019,7 +12308,18 @@
     "value": 12.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 91,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 60,
+    "teachers": 95,
+    "ppt": 49
+   }
   },
   {
    "name": "Kornmarkskolen Afdeling Lille Lyngby",
@@ -11114,7 +12414,18 @@
     "value": 7.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 6,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 82,
+    "support": 92,
+    "absence": 62,
+    "teachers": 13,
+    "ppt": 98
+   }
   },
   {
    "name": "Hareskov Skole",
@@ -11187,7 +12498,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 99,
+    "social": 100,
+    "calm": 93,
+    "learning": 99,
+    "support": 92,
+    "absence": 92,
+    "teachers": 82,
+    "ppt": 36
+   }
   },
   {
    "name": "Syvstjerneskolen",
@@ -11249,6 +12571,17 @@
    "pupils_per_teacher": {
     "value": 15.7,
     "year": "2021/2022"
+   },
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 76,
+    "teachers": 47,
+    "ppt": 3
    }
   },
   {
@@ -11322,7 +12655,18 @@
     "value": 10.7,
     "year": "2021/2022"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 68,
+    "teachers": 14,
+    "ppt": 79
+   }
   },
   {
    "name": "Amager Privatskole",
@@ -11409,7 +12753,18 @@
     "value": 11.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 25,
+    "teachers": 47,
+    "ppt": 74
+   }
   },
   {
    "name": "Lergravsparkens Skole",
@@ -11477,7 +12832,18 @@
     "value": 14.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 24,
+    "teachers": 16,
+    "ppt": 14
+   }
   },
   {
    "name": "Holbergskolen",
@@ -11545,7 +12911,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 55,
+    "support": 76,
+    "absence": 32,
+    "teachers": 27,
+    "ppt": 36
+   }
   },
   {
    "name": "Præstemoseskolen",
@@ -11623,7 +13000,18 @@
     "value": 11.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 60,
+    "teachers": 83,
+    "ppt": 74
+   }
   },
   {
    "name": "Holmegårdsskolen",
@@ -11699,7 +13087,18 @@
     "value": 13.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 72,
+    "teachers": 83,
+    "ppt": 33
+   }
   },
   {
    "name": "Skolen Ved Sundet",
@@ -11787,7 +13186,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Skolen_ved_Sundet_-_Copenhagen_005.jpg",
      "credit": "Kim Bach"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 95,
+    "social": 98,
+    "calm": 78,
+    "learning": 96,
+    "support": 92,
+    "absence": 37,
+    "teachers": 46,
+    "ppt": 18
+   }
   },
   {
    "name": "Bellahøj Skole",
@@ -11870,7 +13280,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:09-07-29-g2-Bellah%C3%B8j_kirke_(K%C3%B8benhavn).jpg",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 12,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 21,
+    "absence": 17,
+    "teachers": 19,
+    "ppt": 84
+   }
   },
   {
    "name": "Fredensborg Skole",
@@ -11937,7 +13358,18 @@
     "value": 11.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 24,
+    "teachers": 53,
+    "ppt": 60
+   }
   },
   {
    "name": "Lynge Skole",
@@ -12020,7 +13452,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:LyngeSkole.jpg",
      "credit": "Beethoven9"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 64,
+    "teachers": 97,
+    "ppt": 33
+   }
   },
   {
    "name": "Kornmarkskolen",
@@ -12087,7 +13530,18 @@
     "value": 12.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 60,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 13,
+    "teachers": 70,
+    "ppt": 54
+   }
   },
   {
    "name": "Lundtofte Skole",
@@ -12180,7 +13634,18 @@
     "value": 10.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 93,
+    "learning": 55,
+    "support": 48,
+    "absence": 62,
+    "teachers": 90,
+    "ppt": 84
+   }
   },
   {
    "name": "Tingbjerg Skole",
@@ -12268,7 +13733,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Tingbjerg_Bibliotek_Kulturhus_01.jpg",
      "credit": "Jasparbang"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 21,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 24,
+    "learning": 82,
+    "support": 76,
+    "absence": 17,
+    "teachers": 22,
+    "ppt": 72
+   }
   },
   {
    "name": "Virum Skole",
@@ -12339,7 +13815,18 @@
     "value": 13.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 100,
+    "wellbeing": 99,
+    "social": 100,
+    "calm": 93,
+    "learning": 99,
+    "support": 97,
+    "absence": 93,
+    "teachers": 94,
+    "ppt": 29
+   }
   },
   {
    "name": "Humlebæk Skole",
@@ -12418,7 +13905,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Humle_Bio_in_Humleb%C3%A6k.JPG",
      "credit": "Urbandweller"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 97,
+    "teachers": 77,
+    "ppt": 12
+   }
   },
   {
    "name": "Damhusengens Skole",
@@ -12484,6 +13982,17 @@
    "pupils_per_teacher": {
     "value": 13.7,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 63,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 54,
+    "teachers": 23,
+    "ppt": 22
    }
   },
   {
@@ -12546,6 +14055,17 @@
    "pupils_per_teacher": {
     "value": 13.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 21,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 48,
+    "absence": 47,
+    "teachers": 75,
+    "ppt": 29
    }
   },
   {
@@ -12620,6 +14140,17 @@
    "pupils_per_teacher": {
     "value": 11.5,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 89,
+    "calm": 78,
+    "learning": 55,
+    "support": 21,
+    "absence": 4,
+    "teachers": 62,
+    "ppt": 69
    }
   },
   {
@@ -12794,7 +14325,18 @@
     "value": 12.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 82,
+    "support": 48,
+    "absence": 76,
+    "teachers": 28,
+    "ppt": 49
+   }
   },
   {
    "name": "Kildevældsskolen",
@@ -12882,7 +14424,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kildev%C3%A6ldsskolen_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 55,
+    "support": 92,
+    "absence": 30,
+    "teachers": 56,
+    "ppt": 97
+   }
   },
   {
    "name": "Skovlunde Skole, afdeling Lundebjerg",
@@ -12974,7 +14527,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:KU_-_Amager_-_panoramio.jpg",
      "credit": "Jens Cederskjold"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 11,
+    "teachers": 36,
+    "ppt": 33
+   }
   },
   {
    "name": "Gerbrandskolen",
@@ -13025,7 +14589,17 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "wellbeing": 95,
+    "social": 98,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 49,
+    "teachers": 7,
+    "ppt": 36
+   }
   },
   {
    "name": "Ådalens Privatskole",
@@ -13131,7 +14705,18 @@
     "value": 9.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 40,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 94,
+    "teachers": 45,
+    "ppt": 88
+   }
   },
   {
    "name": "Arena Skole og Fritid",
@@ -13224,7 +14809,18 @@
     "value": 10.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 95,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 92,
+    "absence": 45,
+    "teachers": 13,
+    "ppt": 81
+   }
   },
   {
    "name": "Oehlenschlægersgades Skole",
@@ -13312,7 +14908,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Oehlenschl%C3%A6gersgades_Skole_(15911150032).jpg",
      "credit": "Tony Webster from Portland, Oregon, United States"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 37,
+    "teachers": 9,
+    "ppt": 60
+   }
   },
   {
    "name": "NEXT Uddannelse København",
@@ -13405,7 +15012,18 @@
     "value": 14.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 76,
+    "absence": 81,
+    "teachers": 71,
+    "ppt": 17
+   }
   },
   {
    "name": "Måløvhøj Skole",
@@ -13500,7 +15118,18 @@
     "value": 12.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 100,
+    "wellbeing": 95,
+    "social": 98,
+    "calm": 78,
+    "learning": 96,
+    "support": 92,
+    "absence": 88,
+    "teachers": 62,
+    "ppt": 54
+   }
   },
   {
    "name": "Kongevejens Skole",
@@ -13573,7 +15202,18 @@
     "value": 12.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 93,
+    "learning": 82,
+    "support": 48,
+    "absence": 81,
+    "teachers": 86,
+    "ppt": 54
+   }
   },
   {
    "name": "Balsmoseskolen",
@@ -13642,7 +15282,17 @@
     "value": 59.6,
     "year": "2025/2026"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 21,
+    "absence": 52,
+    "teachers": 1
+   }
   },
   {
    "name": "Maglegårdsskolen",
@@ -13709,7 +15359,18 @@
     "value": 13.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 99,
+    "social": 98,
+    "calm": 93,
+    "learning": 99,
+    "support": 92,
+    "absence": 72,
+    "teachers": 12,
+    "ppt": 27
+   }
   },
   {
    "name": "Karlslunde Dagskole",
@@ -13771,6 +15432,17 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 45,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 39,
+    "teachers": 15,
+    "ppt": 36
    }
   },
   {
@@ -13839,6 +15511,17 @@
    "pupils_per_teacher": {
     "value": 11.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 97,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 96,
+    "support": 92,
+    "absence": 62,
+    "teachers": 47,
+    "ppt": 74
    }
   },
   {
@@ -13954,7 +15637,18 @@
     "value": 12.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 88,
+    "teachers": 28,
+    "ppt": 54
+   }
   },
   {
    "name": "Mosedeskolen",
@@ -14016,6 +15710,17 @@
    "pupils_per_teacher": {
     "value": 15.4,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 40,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 60,
+    "teachers": 63,
+    "ppt": 4
    }
   },
   {
@@ -14124,6 +15829,17 @@
    "pupils_per_teacher": {
     "value": 11.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 30,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 92,
+    "absence": 27,
+    "teachers": 39,
+    "ppt": 74
    }
   },
   {
@@ -14185,6 +15901,16 @@
    "pupils_per_teacher": {
     "value": 14.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 100,
+    "learning": 25,
+    "support": 97,
+    "absence": 11,
+    "teachers": 93,
+    "ppt": 14
    }
   },
   {
@@ -14258,7 +15984,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Rail_substitute_bus_on_Dysseg%C3%A5rdsvej.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 96,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 96,
+    "support": 48,
+    "absence": 91,
+    "teachers": 37,
+    "ppt": 24
+   }
   },
   {
    "name": "Kildegård Privatskole",
@@ -14348,7 +16085,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8borg_kirke.jpg",
      "credit": "Hemmingsen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 68,
+    "teachers": 84,
+    "ppt": 25
+   }
   },
   {
    "name": "Vestervangskolen",
@@ -14436,7 +16184,18 @@
     "value": 7.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 26,
+    "wellbeing": 47,
+    "social": 3,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 25,
+    "teachers": 13,
+    "ppt": 99
+   }
   },
   {
    "name": "Skovvejens Skole",
@@ -14498,6 +16257,17 @@
    "pupils_per_teacher": {
     "value": 9.8,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 86,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 92,
+    "absence": 6,
+    "teachers": 56,
+    "ppt": 86
    }
   },
   {
@@ -14565,7 +16335,18 @@
     "value": 15.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 98,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 96,
+    "support": 48,
+    "absence": 78,
+    "teachers": 88,
+    "ppt": 7
+   }
   },
   {
    "name": "Sophienborgskolen",
@@ -14637,7 +16418,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Sophienborgskolen.jpg",
      "credit": "Allanth"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 68,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 45,
+    "teachers": 25,
+    "ppt": 54
+   }
   },
   {
    "name": "Fælledby Skole",
@@ -14728,7 +16520,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Munkeg%C3%A5rdsskolen_Arne_Jacobsen.jpg",
      "credit": "seier+seier"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 96,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 76,
+    "absence": 96,
+    "teachers": 96,
+    "ppt": 21
+   }
   },
   {
    "name": "Trongårdsskolen",
@@ -14812,7 +16615,18 @@
     "value": 11.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 96,
+    "support": 92,
+    "absence": 62,
+    "teachers": 47,
+    "ppt": 74
+   }
   },
   {
    "name": "Hedegårdsskolen",
@@ -14891,7 +16705,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Hedeg%C3%A5rds_kirke-Ballerup_2.JPG",
      "credit": "Bococo"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 30,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 78,
+    "learning": 55,
+    "support": 76,
+    "absence": 37,
+    "teachers": 39,
+    "ppt": 82
+   }
   },
   {
    "name": "Birkerød Private Skole",
@@ -14990,6 +16815,17 @@
    "pupils_per_teacher": {
     "value": 13.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 91,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 64,
+    "teachers": 60,
+    "ppt": 33
    }
   },
   {
@@ -15084,7 +16920,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:2013-03-26_Skolyskolen_3.jpg",
      "credit": "\n\n\nThis picture was made by Victor Valore and should be credited as such.\nIf you"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 60,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 21,
+    "absence": 66,
+    "teachers": 14,
+    "ppt": 8
+   }
   },
   {
    "name": "Holte Skole",
@@ -15173,7 +17020,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Ringkj%C3%B8bing_Landbobank_Holte_skilt.jpg",
      "credit": "Christian Giersing"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 94,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 99,
+    "learning": 96,
+    "support": 76,
+    "absence": 56,
+    "teachers": 18,
+    "ppt": 7
+   }
   },
   {
    "name": "NEXT - Handelsskole",
@@ -15263,7 +17121,18 @@
     "value": 13.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 91,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 64,
+    "teachers": 60,
+    "ppt": 33
+   }
   },
   {
    "name": "Hanebjerg Skole Afdeling Gørløse",
@@ -15459,7 +17328,18 @@
     "value": 10.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 21,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 24,
+    "learning": 55,
+    "support": 76,
+    "absence": 39,
+    "teachers": 78,
+    "ppt": 82
+   }
   },
   {
    "name": "Bordings Friskole",
@@ -15581,7 +17461,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%A5dmandsgade_Skole_02.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 72,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 24,
+    "learning": 82,
+    "support": 21,
+    "absence": 30,
+    "teachers": 39,
+    "ppt": 18
+   }
   },
   {
    "name": "Grøndalsvængets Skole",
@@ -15654,7 +17545,18 @@
     "value": 9.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 3,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 48,
+    "absence": 37,
+    "teachers": 6,
+    "ppt": 93
+   }
   },
   {
    "name": "Ravnholm Skole",
@@ -15743,6 +17645,17 @@
    "pupils_per_teacher": {
     "value": 15.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 86,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 64,
+    "teachers": 7,
+    "ppt": 5
    }
   },
   {
@@ -15853,7 +17766,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Blovstr%C3%B8d_Station_04.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 58,
+    "teachers": 54,
+    "ppt": 56
+   }
   },
   {
    "name": "Det Kongelige Vajsenhus",
@@ -15953,7 +17877,18 @@
     "value": 14.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 91,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 96,
+    "support": 76,
+    "absence": 74,
+    "teachers": 3,
+    "ppt": 8
+   }
   },
   {
    "name": "Holte Skole",
@@ -16026,6 +17961,17 @@
    "pupils_per_teacher": {
     "value": 15.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 94,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 99,
+    "learning": 96,
+    "support": 76,
+    "absence": 56,
+    "teachers": 18,
+    "ppt": 7
    }
   },
   {
@@ -16116,6 +18062,17 @@
    "pupils_per_teacher": {
     "value": 12.5,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 97,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 82,
+    "support": 21,
+    "absence": 85,
+    "teachers": 56,
+    "ppt": 47
    }
   },
   {
@@ -16199,7 +18156,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Kl%C3%B8verstier_p%C3%A5_Vejlebrostien.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 55,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 2,
+    "learning": 55,
+    "support": 48,
+    "absence": 14,
+    "teachers": 26,
+    "ppt": 93
+   }
   },
   {
    "name": "Tjørnegårdsskolen",
@@ -16266,7 +18234,18 @@
     "value": 12.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 75,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 96,
+    "support": 48,
+    "absence": 68,
+    "teachers": 24,
+    "ppt": 39
+   }
   },
   {
    "name": "LIFE campus",
@@ -16373,7 +18352,18 @@
     "value": 13.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 60,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 97,
+    "absence": 52,
+    "teachers": 17,
+    "ppt": 27
+   }
   },
   {
    "name": "Pilegårdsskolen",
@@ -16438,7 +18428,18 @@
     "value": 12.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 83,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 39,
+    "teachers": 10,
+    "ppt": 47
+   }
   },
   {
    "name": "Tagensbo Skole",
@@ -16515,7 +18516,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Interior._hans_christian_hansen,_architect-_tagensbo_kirke_-_church,_copenhagen_1966-1970._(14664718136).jpg",
      "credit": "seier+seier"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 7,
+    "wellbeing": 4,
+    "social": 3,
+    "calm": 8,
+    "learning": 25,
+    "support": 6,
+    "absence": 40,
+    "teachers": 18,
+    "ppt": 94
+   }
   },
   {
    "name": "Skolen ved Nordens Plads",
@@ -16659,6 +18671,17 @@
    "pupils_per_teacher": {
     "value": 15.2,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 79,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 93,
+    "learning": 82,
+    "support": 48,
+    "absence": 52,
+    "teachers": 96,
+    "ppt": 5
    }
   },
   {
@@ -16732,6 +18755,17 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 91,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 24,
+    "learning": 82,
+    "support": 92,
+    "absence": 27,
+    "teachers": 40,
+    "ppt": 36
    }
   },
   {
@@ -16837,7 +18871,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:S%C3%B8lvgades_Skole.jpg",
      "credit": "Ramblersen2"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 94,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 51,
+    "learning": 96,
+    "support": 76,
+    "absence": 45,
+    "teachers": 89,
+    "ppt": 24
+   }
   },
   {
    "name": "Sankt Annæ Skole",
@@ -16916,6 +18961,17 @@
    "pupils_per_teacher": {
     "value": 12.2,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 55,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 21,
+    "absence": 42,
+    "teachers": 3,
+    "ppt": 54
    }
   },
   {
@@ -17017,7 +19073,18 @@
     "value": 11.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 30,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 48,
+    "absence": 71,
+    "teachers": 79,
+    "ppt": 62
+   }
   },
   {
    "name": "Strandvejsskolen",
@@ -17090,7 +19157,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandvejsskolen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 60,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 6,
+    "absence": 25,
+    "teachers": 89,
+    "ppt": 27
+   }
   },
   {
    "name": "Ullerød Skole",
@@ -17152,6 +19230,17 @@
    "pupils_per_teacher": {
     "value": 10.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 75,
+    "wellbeing": 95,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 92,
+    "absence": 45,
+    "teachers": 13,
+    "ppt": 81
    }
   },
   {
@@ -17225,7 +19314,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Strandvejen_i_Skovshoved.jpeg",
      "credit": "Pugilist"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 95,
+    "social": 98,
+    "calm": 93,
+    "learning": 96,
+    "support": 92,
+    "absence": 78,
+    "teachers": 82,
+    "ppt": 9
+   }
   },
   {
    "name": "Johannesskolen",
@@ -17310,7 +19410,18 @@
     "value": 12.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 45,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 24,
+    "learning": 25,
+    "support": 48,
+    "absence": 58,
+    "teachers": 48,
+    "ppt": 39
+   }
   },
   {
    "name": "Johannesskolen",
@@ -17443,7 +19554,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Husum_V%C3%A6nge_-_Festsalen.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 50,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 37,
+    "teachers": 35,
+    "ppt": 62
+   }
   },
   {
    "name": "Birkerød Skole",
@@ -17521,7 +19643,18 @@
     "value": 12.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 71,
+    "teachers": 8,
+    "ppt": 39
+   }
   },
   {
    "name": "Herlev Privatskole",
@@ -17616,7 +19749,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vibenshus_Skole_02.JPG",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 11,
+    "teachers": 58,
+    "ppt": 41
+   }
   },
   {
    "name": "Mørkhøj Skole",
@@ -17695,7 +19839,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:M%C3%B8rkh%C3%B8j_Kirke_2007.jpg",
      "credit": "Claus B. Storgaard"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 26,
+    "wellbeing": 47,
+    "social": 66,
+    "calm": 78,
+    "learning": 55,
+    "support": 21,
+    "absence": 52,
+    "teachers": 92,
+    "ppt": 83
+   }
   },
   {
    "name": "Skolen i Peter Vedels Gade",
@@ -17993,7 +20148,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Bavneh%C3%B8j_All%C3%A9.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 10,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 93,
+    "learning": 82,
+    "support": 92,
+    "absence": 30,
+    "teachers": 22,
+    "ppt": 60
+   }
   },
   {
    "name": "Egelundskolen",
@@ -18068,7 +20234,18 @@
     "value": 12.1,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 4,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 21,
+    "absence": 99,
+    "teachers": 32,
+    "ppt": 56
+   }
   },
   {
    "name": "Lundehusskolen",
@@ -18142,7 +20319,18 @@
     "value": 9.9,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 2,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 78,
+    "learning": 55,
+    "support": 76,
+    "absence": 4,
+    "teachers": 2,
+    "ppt": 85
+   }
   },
   {
    "name": "Institut Sankt Joseph",
@@ -18280,7 +20468,18 @@
     "value": 12.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 30,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 35,
+    "teachers": 66,
+    "ppt": 45
+   }
   },
   {
    "name": "Sluseholmen Skole",
@@ -18376,7 +20575,18 @@
     "value": 11.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 8,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 52,
+    "teachers": 60,
+    "ppt": 69
+   }
   },
   {
    "name": "Herstedlund Skole",
@@ -18449,7 +20659,18 @@
     "value": 10.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 26,
+    "wellbeing": 47,
+    "social": 12,
+    "calm": 24,
+    "learning": 55,
+    "support": 76,
+    "absence": 95,
+    "teachers": 33,
+    "ppt": 84
+   }
   },
   {
    "name": "Freinetskolen",
@@ -18563,7 +20784,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Vester_Voldgade_-_Den_Classenske_Friskole.jpg",
      "credit": "Michael MacKenzie"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 82,
+    "support": 48,
+    "absence": 37,
+    "teachers": 43,
+    "ppt": 7
+   }
   },
   {
    "name": "Fritidshjemmet Ærtebjerg",
@@ -18637,6 +20869,17 @@
    "pupils_per_teacher": {
     "value": 13.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 63,
+    "wellbeing": 17,
+    "social": 36,
+    "calm": 8,
+    "learning": 55,
+    "support": 21,
+    "absence": 54,
+    "teachers": 62,
+    "ppt": 29
    }
   },
   {
@@ -18733,7 +20976,18 @@
     "value": 13.0,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 79,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 52,
+    "teachers": 80,
+    "ppt": 36
+   }
   },
   {
    "name": "Usserød Skole",
@@ -18822,7 +21076,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Doktorboligen_p%C3%A5_Usser%C3%B8d_Kongevej_.jpg",
      "credit": "Quynhcholeva"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 99,
+    "wellbeing": 78,
+    "social": 36,
+    "calm": 78,
+    "learning": 96,
+    "support": 76,
+    "absence": 25,
+    "teachers": 75,
+    "ppt": 31
+   }
   },
   {
    "name": "Ølstykke Skole - Søhøj",
@@ -18985,7 +21250,18 @@
     "value": 12.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 60,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 48,
+    "absence": 45,
+    "teachers": 78,
+    "ppt": 45
+   }
   },
   {
    "name": "Prins Henriks Skole",
@@ -19066,6 +21342,17 @@
    "pupils_per_teacher": {
     "value": 13.0,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 50,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 32,
+    "teachers": 18,
+    "ppt": 36
    }
   },
   {
@@ -19128,6 +21415,17 @@
    "pupils_per_teacher": {
     "value": 15.3,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 100,
+    "wellbeing": 99,
+    "social": 98,
+    "calm": 100,
+    "learning": 99,
+    "support": 92,
+    "absence": 27,
+    "teachers": 80,
+    "ppt": 5
    }
   },
   {
@@ -19196,7 +21494,18 @@
     "value": 10.8,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 96,
+    "support": 76,
+    "absence": 58,
+    "teachers": 2,
+    "ppt": 78
+   }
   },
   {
    "name": "Rødovre Skole",
@@ -19284,7 +21593,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:R%C3%B8dovrekirke4.jpg",
      "credit": "Jonas Mikkelsen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 88,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 55,
+    "support": 48,
+    "absence": 32,
+    "teachers": 19,
+    "ppt": 21
+   }
   },
   {
    "name": "Dyvekeskolen",
@@ -19341,7 +21661,18 @@
     "value": 11.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 5,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 51,
+    "learning": 55,
+    "support": 76,
+    "absence": 42,
+    "teachers": 15,
+    "ppt": 71
+   }
   },
   {
    "name": "Egelundskolen",
@@ -19403,6 +21734,17 @@
    "pupils_per_teacher": {
     "value": 12.1,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 4,
+    "wellbeing": 17,
+    "social": 12,
+    "calm": 8,
+    "learning": 25,
+    "support": 21,
+    "absence": 99,
+    "teachers": 32,
+    "ppt": 56
    }
   },
   {
@@ -19476,6 +21818,17 @@
    "pupils_per_teacher": {
     "value": 13.2,
     "year": "2022/2023"
+   },
+   "pct": {
+    "exams": 75,
+    "wellbeing": 95,
+    "social": 66,
+    "calm": 93,
+    "learning": 96,
+    "support": 92,
+    "absence": 78,
+    "teachers": 96,
+    "ppt": 31
    }
   },
   {
@@ -19565,7 +21918,18 @@
     "value": 9.5,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 10,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 92,
+    "absence": 39,
+    "teachers": 11,
+    "ppt": 90
+   }
   },
   {
    "name": "Marie Mørks Skole",
@@ -19660,7 +22024,18 @@
      "page": "https://commons.wikimedia.org/wiki/File:Guldbergs_Have_01.jpg",
      "credit": "Leif Jørgensen"
     }
-   ]
+   ],
+   "pct": {
+    "exams": 94,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 82,
+    "support": 76,
+    "absence": 40,
+    "teachers": 19,
+    "ppt": 47
+   }
   },
   {
    "name": "Skolen ved Søerne",
@@ -19736,7 +22111,18 @@
     "value": 12.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 55,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 51,
+    "learning": 55,
+    "support": 48,
+    "absence": 74,
+    "teachers": 15,
+    "ppt": 49
+   }
   },
   {
    "name": "Læringshus Nærheden",
@@ -19844,7 +22230,18 @@
     "value": 13.3,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 63,
+    "wellbeing": 47,
+    "social": 36,
+    "calm": 78,
+    "learning": 55,
+    "support": 48,
+    "absence": 32,
+    "teachers": 30,
+    "ppt": 29
+   }
   },
   {
    "name": "Hørsholm Skole",
@@ -19917,7 +22314,18 @@
     "value": 12.4,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 97,
+    "wellbeing": 78,
+    "social": 89,
+    "calm": 78,
+    "learning": 96,
+    "support": 76,
+    "absence": 32,
+    "teachers": 87,
+    "ppt": 49
+   }
   },
   {
    "name": "Hummeltofteskolen",
@@ -19995,7 +22403,18 @@
     "value": 11.6,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 94,
+    "wellbeing": 95,
+    "social": 89,
+    "calm": 93,
+    "learning": 96,
+    "support": 76,
+    "absence": 76,
+    "teachers": 93,
+    "ppt": 66
+   }
   },
   {
    "name": "Endrupskolen",
@@ -20068,7 +22487,95 @@
     "value": 14.2,
     "year": "2022/2023"
    },
-   "photos": []
+   "photos": [],
+   "pct": {
+    "exams": 92,
+    "wellbeing": 78,
+    "social": 66,
+    "calm": 78,
+    "learning": 96,
+    "support": 92,
+    "absence": 40,
+    "teachers": 55,
+    "ppt": 16
+   }
   }
- ]
+ ],
+ "national": {
+  "exams": {
+   "avg": 7.01,
+   "median": 7.0,
+   "min": 3.2,
+   "max": 9.4,
+   "n": 817,
+   "avg_pct": 52
+  },
+  "wellbeing": {
+   "avg": 3.61,
+   "median": 3.6,
+   "min": 3.2,
+   "max": 4.0,
+   "n": 857,
+   "avg_pct": 65
+  },
+  "social": {
+   "avg": 3.95,
+   "median": 3.9,
+   "min": 3.6,
+   "max": 4.3,
+   "n": 857,
+   "avg_pct": 51
+  },
+  "calm": {
+   "avg": 3.69,
+   "median": 3.7,
+   "min": 3.2,
+   "max": 4.3,
+   "n": 857,
+   "avg_pct": 35
+  },
+  "learning": {
+   "avg": 3.58,
+   "median": 3.6,
+   "min": 3.2,
+   "max": 3.9,
+   "n": 857,
+   "avg_pct": 38
+  },
+  "support": {
+   "avg": 3.11,
+   "median": 3.1,
+   "min": 2.6,
+   "max": 3.7,
+   "n": 857,
+   "avg_pct": 64
+  },
+  "absence": {
+   "avg": 7.62,
+   "median": 7.6,
+   "min": 0.0,
+   "max": 15.0,
+   "n": 872,
+   "avg_pct": 49
+  },
+  "teachers": {
+   "avg": 87.59,
+   "median": 88.5,
+   "min": 40.1,
+   "max": 100.0,
+   "n": 899,
+   "avg_pct": 44
+  },
+  "ppt": {
+   "avg": 12.22,
+   "median": 12.4,
+   "min": 5.9,
+   "max": 25.1,
+   "n": 887,
+   "avg_pct": 52
+  },
+  "pupils": {
+   "avg": 435
+  }
+ }
 }

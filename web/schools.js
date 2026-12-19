@@ -194,14 +194,21 @@ function schoolCard(r, rank, h, open) {
   const dk = (v, d = 1) => (v == null ? "–" : Number(v).toFixed(d).replace(".", ","));
   const tier = (p, at = 50) => (p >= 90 ? ["Top 10% · better than DK average", "t1"] : p >= 75 ? ["Top 25% · better than DK average", "t2"] : p >= at ? ["Better than DK average", "t3"] : p >= 25 ? ["Worse than DK average", "t4"] : ["Bottom 25% · worse than DK average", "t5"]);
   // One row per measure: a 0-100 track of where the school sits among all Danish public schools (right = better).
-  const row = (label, key, value, unit, hint) => {
-    if (P[key] == null) return "";
+  // One block per measure: two bars on the same scale, "This school" and "Denmark average", plus a plain verdict.
+  const SCALE = { exams: [0, 12], wellbeing: [1, 5], calm: [1, 5], social: [1, 5], learning: [1, 5] };
+  const row = (label, key, raw, unit, hint, digits = 1) => {
+    if (P[key] == null || raw == null) return "";
     const [verdict, cls] = tier(P[key], N[key]?.avg_pct ?? 50);
-    const avg = N[key]?.avg, avgAt = N[key]?.avg_pct ?? 50;
-    const tip = `${label}: ${value}${unit} · Danish average ${dk(avg, key === "teachers" ? 0 : 1)}${unit} · better than ${P[key]}% of Danish public schools`;
-    return `<div class="cmp" title="${esc(tip)}"><div class="cmp-l"><span>${label}</span>${hint ? `<small>${hint}</small>` : ""}</div>
-      <b class="cmp-v">${value}${unit}<small>DK avg ${dk(avg, key === "teachers" ? 0 : 1)}${unit}</small></b>
-      <div class="cmp-t" role="img" aria-label="${esc(tip)}"><i class="fill ${cls}" style="width:${Math.max(3, P[key])}%"></i><i class="mid" style="left:${avgAt}%"></i></div>
+    const avg = N[key]?.avg;
+    const [lo, hi] = SCALE[key] || [0, Math.max(raw, avg ?? 0) * 1.25];
+    const w = (v) => Math.max(2, Math.min(100, ((v - lo) / (hi - lo)) * 100));
+    const tip = `${label}: this school ${dk(raw, digits)}${unit}, Danish average ${dk(avg, digits)}${unit}. Better than ${P[key]}% of Danish public schools.`;
+    return `<div class="cmp" role="group" aria-label="${esc(tip)}" title="${esc(tip)}">
+      <div class="cmp-l"><span>${label}</span>${hint ? `<small>${hint}</small>` : ""}</div>
+      <div class="bars">
+        <div class="br"><span class="bl">This school</span><div class="bt"><i class="${cls}" style="width:${w(raw)}%"></i></div><b>${dk(raw, digits)}${unit}</b></div>
+        ${avg != null ? `<div class="br dk"><span class="bl">Denmark avg</span><div class="bt"><i style="width:${w(avg)}%"></i></div><span>${dk(avg, digits)}${unit}</span></div>` : ""}
+      </div>
       <span class="cmp-x ${cls}">${verdict}</span></div>`;
   };
   const wb = s.wellbeing || {};
@@ -222,16 +229,16 @@ function schoolCard(r, rank, h, open) {
   }
   const facts = `
     ${g?.score_rank ? `<div class="hero"><div class="big">#${g.score_rank}</div><div><b>in Denmark overall</b><small>of ${g.of} public schools · exams count 70%, well-being 30%</small></div></div>` : '<p class="muted">No published exam results for this school.</p>'}
-    ${Object.keys(P).length ? `<div class="sec-h">Compared with all Danish public schools <small>bar = how many schools it beats · white line = Danish average</small></div>
+    ${Object.keys(P).length ? `<div class="sec-h">This school vs the Danish average <small>dark bar = this school · grey bar = average of all Danish public schools</small></div>
     <div class="cmps">
-      ${row("Exam average", "exams", dk(g?.avg), "", `9th grade ${esc(g?.year || "")}`)}
-      ${row("Well-being", "wellbeing", dk(wb["Generel trivsel"]), "/5", "pupil survey")}
-      ${row("Calm in class", "calm", dk(wb["Ro og orden"]), "/5", "")}
-      ${row("Friends & social", "social", dk(wb["Social trivsel"]), "/5", "")}
-      ${row("Enjoys learning", "learning", dk(wb["Faglig trivsel"]), "/5", "")}
-      ${row("Pupil absence", "absence", dk(s.absence?.value), " %", "lower is better")}
-      ${row("Qualified teachers", "teachers", dk(s.qualified_teachers?.value, 0), " %", "trained in the subject")}
-      ${row("Pupils per teacher", "ppt", dk(s.pupils_per_teacher?.value), "", "fewer is better")}
+      ${row("Exam average", "exams", g?.avg, "", `9th grade ${esc(g?.year || "")} · scale up to 12`)}
+      ${row("Well-being", "wellbeing", wb["Generel trivsel"], "/5", "pupil survey, 1–5")}
+      ${row("Calm in class", "calm", wb["Ro og orden"], "/5", "")}
+      ${row("Friends & social", "social", wb["Social trivsel"], "/5", "")}
+      ${row("Enjoys learning", "learning", wb["Faglig trivsel"], "/5", "")}
+      ${row("Pupil absence", "absence", s.absence?.value, " %", "lower is better")}
+      ${row("Qualified teachers", "teachers", s.qualified_teachers?.value, " %", "trained in the subject", 0)}
+      ${row("Pupils per teacher", "ppt", s.pupils_per_teacher?.value, "", "fewer is better")}
     </div>` : ""}
     ${trend}
     <div class="tiles">

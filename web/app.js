@@ -163,19 +163,38 @@ function renderInner() {
   renderFeed();
 }
 
-function renderLogin(msg = "") {
+// Sign-in: we email a link AND a 6-digit code. On an iPhone Home Screen app the link opens in Safari
+// (a separate sign-in), so the code can be typed right here instead.
+function renderLogin(msg = "", email = "") {
+  const sent = !!email;
   app.innerHTML = `<div class="wrap page">
-    <div><img src="logo.svg" alt="" width="56" height="56" style="display:block;margin-bottom:16px"><h2>House finder</h2><p>Sign in with the email you were invited with. We'll send you a sign-in link.</p></div>
-    <form class="form" id="login"><label for="em">Email</label>
-      <div class="line"><input id="em" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">Send link</button></div>
-      <span class="${msg.startsWith("Check") ? "muted" : "err"}" role="status">${esc(msg)}</span></form></div>`;
+    <div><img src="logo.svg" alt="" width="56" height="56" style="display:block;margin-bottom:16px"><h2>House finder</h2>
+      <p>${sent ? `We sent an email to ${esc(email)}. Type the 6-digit code from it here, or tap the link in it.` : "Sign in with the email you were invited with. We'll email you a code."}</p></div>
+    ${sent ? `<form class="form" id="code"><label for="cd">6-digit code</label>
+      <div class="line"><input id="cd" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" maxlength="10" required placeholder="123456"><button class="btn">Sign in</button></div>
+      <span class="err" role="status">${esc(msg)}</span>
+      <button type="button" class="link-btn" id="back" style="color:var(--mute);text-align:left;padding:0">Use another email</button></form>`
+    : `<form class="form" id="login"><label for="em">Email</label>
+      <div class="line"><input id="em" type="email" required autocomplete="email" placeholder="name@example.com"><button class="btn">Send code</button></div>
+      <span class="err" role="status">${esc(msg)}</span></form>`}</div>`;
+  if (sent) {
+    document.getElementById("cd").focus();
+    document.getElementById("back").onclick = () => renderLogin();
+    document.getElementById("code").onsubmit = async (e) => {
+      e.preventDefault();
+      const token = document.getElementById("cd").value.trim();
+      const { error } = await sb.auth.verifyOtp({ email, token, type: "email" });
+      if (error) renderLogin("That code didn't work. Check it, or send a new one.", email);
+    };
+    return;
+  }
   document.getElementById("login").onsubmit = async (e) => {
     e.preventDefault();
-    const email = document.getElementById("em").value.trim();
-    const { error } = await sb.functions.invoke("login", { body: { email, redirectTo: location.origin + location.pathname } });
-    if (!error) return renderLogin("Check your inbox for the sign-in link.");
+    const addr = document.getElementById("em").value.trim().toLowerCase();
+    const { error } = await sb.functions.invoke("login", { body: { email: addr, redirectTo: location.origin + location.pathname } });
+    if (!error) return renderLogin("", addr);
     const status = error.context?.status;
-    renderLogin(status === 403 ? "That email hasn't been invited. Ask the owner for access." : "Could not send the link. Try again in a minute.");
+    renderLogin(status === 403 ? "That email hasn't been invited. Ask the owner for access." : "Could not send the email. Try again in a minute.");
   };
 }
 
