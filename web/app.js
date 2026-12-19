@@ -28,8 +28,8 @@ const WORK = [
   { who: "Cristina", place: "NNE", addr: "Bredevej 2, Virum", lat: 55.7930, lon: 12.4960 },
   { who: "Dominykas", place: "Novonesis", addr: "Biologiens Vej 2, Lyngby", lat: 55.7905, lon: 12.5190 },
 ];
-const BIKE_KMH = 16, BIKEABLE = 25, BIKE_PERFECT = 15;
-// Bike tiers: up to 15 min perfect (green), up to 25 min ok (amber), longer is red.
+const BIKE_KMH = 16, BIKEABLE = 30, BIKE_PERFECT = 15;
+// Bike tiers: up to 15 min perfect (green), up to 30 min ok (amber), longer is red.
 const bikeTier = (m) => (m <= BIKE_PERFECT ? "perfect" : m <= BIKEABLE ? "okish" : "far");
 function crowM(a, b, c, d) { const R = 6371e3, r = Math.PI / 180, x = (d - b) * r * Math.cos(((a + c) / 2) * r), y = (c - a) * r; return Math.hypot(x, y) * R; }
 // Real bike route from the scanner (OSRM bicycle profile on OpenStreetMap) when we have it; otherwise straight line x 1.3.
@@ -94,7 +94,7 @@ function score(h) {
   const walk = (h.station_m || 3000) * 1.3;
   const st = Math.max(0, 100 - Math.max(0, walk - 400) / 16); // 100 within ~5 min walk, 0 at ~25 min
   const b = bikeWorst(h);
-  const bike = b == null ? 50 : Math.max(0, Math.min(100, b <= 15 ? 100 : b <= 25 ? 100 - (b - 15) * 4 : 60 - (b - 25) * 6)); // 100 up to 15 min, 60 at 25, 0 at 35
+  const bike = b == null ? 50 : Math.max(0, Math.min(100, b <= 15 ? 100 : b <= 30 ? 100 - (b - 15) * (10 / 3) : 50 - (b - 30) * 5)); // 100 up to 15 min, 50 at 30, 0 at 40
   return Math.round(0.45 * sch + 0.3 * st + 0.25 * bike);
 }
 function sortList(list) {
@@ -414,7 +414,7 @@ function filterBar() {
       ${sel("stationMax", "S-train within", [[500, "0,5 km"], [1000, "1 km"], [1500, "1,5 km"], [2000, "2 km"], [3000, "3 km"], [0, "Any distance"]])}
       ${sel("noiseMax", "Road noise", [[55, "Under 55 dB (quiet)"], [58, "Under 58 dB"], [65, "Under 65 dB"], [0, "Any"]])}
       ${sel("schoolTop", "District school rank", [[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]])}
-      ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "Perfect: 15 min or less"], [20, "20 min or less"], [25, "OK: 25 min or less"], [30, "30 min or less"]])}
+      ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "Perfect: 15 min or less"], [20, "20 min or less"], [25, "25 min or less"], [30, "OK: 30 min or less"]])}
       <div class="fl wide"><span>Areas</span><div class="area-chips">${areas.map((a) => `<button class="chip sm" data-farea="${esc(a)}" aria-pressed="${f.areas.includes(a)}">${esc(a)}</button>`).join("")}</div></div>
       <div class="fl wide fbtns"><button class="link-btn" data-freset style="color:var(--mute)">Reset to our criteria</button><button class="btn" data-fopen>Show houses</button></div>
     </div>` : `<p class="fsum">${esc(summary)}</p>`}`;

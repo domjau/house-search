@@ -44,14 +44,14 @@ function slides(c) {
       art: `<div class="tv-bike"><svg viewBox="0 0 300 170"><path class="route a" d="M40 140 C 90 120, 110 70, 170 60"/><path class="route b" d="M40 140 C 120 140, 200 120, 250 50"/>
         <circle cx="40" cy="140" r="9" class="home"/><circle cx="170" cy="60" r="7" class="work"/><circle cx="250" cy="50" r="7" class="work"/></svg>
         <span class="lab l1">${c.w1 || "NNE"} · 4 min</span><span class="lab l2">${c.w2 || "Novonesis"} · 11 min</span>
-        <div class="tv-legend"><span class="g">≤ 15 min perfect</span><span class="a">≤ 25 min OK</span><span class="r">longer</span></div></div>`,
-      kick: "Bike to work", title: "15 minutes is perfect, 25 is OK",
-      text: "Each house shows how long each of you would bike to work: green up to 15 minutes is perfect, amber up to 25 is OK, red is too far. The S-train walk and road noise sit right next to it.",
+        <div class="tv-legend"><span class="g">≤ 15 min perfect</span><span class="a">≤ 30 min OK</span><span class="r">longer</span></div></div>`,
+      kick: "Bike to work", title: "15 minutes is perfect, 30 is OK",
+      text: "Each house shows how long each of you would bike to work: green up to 15 minutes is perfect, amber up to 30 is OK, red is too far. The S-train walk and road noise sit right next to it.",
     },
     {
       k: "match", tint: "#422006,#0f172a",
       art: `<div class="tv-match"><span class="tv-chip">★ Perfect match</span><div class="tv-count"><b>${c.perfect ?? "11"}</b><small>houses today</small></div>
-        <div class="tv-tags"><span>Top 25 school</span><span>S-train ≤ 1,5 km</span><span>Both bike ≤ 25 min</span></div></div>`,
+        <div class="tv-tags"><span>Top 25 school</span><span>S-train ≤ 1,5 km</span><span>Both bike ≤ 30 min</span></div></div>`,
       kick: "One tap", title: "Perfect match brings it all together",
       text: "Tap ★ Perfect match to see only houses that tick every box. You can change any filter, sort by Best overall, or loosen the rules when you want to explore.",
     },
@@ -109,8 +109,8 @@ const CHAPTERS = [
     ["Score badge", "The number by the address is 0 to 100: school 45%, S-train 30%, bike to work 25%."],
   ] },
   { id: "filter", n: "03", t: "Filter and sort", s: "Your criteria, but adjustable", items: [
-    ["★ Perfect match", "One tap: top-25 school, S-train within 1,5 km, and both of you bike to work in 25 minutes or less."],
-    ["Quick chips", "Both bike ≤ 25 min, Bike ≤ 15 min, Top 25 school, Kids can walk to school, Has floor plan."],
+    ["★ Perfect match", "One tap: top-25 school, S-train within 1,5 km, and both of you bike to work in 30 minutes or less."],
+    ["Quick chips", "Both bike ≤ 30 min, Bike ≤ 15 min, Top 25 school, Kids can walk to school, Has floor plan."],
     ["Filters panel", "Price, size, bedrooms, S-train distance, road noise, school rank, bike time and areas. Saved on your phone."],
     ["Sort", "Newest, Best overall, Shortest bike, School rank, Closest S-train, Price or Price per m²."],
   ] },
@@ -131,7 +131,7 @@ const CHAPTERS = [
     ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap."],
   ] },
   { id: "email", n: "06", t: "Morning email", s: "Only the houses worth your coffee", items: [
-    ["Every day at 06:00", "New houses, price drops and sold prices, but only Perfect matches: top-25 school, S-train within 1,5 km, and both of you bike to work in 25 minutes or less."],
+    ["Every day at 06:00", "New houses, price drops and sold prices, but only Perfect matches: top-25 school, S-train within 1,5 km, and both of you bike to work in 30 minutes or less."],
     ["Everything on the card", "School rank, S-train, noise and both bike times are in the email too."],
   ] },
   { id: "invite", n: "07", t: "Invite people", s: "You decide who gets in", items: [

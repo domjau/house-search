@@ -74,7 +74,7 @@ function passF(s) {
   const f = S.f;
   if (f.area && s.areaName !== f.area) return false;
   if (f.station && !(s.station && s.station.name === f.station && s.station.m <= 1500)) return false;
-  if (f.bike && !(schoolBike(s) && Math.max(...schoolBike(s)) <= (S.help?.BIKEABLE || 25))) return false;
+  if (f.bike && !(schoolBike(s) && Math.max(...schoolBike(s)) <= (S.help?.BIKEABLE || 30))) return false;
   if (f.top && !(overallRank(s) && overallRank(s) <= f.top)) return false;
   if (f.wellbeing && !(gwb(s) >= f.wellbeing)) return false;
   if (f.sfo && !s.web?.sfo) return false;

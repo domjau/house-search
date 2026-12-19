@@ -126,7 +126,7 @@ def main(argv=None):
         first_run = not existing
         new_matching = [r for r in new if r["matches"] and (r.get("days_on_market") or 0) <= 14]
         # The email only carries Perfect match houses (same as the ★ chip on the site):
-        # top-25 school, S-train within 1.5 km, and both of you bike to work in 25 min or less.
+        # top-25 school, S-train within 1.5 km, and both of you bike to work in 30 min or less.
         top = perfect
         new_matching = [r for r in new_matching if top(r)]
         drops = [(r, d) for r, d in drops if r["matches"] and top(r)]

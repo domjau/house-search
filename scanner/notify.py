@@ -216,7 +216,7 @@ def build(new, drops, sold, site_url, today=None):
   </td></tr>
   <tr><td style="padding:26px 0 8px">
     <div style="font:600 26px/1.25 {FONT};color:{INK};letter-spacing:-.02em">{e(summary[0].upper() + summary[1:])}</div>
-    <div style="font:400 14px/1.55 {FONT};color:{MUTE};padding-top:6px">Matching your search: up to 8 million kr, 100 m²+, 3+ bedrooms, a top-25 school in Denmark, S-train within 1,5 km, and both of you bike to work in 25 minutes or less (Perfect match).</div>
+    <div style="font:400 14px/1.55 {FONT};color:{MUTE};padding-top:6px">Matching your search: up to 8 million kr, 100 m²+, 3+ bedrooms, a top-25 school in Denmark, S-train within 1,5 km, and both of you bike to work in 30 minutes or less (Perfect match).</div>
     <div style="height:18px;line-height:18px">&nbsp;</div>{button}
     <div style="height:18px;line-height:18px">&nbsp;</div>
   </td></tr>
