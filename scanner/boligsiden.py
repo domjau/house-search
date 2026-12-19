@@ -24,7 +24,8 @@ def _get(path, **params):
 def search(municipality, address_types, price_max, zip_codes=None):
     """Yield every open case for one municipality (optionally only some zip codes)."""
     page = 1
-    extra = {"zipCodes": ",".join(zip_codes)} if zip_codes else {}
+    # Boligsiden ignores a comma list of zip codes (0 hits); each zip must be its own zipCodes= parameter.
+    extra = {"zipCodes": list(zip_codes)} if zip_codes else {}
     while True:
         data = _get(
             "/search/cases",
