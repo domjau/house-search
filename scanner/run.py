@@ -23,18 +23,23 @@ def matches(row):
 
 def fetch_all():
     rows = {}
-    for m in config.MUNICIPALITIES:
+    areas = [(m, None) for m in config.MUNICIPALITIES] + list(config.ZIP_AREAS)
+    for m, zips in areas:
         n = 0
-        for case in boligsiden.search(m, config.ADDRESS_TYPES, config.PRICE_MAX):
+        for case in boligsiden.search(m, config.ADDRESS_TYPES, config.PRICE_MAX, zips):
             row = boligsiden.to_row(case)
             if row["lat"] is None:
                 continue
             row["station_name"], row["station_m"] = geo.nearest_station(row["lat"], row["lon"])
             row["noise_db"] = geo.noise_lden(row["lat"], row["lon"])
+            school, row["school_walk_m"] = geo.district_school(row["lat"], row["lon"])
+            row["school_name"] = school and school["name"]
+            row["school_id"] = school and school["osm"]
+            row["school_grade"] = school and (school.get("grades") or {}).get("avg")
             row["matches"] = matches(row)
             rows[row["id"]] = row
             n += 1
-        print(f"{m}: {n} listings")
+        print(f"{m}{' ' + ','.join(zips) if zips else ''}: {n} listings")
     return rows
 
 

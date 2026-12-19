@@ -1,12 +1,13 @@
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { SUPABASE_URL, SUPABASE_KEY, NOISE_LIMIT_DB } from "./config.js";
+import { renderSchools, selectSchool } from "./schools.js";
 
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById("app");
 
 const state = {
   user: null, me: null, members: [], listings: [], votes: [], comments: [], lastRun: null,
-  tab: "new", view: "feed", onlyQuiet: true, onlyWalkSchool: false, toast: null,
+  tab: "new", view: "feed", mode: "houses", onlyQuiet: true, onlyWalkSchool: false, toast: null,
   open: new Set(), replyTo: {},   // open comment threads, and which comment a reply box answers
 };
 
@@ -109,6 +110,7 @@ function renderInner() {
   if (!state.user) return renderLogin();
   if (!state.members.some((m) => m.email.toLowerCase() === state.me)) return renderNoAccess();
   if (state.view === "access") return renderAccess();
+  if (state.mode === "schools") return renderSchoolsPage();
   renderFeed();
 }
 
@@ -139,7 +141,8 @@ function header() {
   return `<div class="top"><div class="wrap">
     <div class="row"><h1><img src="logo.svg" alt="" width="26" height="26">House finder</h1><div class="meta"><span>Scanned ${esc(run)}</span>
       <button data-go="access">Access</button></div></div>
-    <nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>
+    <div class="mode" role="group" aria-label="View"><button data-mode="houses" aria-pressed="${state.mode === "houses"}">Houses</button><button data-mode="schools" aria-pressed="${state.mode === "schools"}">Best schools</button></div>
+    ${state.mode === "schools" ? "" : `<nav class="tabs">${tabs.map(([k, l]) => `<button data-tab="${k}" aria-pressed="${state.tab === k}">${l} <span class="n">${state.listings.filter((h) => inTab(h, k)).length}</span></button>`).join("")}</nav>`}
   </div></div>`;
 }
 
@@ -156,8 +159,8 @@ function post(h) {
   const noise = h.noise_db == null ? "unknown" : h.noise_db === 0 ? "below 55 dB" : h.noise_db >= 75 ? "75+ dB" : `${h.noise_db}–${h.noise_db + 4} dB`;
   const noiseCls = h.noise_db >= 60 ? "warn" : "";
   const school = h.school_name
-    ? `${esc(h.school_name)}${h.school_grade ? " · avg " + esc(h.school_grade) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)} walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
-    : '<span class="muted">coming soon</span>';
+    ? `<button class="linkish" data-school="${esc(h.school_id || "")}">${esc(h.school_name)}</button>${h.school_grade ? " · avg " + esc(h.school_grade) : ""}${h.school_walk_m ? ` · <span class="${h.school_walk_m <= 1500 ? "ok" : ""}">${km(h.school_walk_m)} walk${h.school_walk_m <= 1500 ? ", kids can walk" : ""}</span>` : ""}`
+    : '<span class="muted">not found</span>';
   const sold = isSold(h);
   const no = noes(h.id);
   const whoText = [who.length ? `Yes: ${who.map(nameOf).join(", ")}` : "", no.length ? `No: ${no.map(nameOf).join(", ")}` : ""].filter(Boolean).join(" · ");
@@ -221,6 +224,12 @@ function renderFeed() {
     ${state.toast ? '<div class="toast" role="status"><span>House hidden</span><button data-undo>Undo</button></div>' : ""}`;
 }
 
+function renderSchoolsPage() {
+  app.innerHTML = `${header()}<div class="wrap wide" id="schools"></div>`;
+  const live = state.listings.filter((h) => h.matches && !isSold(h) && myVote(h.id) !== -1);
+  renderSchools(document.getElementById("schools"), live, { esc, kr, km }, () => state.mode === "schools" && render());
+}
+
 function renderAccess() {
   const owner = state.members.find((m) => m.email.toLowerCase() === state.me)?.role === "owner";
   app.innerHTML = `<div class="wrap page">
@@ -259,7 +268,9 @@ function renderAccess() {
 app.addEventListener("click", async (e) => {
   const t = e.target.closest("button");
   if (!t) return;
-  if (t.dataset.tab) { state.tab = t.dataset.tab; state.toast = null; render(); window.scrollTo(0, 0); }
+  if (t.dataset.mode) { state.mode = t.dataset.mode; render(); window.scrollTo(0, 0); }
+  else if ("school" in t.dataset) { if (t.dataset.school) selectSchool(t.dataset.school); state.mode = "schools"; render(); window.scrollTo(0, 0); }
+  else if (t.dataset.tab) { state.tab = t.dataset.tab; state.toast = null; render(); window.scrollTo(0, 0); }
   else if (t.dataset.f) { state[t.dataset.f] = !state[t.dataset.f]; render(); }
   else if (t.dataset.vote) vote(t.closest(".post").dataset.id, Number(t.dataset.vote));
   else if ("undo" in t.dataset) vote(state.toast, -1);

@@ -3,7 +3,10 @@ name: Website
 on:
   push:
     branches: [main]
-    paths: ["web/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "data/schools.json", "data/school_districts.geojson", ".github/workflows/pages.yml"]
+  workflow_run:   # the school-data bot's commits don't trigger "push", so redeploy after it
+    workflows: ["Build school data"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -21,6 +24,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Add school data to the site
+        run: mkdir -p web/data && cp data/schools.json data/school_districts.geojson web/data/
       - uses: actions/configure-pages@v5
         with:
           enablement: true

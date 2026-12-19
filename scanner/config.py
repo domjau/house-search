@@ -4,6 +4,10 @@ MUNICIPALITIES = [
     "gentofte", "lyngby-taarbaek", "gladsaxe",          # inner north
     "rudersdal", "furesoe", "hoersholm", "alleroed",    # middle north
 ]
+# Extra neighbourhoods inside a bigger municipality: (municipality slug, zip codes)
+ZIP_AREAS = [
+    ("koebenhavn", ["2500"]),   # Valby
+]
 ADDRESS_TYPES = ["villa", "terraced house"]
 PRICE_MAX = 8_000_000
 MIN_LIVING_AREA = 100      # m²

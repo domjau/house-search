@@ -22,7 +22,10 @@ SOURCES = [
     "https://haleconnect.com/ows/services/org.223.e7df8b1d-678e-41db-992e-d470e063e648_wfs",  # agglomeration
 ]
 PAGE = 1000
-BBOX = (55.72, 12.28, 55.93, 12.63)  # lat/lon box around the search area
+BBOXES = [
+    (55.72, 12.28, 55.93, 12.63),  # north of Copenhagen (lat/lon box)
+    (55.64, 12.46, 55.69, 12.54),  # Valby
+]
 NS = {
     "wfs": "http://www.opengis.net/wfs/2.0",
     "gml": "http://www.opengis.net/gml/3.2",
@@ -49,13 +52,13 @@ def band_low(href):
 
 def pages():
     """Yield parsed WFS pages from every source."""
-    for url in SOURCES:
+    for url, bbox in ((u, b) for u in SOURCES for b in BBOXES):
         start = 0
         while True:
             params = {
                 "SERVICE": "WFS", "VERSION": "2.0.0", "REQUEST": "GetFeature",
                 "TYPENAMES": "hh:EnvHealthDeterminantMeasure", "COUNT": PAGE, "STARTINDEX": start,
-                "BBOX": ",".join(map(str, BBOX)) + ",urn:ogc:def:crs:EPSG::4258",
+                "BBOX": ",".join(map(str, bbox)) + ",urn:ogc:def:crs:EPSG::4258",
             }
             root = ET.fromstring(requests.get(url, params=params, timeout=600).content)
             n = len(root.findall("wfs:member", NS))
@@ -67,7 +70,7 @@ def pages():
 
 
 def main():
-    clip = box(BBOX[1], BBOX[0], BBOX[3], BBOX[2])
+    clip = unary_union([box(b[1], b[0], b[3], b[2]) for b in BBOXES])
     bands = {}
     members = (m for root in pages() for m in root.iterfind(".//hh:EnvHealthDeterminantMeasure", NS))
     for m in members:

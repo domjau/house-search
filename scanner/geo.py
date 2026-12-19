@@ -42,3 +42,31 @@ def noise_lden(lat, lon):
         if geom.contains(p):
             return low
     return 0
+
+
+@lru_cache
+def school_data():
+    """School districts (polygons) and schools, from scripts/build_schools.py."""
+    try:
+        fc = json.loads((DATA / "school_districts.geojson").read_text())
+        schools = {s["osm"]: s for s in json.loads((DATA / "schools.json").read_text())["schools"]}
+    except FileNotFoundError:
+        return [], {}
+    return [(f["properties"], shape(f["geometry"])) for f in fc["features"]], schools
+
+
+WALK_FACTOR = 1.3  # streets are longer than a straight line; good enough for "can the kids walk?"
+
+
+def district_school(lat, lon):
+    """The public district school for an address: (school dict, approx walking metres) or (None, None)."""
+    districts, schools = school_data()
+    p = Point(lon, lat)
+    for props, geom in districts:
+        if geom.contains(p):
+            cands = [schools[o] for o in props["schools"] if o in schools]
+            if not cands:
+                return None, None
+            s = min(cands, key=lambda s: meters(lat, lon, s["lat"], s["lon"]))
+            return s, round(meters(lat, lon, s["lat"], s["lon"]) * WALK_FACTOR)
+    return None, None

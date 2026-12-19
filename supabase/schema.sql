@@ -7,6 +7,7 @@ create table public.listings (
   station_name text, station_m int,
   noise_db numeric,            -- lower bound of road Lden band (55,60,..75); 0 = below 55 dB
   school_name text, school_grade numeric, school_walk_m int,
+  school_id text,
   realtor text, days_on_market int, open_house timestamptz, matches boolean not null default true,
   first_seen timestamptz not null default now(), last_seen timestamptz not null default now(),
   gone_at timestamptz, sold_price bigint, sold_date date, price_history jsonb not null default '[]'

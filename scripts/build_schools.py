@@ -23,11 +23,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from scanner.geo import meters  # noqa: E402
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-BBOX = (55.70, 12.26, 55.95, 12.65)  # lat/lon
+BBOX = (55.55, 12.15, 55.97, 12.70)  # lat/lon, greater Copenhagen
 GEOFA = "https://geofa.geodanmark.dk/ows/fkg/fkg"
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
             "https://overpass.kumi.systems/api/interpreter", "https://maps.mail.ru/osm/tools/overpass/api/interpreter"]
-MUNICIPALITIES = {157: "Gentofte", 173: "Lyngby-Taarbæk", 159: "Gladsaxe", 230: "Rudersdal", 190: "Furesø", 223: "Hørsholm", 201: "Allerød"}
+# Greater Copenhagen. The house search itself only covers some of these (see scanner/config.py).
+MUNICIPALITIES = {101: "København", 147: "Frederiksberg", 151: "Ballerup", 153: "Brøndby", 155: "Dragør", 157: "Gentofte",
+                  159: "Gladsaxe", 161: "Glostrup", 163: "Herlev", 165: "Albertslund", 167: "Hvidovre", 169: "Høje-Taastrup",
+                  173: "Lyngby-Taarbæk", 175: "Rødovre", 183: "Ishøj", 185: "Tårnby", 187: "Vallensbæk", 190: "Furesø",
+                  201: "Allerød", 210: "Fredensborg", 219: "Hillerød", 223: "Hørsholm", 230: "Rudersdal", 240: "Egedal", 253: "Greve"}
 FACILITY_TYPES = {"Svømmehal": "Swimming pool", "Idrætshal": "Sports hall", "Idrætsanlæg": "Sports grounds",
                   "Boldbane": "Football pitch", "Ketchersportsanlæg": "Tennis/padel", "Klatreanlæg": "Climbing",
                   "Naturskole": "Nature school", "Skøjtebane": "Ice rink", "Teater": "Theatre", "Rideanlæg": "Riding"}
@@ -186,6 +190,8 @@ def commons_photos(lat, lon, name, limit=4):
 def district_schools(d, schools):
     """Public schools that serve a district: matched by name (each part of 'A/B/C'), else every public school inside it."""
     inside = [s for s in schools if s["public"] and d["geom"].buffer(0.003).contains(Point(s["lon"], s["lat"]))]
+    if norm(d["name"]) == norm(d["municipality"]) or len(norm(d["name"])) == 0:
+        return inside  # one district for the whole municipality: every public school in it (houses use the nearest)
     parts = [p for p in re.split(r"[/,]| og ", d["name"]) if norm(p)]
     found = []
     for part in parts:
@@ -194,6 +200,26 @@ def district_schools(d, schools):
         if scored and scored[0][0] >= 0.6:
             found.append(scored[0][1])
     return found or inside
+
+
+def geocode_school(d):
+    """A district's school that is missing from OpenStreetMap: look its name up with Nominatim."""
+    import time
+    name = d["name"] if "skol" in d["name"].lower() else d["name"] + " Skole"
+    time.sleep(1.1)  # Nominatim allows 1 request per second
+    try:
+        r = requests.get("https://nominatim.openstreetmap.org/search", timeout=30, headers={"User-Agent": "house-search/1.0 (private family project)"},
+                         params={"q": f"{name}, {d['municipality']}", "countrycodes": "dk", "format": "json", "limit": 3})
+        hits = r.json()
+    except Exception as ex:  # noqa: BLE001
+        print("  nominatim failed", name, ex)
+        return None
+    for h in hits:
+        lat, lon = float(h["lat"]), float(h["lon"])
+        if d["geom"].buffer(0.01).contains(Point(lon, lat)):
+            return {"name": name, "lat": lat, "lon": lon, "public": True, "website": None, "osm": f"{h.get('osm_type', 'x')}/{h.get('osm_id', name)}",
+                    "tags": {}, "facilities": [], "located_by": "address search"}
+    return None
 
 
 def match_district(d, schools):
@@ -253,6 +279,14 @@ def main():
     facs = facilities()
     print("facilities:", len(facs))
     grade = grades(os.environ.get("UDDANNELSESSTATISTIK_API_KEY"))
+
+    # Districts whose school is not in OpenStreetMap as a school
+    for d in ds:
+        if not district_schools(d, schools):
+            extra = geocode_school(d)
+            print("  missing school for", d["name"], "->", extra and extra["name"])
+            if extra:
+                schools.append(extra)
 
     for s in schools:
         if s["public"]:

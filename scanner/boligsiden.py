@@ -21,12 +21,14 @@ def _get(path, **params):
     r.raise_for_status()
 
 
-def search(municipality, address_types, price_max):
-    """Yield every open case for one municipality."""
+def search(municipality, address_types, price_max, zip_codes=None):
+    """Yield every open case for one municipality (optionally only some zip codes)."""
     page = 1
+    extra = {"zipCodes": ",".join(zip_codes)} if zip_codes else {}
     while True:
         data = _get(
             "/search/cases",
+            **extra,
             addressTypes=",".join(address_types),
             municipalities=municipality,
             priceMax=price_max,
