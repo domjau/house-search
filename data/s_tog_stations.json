@@ -4,427 +4,513 @@
   {
    "name": "Albertslund",
    "lat": 55.658119,
-   "lon": 12.353774
+   "lon": 12.353774,
+   "norreport_min": 24
   },
   {
    "name": "Allerød",
    "lat": 55.871088,
-   "lon": 12.356953
+   "lon": 12.356953,
+   "norreport_min": 34
   },
   {
    "name": "Avedøre",
    "lat": 55.625662,
-   "lon": 12.455584
+   "lon": 12.455584,
+   "norreport_min": 17
   },
   {
    "name": "Bagsværd",
    "lat": 55.761586,
-   "lon": 12.454557
+   "lon": 12.454557,
+   "norreport_min": 21
   },
   {
    "name": "Ballerup",
    "lat": 55.729717,
-   "lon": 12.358287
+   "lon": 12.358287,
+   "norreport_min": 29
   },
   {
    "name": "Bernstorffsvej",
    "lat": 55.742809,
-   "lon": 12.557809
+   "lon": 12.557809,
+   "norreport_min": 11
   },
   {
    "name": "Birkerød",
    "lat": 55.840384,
-   "lon": 12.423503
+   "lon": 12.423503,
+   "norreport_min": 29
   },
   {
    "name": "Bispebjerg",
    "lat": 55.70621,
-   "lon": 12.541402
+   "lon": 12.541402,
+   "norreport_min": 15
   },
   {
    "name": "Brøndby Strand",
    "lat": 55.620988,
-   "lon": 12.421862
+   "lon": 12.421862,
+   "norreport_min": 19
   },
   {
    "name": "Brøndbyøster",
    "lat": 55.66505,
-   "lon": 12.44102
+   "lon": 12.44102,
+   "norreport_min": 18
   },
   {
    "name": "Buddinge",
    "lat": 55.747158,
-   "lon": 12.494176
+   "lon": 12.494176,
+   "norreport_min": 17
   },
   {
    "name": "Carlsberg",
    "lat": 55.663451,
-   "lon": 12.536155
+   "lon": 12.536155,
+   "norreport_min": 8
   },
   {
    "name": "Charlottenlund",
    "lat": 55.751851,
-   "lon": 12.572144
+   "lon": 12.572144,
+   "norreport_min": 12
   },
   {
    "name": "Danshøj",
    "lat": 55.664389,
-   "lon": 12.493755
+   "lon": 12.493755,
+   "norreport_min": 12
   },
   {
    "name": "Dybbølsbro",
    "lat": 55.665098,
-   "lon": 12.55959
+   "lon": 12.55959,
+   "norreport_min": 6
   },
   {
    "name": "Dyssegård",
    "lat": 55.732376,
-   "lon": 12.536033
+   "lon": 12.536033,
+   "norreport_min": 13
   },
   {
    "name": "Egedal",
    "lat": 55.779786,
-   "lon": 12.1855
+   "lon": 12.1855,
+   "norreport_min": 42
   },
   {
    "name": "Emdrup",
    "lat": 55.720729,
-   "lon": 12.541055
+   "lon": 12.541055,
+   "norreport_min": 11
   },
   {
    "name": "Farum",
    "lat": 55.812105,
-   "lon": 12.373708
+   "lon": 12.373708,
+   "norreport_min": 31
   },
   {
    "name": "Flintholm",
    "lat": 55.685543,
-   "lon": 12.498866
+   "lon": 12.498866,
+   "norreport_min": 14
   },
   {
    "name": "Frederikssund",
    "lat": 55.834984,
-   "lon": 12.066185
+   "lon": 12.066185,
+   "norreport_min": 51
   },
   {
    "name": "Friheden",
    "lat": 55.629423,
-   "lon": 12.483656
+   "lon": 12.483656,
+   "norreport_min": 15
   },
   {
    "name": "Fuglebakken",
    "lat": 55.695307,
-   "lon": 12.52668
+   "lon": 12.52668,
+   "norreport_min": 19
   },
   {
    "name": "Gentofte",
    "lat": 55.753595,
-   "lon": 12.541436
+   "lon": 12.541436,
+   "norreport_min": 13
   },
   {
    "name": "Glostrup",
    "lat": 55.663094,
-   "lon": 12.398761
+   "lon": 12.398761,
+   "norreport_min": 21
   },
   {
    "name": "Greve",
    "lat": 55.581217,
-   "lon": 12.295599
+   "lon": 12.295599,
+   "norreport_min": 28
   },
   {
    "name": "Grøndal",
    "lat": 55.690533,
-   "lon": 12.515305
+   "lon": 12.515305,
+   "norreport_min": 20
   },
   {
    "name": "Hareskov",
    "lat": 55.76522,
-   "lon": 12.407969
+   "lon": 12.407969,
+   "norreport_min": 24
   },
   {
    "name": "Hellerup",
    "lat": 55.730591,
-   "lon": 12.566911
+   "lon": 12.566911,
+   "norreport_min": 9
   },
   {
    "name": "Herlev",
    "lat": 55.718838,
-   "lon": 12.443548
+   "lon": 12.443548,
+   "norreport_min": 23
   },
   {
    "name": "Hillerød",
    "lat": 55.927029,
-   "lon": 12.311414
+   "lon": 12.311414,
+   "norreport_min": 40
   },
   {
    "name": "Holte",
    "lat": 55.807687,
-   "lon": 12.468534
+   "lon": 12.468534,
+   "norreport_min": 25
   },
   {
    "name": "Hundige",
    "lat": 55.597449,
-   "lon": 12.333387
+   "lon": 12.333387,
+   "norreport_min": 26
   },
   {
    "name": "Husum",
    "lat": 55.710287,
-   "lon": 12.463152
+   "lon": 12.463152,
+   "norreport_min": 21
   },
   {
    "name": "Hvidovre",
    "lat": 55.664491,
-   "lon": 12.475015
+   "lon": 12.475015,
+   "norreport_min": 14
   },
   {
    "name": "Høje Taastrup",
    "lat": 55.648967,
-   "lon": 12.268557
+   "lon": 12.268557,
+   "norreport_min": 29
   },
   {
    "name": "Ishøj",
    "lat": 55.613385,
-   "lon": 12.357934
+   "lon": 12.357934,
+   "norreport_min": 23
   },
   {
    "name": "Islev",
    "lat": 55.698877,
-   "lon": 12.469386
+   "lon": 12.469386,
+   "norreport_min": 19
   },
   {
    "name": "Jersie",
    "lat": 55.520686,
-   "lon": 12.208474
+   "lon": 12.208474,
+   "norreport_min": 37
   },
   {
    "name": "Jyllingevej",
    "lat": 55.690365,
-   "lon": 12.477924
+   "lon": 12.477924,
+   "norreport_min": 17
   },
   {
    "name": "Jægersborg",
    "lat": 55.761885,
-   "lon": 12.521509
+   "lon": 12.521509,
+   "norreport_min": 15
   },
   {
    "name": "KB Hallen",
    "lat": 55.677814,
-   "lon": 12.492339
+   "lon": 12.492339,
+   "norreport_min": 20
   },
   {
    "name": "Karlslunde",
    "lat": 55.56629,
-   "lon": 12.268851
+   "lon": 12.268851,
+   "norreport_min": 31
   },
   {
    "name": "Kildebakke",
    "lat": 55.744663,
-   "lon": 12.507964
+   "lon": 12.507964,
+   "norreport_min": 16
   },
   {
    "name": "Kildedal",
    "lat": 55.751961,
-   "lon": 12.28646
+   "lon": 12.28646,
+   "norreport_min": 34
   },
   {
    "name": "Klampenborg",
    "lat": 55.776794,
-   "lon": 12.588087
+   "lon": 12.588087,
+   "norreport_min": 16
   },
   {
    "name": "København Syd",
    "lat": 55.652631,
-   "lon": 12.516191
+   "lon": 12.516191,
+   "norreport_min": 11
   },
   {
    "name": "Københavns Hovedbanegård",
    "lat": 55.672453,
-   "lon": 12.565374
+   "lon": 12.565374,
+   "norreport_min": 4
   },
   {
    "name": "Køge",
    "lat": 55.457979,
-   "lon": 12.186467
+   "lon": 12.186467,
+   "norreport_min": 44
   },
   {
    "name": "Køge Nord",
    "lat": 55.49957,
-   "lon": 12.172604
+   "lon": 12.172604,
+   "norreport_min": 39
   },
   {
    "name": "Langgade",
    "lat": 55.667395,
-   "lon": 12.504087
+   "lon": 12.504087,
+   "norreport_min": 11
   },
   {
    "name": "Lyngby",
    "lat": 55.768059,
-   "lon": 12.503115
+   "lon": 12.503115,
+   "norreport_min": 17
   },
   {
    "name": "Malmparken",
    "lat": 55.724663,
-   "lon": 12.385704
+   "lon": 12.385704,
+   "norreport_min": 27
   },
   {
    "name": "Måløv",
    "lat": 55.747386,
-   "lon": 12.318128
+   "lon": 12.318128,
+   "norreport_min": 32
   },
   {
    "name": "Nordhavn",
    "lat": 55.704972,
-   "lon": 12.591012
+   "lon": 12.591012,
+   "norreport_min": 5
   },
   {
    "name": "Nørrebro",
    "lat": 55.700681,
-   "lon": 12.537804
+   "lon": 12.537804,
+   "norreport_min": 17
   },
   {
    "name": "Nørreport",
    "lat": 55.683433,
-   "lon": 12.571769
+   "lon": 12.571769,
+   "norreport_min": 0
   },
   {
    "name": "Ordrup",
    "lat": 55.76307,
-   "lon": 12.583649
+   "lon": 12.583649,
+   "norreport_min": 14
   },
   {
    "name": "Peter Bangs Vej",
    "lat": 55.678033,
-   "lon": 12.503641
+   "lon": 12.503641,
+   "norreport_min": 12
   },
   {
    "name": "Ryparken",
    "lat": 55.715484,
-   "lon": 12.559691
+   "lon": 12.559691,
+   "norreport_min": 9
   },
   {
    "name": "Rødovre",
    "lat": 55.664801,
-   "lon": 12.459185
+   "lon": 12.459185,
+   "norreport_min": 16
   },
   {
    "name": "Sjælør",
    "lat": 55.651521,
-   "lon": 12.526712
+   "lon": 12.526712,
+   "norreport_min": 9
   },
   {
    "name": "Skovbrynet",
    "lat": 55.765163,
-   "lon": 12.43373
+   "lon": 12.43373,
+   "norreport_min": 22
   },
   {
    "name": "Skovlunde",
    "lat": 55.723064,
-   "lon": 12.402713
+   "lon": 12.402713,
+   "norreport_min": 25
   },
   {
    "name": "Solrød Strand",
    "lat": 55.533318,
-   "lon": 12.218064
+   "lon": 12.218064,
+   "norreport_min": 34
   },
   {
    "name": "Sorgenfri",
    "lat": 55.781213,
-   "lon": 12.483589
+   "lon": 12.483589,
+   "norreport_min": 20
   },
   {
    "name": "Stengården",
    "lat": 55.756718,
-   "lon": 12.473101
+   "lon": 12.473101,
+   "norreport_min": 19
   },
   {
    "name": "Stenløse",
    "lat": 55.76685,
-   "lon": 12.190078
+   "lon": 12.190078,
+   "norreport_min": 40
   },
   {
    "name": "Svanemøllen",
    "lat": 55.715534,
-   "lon": 12.578825
+   "lon": 12.578825,
+   "norreport_min": 7
   },
   {
    "name": "Sydhavn",
    "lat": 55.654884,
-   "lon": 12.537608
+   "lon": 12.537608,
+   "norreport_min": 8
   },
   {
    "name": "Taastrup",
    "lat": 55.652485,
-   "lon": 12.302094
+   "lon": 12.302094,
+   "norreport_min": 27
   },
   {
    "name": "Valby",
    "lat": 55.663775,
-   "lon": 12.513592
+   "lon": 12.513592,
+   "norreport_min": 10
   },
   {
    "name": "Vallensbæk",
    "lat": 55.623362,
-   "lon": 12.386781
+   "lon": 12.386781,
+   "norreport_min": 21
   },
   {
    "name": "Vangede",
    "lat": 55.739285,
-   "lon": 12.524214
+   "lon": 12.524214,
+   "norreport_min": 14
   },
   {
    "name": "Vanløse",
    "lat": 55.687172,
-   "lon": 12.491504
+   "lon": 12.491504,
+   "norreport_min": 15
   },
   {
    "name": "Veksø",
    "lat": 55.749917,
-   "lon": 12.240591
+   "lon": 12.240591,
+   "norreport_min": 37
   },
   {
    "name": "Vesterport",
    "lat": 55.675817,
-   "lon": 12.56241
+   "lon": 12.56241,
+   "norreport_min": 2
   },
   {
    "name": "Vigerslev Allé",
    "lat": 55.659769,
-   "lon": 12.49905
+   "lon": 12.49905,
+   "norreport_min": 18
   },
   {
    "name": "Virum",
    "lat": 55.796155,
-   "lon": 12.472976
+   "lon": 12.472976,
+   "norreport_min": 22
   },
   {
    "name": "Værløse",
    "lat": 55.782451,
-   "lon": 12.371915
+   "lon": 12.371915,
+   "norreport_min": 27
   },
   {
    "name": "Ålholm",
    "lat": 55.672066,
-   "lon": 12.493171
+   "lon": 12.493171,
+   "norreport_min": 20
   },
   {
    "name": "Åmarken",
    "lat": 55.639768,
-   "lon": 12.499866
+   "lon": 12.499866,
+   "norreport_min": 13
   },
   {
    "name": "Ølby",
    "lat": 55.47984,
-   "lon": 12.17566
+   "lon": 12.17566,
+   "norreport_min": 41
   },
   {
    "name": "Ølstykke",
    "lat": 55.795767,
-   "lon": 12.159317
+   "lon": 12.159317,
+   "norreport_min": 44
   },
   {
    "name": "Østerport",
    "lat": 55.693346,
-   "lon": 12.588361
+   "lon": 12.588361,
+   "norreport_min": 3
   }
- ]
+ ],
+ "norreport_note": "Typical S-train minutes to Nørreport (transfers +4 min); waiting time not included."
 }

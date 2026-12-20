@@ -7,8 +7,8 @@ import { openTour, tourSeen, guideHTML, wireGuide } from "./tour.js";
 const sb = createClient(SUPABASE_URL, SUPABASE_KEY);
 const app = document.getElementById("app");
 
-const SORTS = [["new", "Newest"], ["score", "Best overall: school, S-train, bike"], ["bike", "Shortest bike to work"], ["school", "School rank"], ["station", "Closest S-train"], ["price", "Price, low to high"], ["sqm", "Price per m²"]];
-const DEFAULT_FILTERS = { priceMax: 8000000, minArea: 100, minRooms: 4, stationMax: 1500, noiseMax: NOISE_LIMIT_DB, schoolTop: 0, bikeMax: 0, walk: false, plan: false, areas: [] };
+const SORTS = [["new", "Newest"], ["score", "Best overall: school, S-train, bike"], ["bike", "Shortest bike to work"], ["school", "School rank"], ["station", "Closest S-train"], ["cph", "Fastest to Nørreport"], ["price", "Price, low to high"], ["sqm", "Price per m²"]];
+const DEFAULT_FILTERS = { priceMax: 8000000, minArea: 100, minRooms: 4, stationMax: 1500, noiseMax: NOISE_LIMIT_DB, schoolTop: 0, bikeMax: 0, cphMax: 0, walk: false, plan: false, areas: [] };
 
 const state = {
   user: null, me: null, members: [], listings: [], votes: [], comments: [], lastRun: null,
@@ -53,6 +53,7 @@ function passes(h) {
   if (f.noiseMax && h.noise_db != null && h.noise_db >= f.noiseMax) return false;
   if (f.schoolTop && !(rankOf(h) && rankOf(h) <= f.schoolTop)) return false;
   if (f.bikeMax && !((bikeWorst(h) ?? 1e9) <= f.bikeMax)) return false;
+  if (f.cphMax && !((cphMin(h) ?? 1e9) <= f.cphMax)) return false;
   if (f.walk && !(h.school_walk_m && h.school_walk_m <= 1500)) return false;
   if (f.plan && !(h.floor_plans || []).length) return false;
   if (f.areas.length && !f.areas.includes(areaOf(h))) return false;
@@ -89,6 +90,18 @@ function noes(id) { return state.votes.filter((v) => v.listing_id === id && v.vo
 // Everyone on the invite list said yes (for a couple: you both like it).
 function allLike(h) { const n = Math.max(2, state.members.length); return likers(h.id).length >= n && !noes(h.id).length; }
 const walkMin = (m) => Math.max(1, Math.round(m / 80)); // ~4.8 km/h
+// Time to Nørreport: walk to the nearest S-train station + ~5 min average wait + typical timetable train minutes.
+const NPT = {}; const NPT_WAIT = 5;
+async function loadNorreport() {
+  try { const d = await (await fetch("data/s_tog_stations.json")).json(); for (const st of d.stations || []) if (st.norreport_min != null) NPT[st.name] = st.norreport_min; } catch { /* stats just stay hidden */ }
+}
+function cphTrip(h) {
+  const train = NPT[h.station_name];
+  if (train == null || h.station_m == null) return null;
+  const walk = walkMin(h.station_m * 1.3);
+  return { walk, wait: NPT_WAIT, train, total: walk + NPT_WAIT + train, station: h.station_name };
+}
+const cphMin = (h) => cphTrip(h)?.total ?? null;
 // 0-100: 45% how good the district school is nationally, 30% how close the S-train is, 25% the longer of the two bike commutes.
 function score(h) {
   const g = schoolOf(h)?.grades;
@@ -106,6 +119,7 @@ function sortList(list) {
     school: (a, b) => (rankOf(a) ?? 9999) - (rankOf(b) ?? 9999),
     station: (a, b) => (a.station_m ?? 1e9) - (b.station_m ?? 1e9),
     bike: (a, b) => (bikeWorst(a) ?? 1e9) - (bikeWorst(b) ?? 1e9),
+    cph: (a, b) => (cphMin(a) ?? 1e9) - (cphMin(b) ?? 1e9),
     price: (a, b) => (a.price || 0) - (b.price || 0),
     sqm: (a, b) => a.price / (a.living_area || 1) - b.price / (b.living_area || 1),
   }[state.sort];
@@ -151,6 +165,7 @@ async function load() {
     sb.from("scan_runs").select("*").not("finished_at", "is", null).order("id", { ascending: false }).limit(1),
     sb.from("comments").select("*").order("created_at").limit(5000),
     loadSchools(),
+    loadNorreport(),
   ]);
   state.comments = c.data || [];
   if (l.error) throw l.error;
@@ -365,6 +380,8 @@ function infoRows(h) {
     const w = walkMin(h.station_m * 1.3);
     rows.push(zrow({ label: "S-train", sub: `${esc(h.station_name)} St. · ${km(h.station_m)}`, value: `${w} min<small>walk</small>`, v: w, lo: 0, hi: 30, zones: [[10, "perfect"], [20, "okish"], [30, "far"]], ticks: [[0, "0"], [10, "10"], [20, "20"], [30, "30"]] }));
   }
+  const trip = cphTrip(h);
+  if (trip) rows.push(zrow({ label: "To Nørreport", sub: `train ${trip.train} min`, extra: `<small>+ walk ${trip.walk}, wait ~${trip.wait}</small>`, value: `${trip.total} min<small>door to door</small>`, v: Math.min(trip.total, 60), lo: 0, hi: 60, zones: [[30, "perfect"], [45, "okish"], [60, "far"]], ticks: [[0, "0"], [30, "30"], [45, "45"], [60, "60"]] }));
   const t = bikeTimes(h);
   if (t) WORK.forEach((wk, i) => rows.push(zrow({ label: `${esc(wk.who)} bikes`, sub: bikeKm(h, i) ? `to ${esc(wk.place)} · ${km(bikeKm(h, i))} route` : `to ${esc(wk.place)} · estimate`, value: `${t[i]} min`, v: t[i], lo: 0, hi: 40, zones: [[BIKE_PERFECT, "perfect"], [BIKEABLE, "okish"], [40, "far"]], ticks: [[0, "0"], [BIKE_PERFECT, String(BIKE_PERFECT)], [BIKEABLE, String(BIKEABLE)], [40, "40"]] })));
   if (h.noise_db != null) {
@@ -402,7 +419,7 @@ function filterBar() {
   const f = state.f, n = changedFilters();
   const areas = [...new Set(state.listings.map(areaOf).filter(Boolean))].sort((a, b) => a.localeCompare(b, "da"));
   const summary = [`≤ ${(f.priceMax / 1e6).toLocaleString("da-DK")} M`, `${f.minArea} m²+`, `${f.minRooms - 1}+ bedrooms`,
-    f.stationMax ? `S-train ≤ ${km(f.stationMax)}` : "", f.noiseMax ? `noise < ${f.noiseMax} dB` : "", f.schoolTop ? `school top ${f.schoolTop}` : "", f.bikeMax ? `both bike ≤ ${f.bikeMax} min` : "",
+    f.stationMax ? `S-train ≤ ${km(f.stationMax)}` : "", f.noiseMax ? `noise < ${f.noiseMax} dB` : "", f.schoolTop ? `school top ${f.schoolTop}` : "", f.bikeMax ? `both bike ≤ ${f.bikeMax} min` : "", f.cphMax ? `Nørreport ≤ ${f.cphMax} min` : "",
     f.walk ? "school walkable" : "", f.plan ? "has floor plan" : "", f.areas.length ? f.areas.join(", ") : ""].filter(Boolean).join(" · ");
   return `<div class="filters">
       <button class="chip" data-fopen aria-expanded="${state.showFilters}" aria-pressed="${n > 0}">Filters${n ? " · " + n : ""}</button>
@@ -421,6 +438,7 @@ function filterBar() {
       ${sel("noiseMax", "Road noise", [[55, "Under 55 dB (quiet)"], [58, "Under 58 dB"], [65, "Under 65 dB"], [0, "Any"]])}
       ${sel("schoolTop", "District school rank", [[0, "Any"], [10, "Top 10 in Denmark"], [25, "Top 25"], [50, "Top 50"], [100, "Top 100"], [200, "Top 200"]])}
       ${sel("bikeMax", "Bike to work (both of you)", [[0, "Any"], [15, "Perfect: 15 min or less"], [20, "20 min or less"], [25, "25 min or less"], [30, "OK: 30 min or less"]])}
+      ${sel("cphMax", "Train to Nørreport (door to door)", [[0, "Any"], [20, "20 min or less"], [25, "25 min or less"], [30, "30 min or less"], [40, "40 min or less"], [50, "50 min or less"]])}
       <div class="fl wide"><span>Areas</span><div class="area-chips">${areas.map((a) => `<button class="chip sm" data-farea="${esc(a)}" aria-pressed="${f.areas.includes(a)}">${esc(a)}</button>`).join("")}</div></div>
       <div class="fl wide fbtns"><button class="link-btn" data-freset style="color:var(--mute)">Reset to our criteria</button><button class="btn" data-fopen>Show houses</button></div>
     </div>` : `<p class="fsum">${esc(summary)}</p>`}`;
@@ -429,7 +447,7 @@ function filterBar() {
 function renderInsightsPage() {
   app.innerHTML = `${header()}<div class="wrap wide" id="insights"></div>`;
   renderInsights(document.getElementById("insights"), state.listings, {
-    isSold, getSchool, bikeTimes, schoolsReady, loadSchools,
+    isSold, getSchool, bikeTimes, cphTrip, schoolsReady, loadSchools,
     rerender: () => state.mode === "insights" && render(),
     openSchool: (id) => { state.backY = null; selectSchool(id, true); state.mode = "schools"; render(); window.scrollTo(0, 0); },
     goHouse: (id) => { state.mode = "houses"; state.tab = "all"; render(); requestAnimationFrame(() => { const el = document.querySelector(`.post[data-id="${CSS.escape(id)}"]`); if (el) el.scrollIntoView({ block: "start" }); else alertBar("That house is hidden by your filters."); }); },

@@ -46,8 +46,11 @@ function prepare(listings, ctx) {
     const g = s?.grades; const rank = g?.score_rank ?? g?.rank; const of = g?.of || 817;
     const pct = rank ? 100 * (1 - (rank - 1) / of) : null;
     if (pct == null || h.station_m == null) continue;
+    const trip = ctx.cphTrip ? ctx.cphTrip(h) : null;
+    if (!trip) continue;
+    const npt = trip.total, train = trip.train;
     const bt = ctx.bikeTimes(h);
-    rows.push({ h, sqm: h.price / h.living_area, pct, rank, st: h.station_m / 1000, cph: crowKm(h.lat, h.lon, ...CPH), noisy: h.noise_db > 0 ? 1 : 0,
+    rows.push({ h, sqm: h.price / h.living_area, pct, rank, st: h.station_m / 1000, cph: crowKm(h.lat, h.lon, ...CPH), noisy: h.noise_db > 0 ? 1 : 0, npt, train,
       area: h.living_area, terr: h.kind === "terraced house" ? 1 : 0, newb: (h.year_built || 0) >= 2000 ? 1 : 0, old: h.year_built && h.year_built < 1940 ? 1 : 0,
       bike: bt ? Math.max(...bt) : null });
   }
@@ -56,7 +59,7 @@ function prepare(listings, ctx) {
 const FEATURES = [
   ["School rank (per 10 percentile points)", (r) => r.pct / 10],
   ["S-train distance (per km)", (r) => r.st],
-  ["Distance to Copenhagen (per 5 km)", (r) => r.cph / 5],
+  ["Train ride to Nørreport (per +10 min)", (r) => r.train / 10],
   ["Road noise 55 dB or more", (r) => r.noisy],
   ["House size (per +20 m²)", (r) => Math.log(r.area) / Math.log(1 + 20 / 130)],
   ["Terraced house vs villa", (r) => r.terr],
@@ -107,28 +110,32 @@ function heatmap(rows) {
     <p class="ins-note">Rows: district school's national rank. Big number: median asking price per m². Small: number of houses. Cells with fewer than 3 houses are left blank.</p></div>`;
 }
 
-function distanceCurve(rows) {
+function curve(rows, o) {
   const W = 340, H = 170, P = { l: 40, r: 10, t: 12, b: 26 };
-  const bins = []; for (let a = 0; a < 3; a += 0.25) { const v = rows.filter((r) => r.st >= a && r.st < a + 0.25).map((r) => r.sqm); if (v.length >= 4) bins.push({ a, n: v.length, med: median(v), q1: quant(v, 0.25), q3: quant(v, 0.75) }); }
+  const bins = []; for (let a = o.min; a < o.max; a += o.step) { const v = rows.filter((r) => o.fx(r) >= a && o.fx(r) < a + o.step).map((r) => r.sqm); if (v.length >= 4) bins.push({ a, n: v.length, med: median(v), q1: quant(v, 0.25), q3: quant(v, 0.75) }); }
   if (bins.length < 3) return '<p class="muted">Not enough houses yet.</p>';
   const ymin = Math.min(...bins.map((b) => b.q1)) * 0.95, ymax = Math.max(...bins.map((b) => b.q3)) * 1.03;
-  const x = (v) => P.l + (v / 3) * (W - P.l - P.r), y = (v) => P.t + (1 - (v - ymin) / (ymax - ymin)) * (H - P.t - P.b);
-  const mid = (b) => b.a + 0.125;
+  const x = (v) => P.l + ((v - o.min) / (o.max - o.min)) * (W - P.l - P.r), y = (v) => P.t + (1 - (v - ymin) / (ymax - ymin)) * (H - P.t - P.b);
+  const mid = (b) => b.a + o.step / 2;
+  const nf = (v) => String(v).replace(".", ",");
   const band = bins.map((b) => `${x(mid(b))},${y(b.q3)}`).join(" ") + " " + bins.slice().reverse().map((b) => `${x(mid(b))},${y(b.q1)}`).join(" ");
   const yt = [0, 0.5, 1].map((t) => ymin + t * (ymax - ymin));
-  return `<svg class="dc" viewBox="0 0 ${W} ${H}" role="img" aria-label="Median price per m² by distance to S-train">
+  return `<svg class="dc" viewBox="0 0 ${W} ${H}" role="img" aria-label="Median price per m² by ${o.axis}">
     ${yt.map((v) => `<line x1="${P.l}" x2="${W - P.r}" y1="${y(v)}" y2="${y(v)}" class="grid"/><text x="${P.l - 6}" y="${y(v) + 3}" class="ax" text-anchor="end">${fmtK(v)}</text>`).join("")}
-    ${[0, 0.5, 1, 1.5, 2, 2.5, 3].map((v) => `<text x="${x(v)}" y="${H - 8}" class="ax" text-anchor="middle">${String(v).replace(".", ",")}</text>`).join("")}
-    <rect x="${x(0)}" y="${P.t}" width="${x(1.5) - x(0)}" height="${H - P.t - P.b}" class="zone"/><text x="${x(0.75)}" y="${P.t + 11}" class="zl" text-anchor="middle">your 1,5 km limit</text>
+    ${o.ticks.map((v) => `<text x="${x(v)}" y="${H - 8}" class="ax" text-anchor="middle">${nf(v)}</text>`).join("")}
+    ${o.zone ? `<rect x="${x(o.zone[0])}" y="${P.t}" width="${x(o.zone[1]) - x(o.zone[0])}" height="${H - P.t - P.b}" class="zone"/><text x="${x((o.zone[0] + o.zone[1]) / 2)}" y="${P.t + 11}" class="zl" text-anchor="middle">${o.zone[2]}</text>` : ""}
     <polygon points="${band}" class="iqr"/>
     <polyline points="${bins.map((b) => `${x(mid(b))},${y(b.med)}`).join(" ")}" class="med"/>
-    ${bins.map((b) => `<g><circle cx="${x(mid(b))}" cy="${y(b.med)}" r="3.5" class="pt"/><circle cx="${x(mid(b))}" cy="${y(b.med)}" r="14" class="hit"><title>${String(b.a).replace(".", ",")}–${String(b.a + 0.25).replace(".", ",")} km: median ${fmtK(b.med)} kr/m², middle half ${fmtK(b.q1)}–${fmtK(b.q3)} (${b.n} houses)</title></circle></g>`).join("")}
-  </svg><div class="dc-leg"><span><i class="l"></i>Median</span><span><i class="b"></i>Middle half of houses</span><span>km to S-train →</span></div>`;
+    ${bins.map((b) => `<g><circle cx="${x(mid(b))}" cy="${y(b.med)}" r="3.5" class="pt"/><circle cx="${x(mid(b))}" cy="${y(b.med)}" r="14" class="hit"><title>${nf(b.a)}–${nf(+(b.a + o.step).toFixed(2))} ${o.unit}: median ${fmtK(b.med)} kr/m², middle half ${fmtK(b.q1)}–${fmtK(b.q3)} (${b.n} houses)</title></circle></g>`).join("")}
+  </svg><div class="dc-leg"><span><i class="l"></i>Median</span><span><i class="b"></i>Middle half of houses</span><span>${o.axis} →</span></div>`;
 }
+const distanceCurve = (rows) => curve(rows, { fx: (r) => r.st, min: 0, max: 3, step: 0.25, unit: "km", axis: "km to S-train", ticks: [0, 0.5, 1, 1.5, 2, 2.5, 3], zone: [0, 1.5, "your 1,5 km limit"] });
+const norreportCurve = (rows) => curve(rows, { fx: (r) => r.npt, min: 20, max: 65, step: 5, unit: "min", axis: "minutes to Nørreport", ticks: [20, 30, 40, 50, 60], zone: [20, 30, "30 min or less"] });
 
 const XS = {
   school: ["School rank in Denmark", (r) => r.rank, (v) => "#" + Math.round(v), true],
   station: ["Km to S-train", (r) => r.st, (v) => v.toFixed(1).replace(".", ",") + " km", false],
+  npt: ["Minutes to Nørreport", (r) => r.npt, (v) => Math.round(v) + " min", false],
   cph: ["Km to Copenhagen centre", (r) => r.cph, (v) => Math.round(v) + " km", false],
   bike: ["Longest bike commute (min)", (r) => r.bike, (v) => Math.round(v) + " min", false],
 };
@@ -249,16 +256,19 @@ export function renderInsights(target, listings, ctx) {
   const sqms = rows.map((r) => r.sqm);
   const fxSchool = pctFx(m.b[1] * 4); // middle of Denmark (50th percentile) to top 10% (90th) = 4 steps of 10 points
   const fxSt = pctFx(m.b[2]);
+  const fxNpt = pctFx(m.b[3]);
+  const npts = rows.map((r) => r.npt);
   const kr100 = (p) => Math.round((median(sqms) * p) / 100 / 100) * 100 * 100; // kr for a 100 m² house
   target.innerHTML = `<div class="ins">
     <header class="ins-hero"><div class="g-glow"></div>
       <span class="tkick">Insights · ${rows.length} houses</span>
       <h2>What really moves the price</h2>
-      <p>A statistical model on today's asking prices: how much more you pay for a better school, a shorter walk to the S-train and being closer to Copenhagen.</p>
+      <p>A statistical model on today's asking prices: how much more you pay for a better school, a shorter walk to the S-train and a faster trip to Nørreport.</p>
       <div class="kpis">
         <div><b>${fmtK(median(sqms))}</b><small>median kr/m²</small></div>
         <div><b>${sign(fxSchool, 0)}%</b><small>top-10% school vs an average one</small></div>
         <div><b>${sign(fxSt, 1)}%</b><small>per extra km to S-train</small></div>
+        <div><b>${sign(fxNpt, 1)}%</b><small>per extra 10 min on the train to Nørreport</small></div>
         <div><b>${Math.round(m.r2 * 100)}%</b><small>of price differences explained</small></div>
       </div>
     </header>
@@ -274,8 +284,9 @@ export function renderInsights(target, listings, ctx) {
     </section>
     <section class="ins-card"><h3>School × S-train heatmap</h3><p class="ins-sub">Median price per m² for each combination. Darker green = more expensive.</p>${heatmap(rows)}</section>
     <section class="ins-card"><h3>Price by distance to the S-train</h3><p class="ins-sub">Median price per m² in 250 m steps, with the middle half of houses shaded.</p>${distanceCurve(rows)}</section>
+    <section class="ins-card"><h3>Price by train time to Nørreport</h3><p class="ins-sub">Door to Nørreport: walk to the nearest S-train station, about 5 min wait, then the typical timetable train time. Median price per m² in 5-minute steps. Half the houses are within <b>${Math.round(median(npts))} min</b>.</p>${norreportCurve(rows)}</section>
     <section class="ins-card"><h3>Explore every house</h3><p class="ins-sub">Each dot is a house. Pick what to compare price per m² against. Hover or tap a dot for details.</p>${scatter(rows, m)}</section>
-    <section class="ins-card"><h3>Good value map</h3><p class="ins-sub">Green houses are cheaper per m² than the model expects for their school, S-train, location, size and age. Red ones are pricier.</p>
+    <section class="ins-card"><h3>Good value map</h3><p class="ins-sub">Green houses are cheaper per m² than the model expects for their school, S-train, Nørreport time, size and age. Red ones are pricier.</p>
       <div id="insmap" class="map ins-map"></div>
       <h4>Best value with a top-200 school</h4>${valueList(rows, ctx)}</section>
     <p class="ins-note pad">Method: ordinary least squares on log(asking price per m²), villas and terraced houses with a ranked district school. Asking prices, not sold prices. Only houses up to 8 million kr are scanned, which flattens the effects of expensive areas. Correlation, not proof of cause.</p>

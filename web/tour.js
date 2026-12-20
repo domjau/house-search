@@ -104,15 +104,15 @@ const CHAPTERS = [
   ] },
   { id: "browse", n: "02", t: "Browse houses", s: "A feed you can scroll like Instagram", items: [
     ["Swipe the photos", "Every card has the listing photos and the floor plan. Swipe sideways to see them all."],
-    ["Read the facts at a glance", "Under each house: school rank, S-train walk, both bike times, road noise and price per m² against the area, each as a dot on a green / amber / red line."],
+    ["Read the facts at a glance", "Under each house: school rank, S-train walk, train time to Nørreport, both bike times, road noise and price per m² against the area, each as a dot on a green / amber / red line."],
     ["Tabs", "New (last 3 days), All, Liked, Both like, Discussed, Sold (with the sold price) and Hidden."],
     ["Score badge", "The number by the address is 0 to 100: school 45%, S-train 30%, bike to work 25%."],
   ] },
   { id: "filter", n: "03", t: "Filter and sort", s: "Your criteria, but adjustable", items: [
     ["★ Perfect match", "One tap: top-25 school, S-train within 1,5 km, and both of you bike to work in 30 minutes or less."],
     ["Quick chips", "Both bike ≤ 30 min, Bike ≤ 15 min, Top 25 school, Kids can walk to school, Has floor plan."],
-    ["Filters panel", "Price, size, bedrooms, S-train distance, road noise, school rank, bike time and areas. Saved on your phone."],
-    ["Sort", "Newest, Best overall, Shortest bike, School rank, Closest S-train, Price or Price per m²."],
+    ["Filters panel", "Price, size, bedrooms, S-train distance, train time to Nørreport, road noise, school rank, bike time and areas. Saved on your phone."],
+    ["Sort", "Newest, Best overall, Shortest bike, School rank, Closest S-train, Fastest to Nørreport, Price or Price per m²."],
   ] },
   { id: "together", n: "04", t: "Decide together", s: "Built for two, or a whole group", items: [
     ["Thumbs up and down", "Up saves a house. Down hides it from your feed, and you can undo it in Hidden."],
@@ -128,11 +128,11 @@ const CHAPTERS = [
   { id: "data", n: "—", t: "Where the numbers come from", s: "Open data, credited", items: [
     ["Bike times", "Real bike routes on OpenStreetMap roads and cycle paths, calculated with the open-source OSRM router (FOSSGIS server), at 16 km/h. Map data © OpenStreetMap contributors."],
     ["Schools", "Exam results, well-being, absence and teachers from uddannelsesstatistik.dk (Ministry of Children and Education). Districts from GeoFA."],
-    ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap."],
+    ["Noise and S-train", "Road noise from Miljøstyrelsen's noise maps (Lden). S-train stations from OpenStreetMap. Time to Nørreport = walk to the nearest station + about 5 min wait + the typical timetable train time (an estimate, not live times)."],
   ] },
   { id: "insights", n: "★", t: "Insights", s: "What moves the price", items: [
-    ["Price model", "A statistical model on all scanned houses shows how much a better school, a shorter S-train walk and being closer to Copenhagen add to the price per m²."],
-    ["Heatmap and curves", "School rank × S-train distance heatmap, price by S-train distance, and a scatter of every house you can explore."],
+    ["Price model", "A statistical model on all scanned houses shows how much a better school, a shorter S-train walk and a faster trip to Nørreport add to the price per m²."],
+    ["Heatmap and curves", "School rank × S-train distance heatmap, price by S-train distance, price by minutes to Nørreport, and a scatter of every house you can explore."],
     ["Good value map", "Houses priced below what the model expects show green on the map, with a list of the best-value ones near top-200 schools."],
   ] },
   { id: "email", n: "06", t: "Morning email", s: "Only the houses worth your coffee", items: [
