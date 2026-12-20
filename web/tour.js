@@ -120,7 +120,7 @@ const CHAPTERS = [
     ["Comments", "Debate a house right on the card. New comments show up live for everyone."],
   ] },
   { id: "schools", n: "05", t: "Best schools", s: "Start from the school, then find the house", items: [
-    ["Map of greater Copenhagen", "Schools are coloured by exam average and houses that fit show as green dots."],
+    ["Map of greater Copenhagen", "Schools are coloured by exam average and houses that fit show as green dots. Tap a school or its district to open that school right under the map."],
     ["Rank in Denmark", "Overall rank combines exam results (70%) and pupil well-being (30%) across all 817 Danish public schools."],
     ["School vs Danish average", "Each measure is a dot against a grey tick for the Danish average. Green is better, orange is worse."],
     ["Filter schools", "By town or bydel, S-train station, rank, well-being, SFO, pools, and whether you can both bike to work."],

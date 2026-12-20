@@ -145,7 +145,7 @@ function drawMap(rows, listings, onPick) {
     const active = schools.some((s) => shown.has(s.osm));
     L.geoJSON(d.geometry, {
       style: { color: on ? "#1c1917" : "#78716c", weight: on ? 2.5 : 0.8, fillColor: gradeColor(best < 0 ? null : best), fillOpacity: on ? 0.28 : active ? 0.12 : 0.04 },
-    }).on("click", () => schools[0] && onPick(schools[0].osm)).addTo(g);
+    }).on("click", () => { const pickS = schools.filter((x) => x.public).sort((a, b) => (b.grades?.avg ?? -1) - (a.grades?.avg ?? -1))[0] || schools[0]; if (pickS) onPick(pickS.osm, true); }).addTo(g);
   }
   for (const s of S.schools) {
     const isSel = s.osm === S.selected;
@@ -154,7 +154,7 @@ function drawMap(rows, listings, onPick) {
       fillColor: s.public ? gradeColor(s.grades?.avg) : "#f5f5f4", fillOpacity: 1,
     }).addTo(g);
     m.bindTooltip(`${s.name}${s.public ? "" : " (private)"}${s.grades?.avg ? " · " + s.grades.avg.toFixed(1) : ""}`, { direction: "top", offset: [0, -6] });
-    m.on("click", () => onPick(s.osm));
+    m.on("click", () => onPick(s.osm, true));
   }
   for (const h of listings) {
     if (!h.lat) continue;
@@ -377,6 +377,13 @@ export function renderSchools(target, listings, h, rerender) {
     const r = i >= 0 ? rows[i] : { s: sel, houses: housesIn(sel, listings) };
     focus = `<div class="focus-school">${h.back ? '<button class="g-back dark" data-back>← Back to the house</button>' : ""}${schoolCard(r, overallRank(sel) || i + 1, h, true)}</div>`;
   } else if (S.focus && sel) focus = `<div class="focus-school">${h.back ? '<button class="g-back dark" data-back>← Back to the house</button>' : ""}${privateCard(sel, h)}</div>`;
+  // Tapped a school or its district on the map: show that school's card right under the map, even if filters hide it from the list.
+  let mapCard = "";
+  if (S.mapPick && sel && !S.focus) {
+    const i = rows.findIndex((r) => r.s.osm === sel.osm);
+    const card = sel.public ? schoolCard(i >= 0 ? rows[i] : { s: sel, houses: housesIn(sel, listings) }, overallRank(sel) || i + 1, h, true) : privateCard(sel, h);
+    mapCard = `<div class="map-pick" id="mappick"><button class="mp-x" data-mpclose aria-label="Close">×</button>${card}</div>`;
+  }
   target.innerHTML = `${focus}
     <div class="filters">
       <button class="chip" data-scope="ours" aria-pressed="${S.scope === "ours"}">Where we search</button>
@@ -387,11 +394,14 @@ export function renderSchools(target, listings, h, rerender) {
     <div class="legend"><span>Public school, exam average:</span><span><i class="dot" style="background:#166534"></i>8+</span><span><i class="dot" style="background:#4d7c0f"></i>7–8</span><span><i class="dot" style="background:#a16207"></i>6–7</span><span><i class="dot" style="background:#b91c1c"></i>under 6</span><span><i class="dot priv"></i>Private</span><span><i class="dot house"></i>House that fits</span></div>
     <p class="count">${rows.length} ${rows.length === 1 ? "school" : "schools"}</p>
     ${hasGrades ? "" : '<p class="note">Exam grades, national rank and pupil numbers appear here once the uddannelsesstatistik.dk key is added. Until then schools are sorted by how many fitting houses are in their district.</p>'}
-    ${sel && !sel.public && !S.focus ? privateCard(sel, h) : ""}
-    <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, !S.focus && r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
+    ${mapCard}
+    ${sel && !sel.public && !S.focus && !S.mapPick ? privateCard(sel, h) : ""}
+    <main class="schools">${rows.map((r, i) => schoolCard(r, i + 1, h, !S.focus && !S.mapPick && r.s.osm === S.selected)).join("") || '<p class="muted center pad">No schools found.</p>'}</main>`;
   target.querySelectorAll("[data-back]").forEach((b) => (b.onclick = () => { S.focus = false; h.back(); }));
-  const pick = (id) => { S.focus = false; S.selected = S.selected === id ? null : id; S.fitted = null; rerender(); if (S.selected) document.querySelector(`[data-school-card="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
-  drawMap(rows, listings, pick);
+  const mapPick = (id) => { S.focus = false; S.mapPick = true; S.selected = id; S.fitted = S.fitted && (id + S.scope); rerender(); requestAnimationFrame(() => { const el = document.getElementById("mappick"); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + scrollY - 120, behavior: "smooth" }); }); };
+  target.querySelectorAll("[data-mpclose]").forEach((b) => (b.onclick = () => { S.mapPick = false; S.selected = null; S.fitted = null; rerender(); }));
+  const pick = (id) => { S.focus = false; S.mapPick = false; S.selected = S.selected === id ? null : id; S.fitted = null; rerender(); if (S.selected) document.querySelector(`[data-school-card="${CSS.escape(id)}"]`)?.scrollIntoView({ block: "nearest", behavior: "smooth" }); };
+  drawMap(rows, listings, (id, fromMap) => (fromMap ? mapPick(id) : pick(id)));
   target.querySelectorAll("[data-pick]").forEach((b) => (b.onclick = () => pick(b.dataset.pick)));
   target.querySelectorAll("[data-scope]").forEach((b) => (b.onclick = () => { S.scope = b.dataset.scope; S.fitted = null; rerender(); }));
   target.querySelectorAll("[data-sf]").forEach((el) => (el.onchange = () => { S.f[el.dataset.sf] = el.type === "checkbox" ? el.checked : isNaN(+el.value) || el.value === "" ? el.value : +el.value; saveF(); S.fitted = null; rerender(); }));
